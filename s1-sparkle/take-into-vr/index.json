@@ -1,0 +1,1910 @@
+{
+ "version": 1,
+ "module": "M/J Grade 6 Mathematics",
+ "made": "2026-12-23",
+ "lessons": [
+  {
+   "page": "1-01a-defining-identifying-rational-numbers.html",
+   "heading": "1.01a",
+   "title": "Defining & Identifying Rational Numbers",
+   "folder": "1.01a - Defining & Identifying Rationa",
+   "combined": {
+    "path": "1.01a - Defining & Identifying Rationa/1.01a - all cards.pdf",
+    "bytes": 61915
+   },
+   "files": [
+    {
+     "path": "1.01a - Defining & Identifying Rationa/Learn/01 - Sign - Defining & Identifying Rational Numbers.pdf",
+     "thumb": "thumbs/1.01a - Defining & Identifying Rationa/Learn/01 - Sign - Defining & Identifying Rational Numbers.jpg",
+     "activity": "Learn",
+     "label": "Defining & Identifying Rational Numbers",
+     "bytes": 19516
+    },
+    {
+     "path": "1.01a - Defining & Identifying Rationa/Learn/02 - Rational Numbers -.pdf",
+     "thumb": "thumbs/1.01a - Defining & Identifying Rationa/Learn/02 - Rational Numbers -.jpg",
+     "activity": "Learn",
+     "label": "Rational Numbers - ℚ",
+     "bytes": 58800
+    }
+   ]
+  },
+  {
+   "page": "1-01b-concept-of-opposite-and-representing-opposite-quantities.html",
+   "heading": "1.01b",
+   "title": "Concept of Opposite and Representing Opposite Quantities",
+   "folder": "1.01b - Concept of Opposite and Repres",
+   "combined": {
+    "path": "1.01b - Concept of Opposite and Repres/1.01b - all cards.pdf",
+    "bytes": 42229
+   },
+   "files": [
+    {
+     "path": "1.01b - Concept of Opposite and Repres/Learn/01 - Sign - Concept of Opposite and Representing Opposite Quantities.pdf",
+     "thumb": "thumbs/1.01b - Concept of Opposite and Repres/Learn/01 - Sign - Concept of Opposite and Representing Opposite Quantities.jpg",
+     "activity": "Learn",
+     "label": "Concept of Opposite and Representing Opposite Quantities",
+     "bytes": 18950
+    },
+    {
+     "path": "1.01b - Concept of Opposite and Repres/Learn/02 - Scenario 1 Elevation.pdf",
+     "thumb": "thumbs/1.01b - Concept of Opposite and Repres/Learn/02 - Scenario 1 Elevation.jpg",
+     "activity": "Learn",
+     "label": "Scenario 1: Elevation",
+     "bytes": 20108
+    },
+    {
+     "path": "1.01b - Concept of Opposite and Repres/Learn/03 - Scenario 2 Bank Account Balance.pdf",
+     "thumb": "thumbs/1.01b - Concept of Opposite and Repres/Learn/03 - Scenario 2 Bank Account Balance.jpg",
+     "activity": "Learn",
+     "label": "Scenario 2: Bank Account Balance",
+     "bytes": 21030
+    },
+    {
+     "path": "1.01b - Concept of Opposite and Repres/Learn/04 - Scenario 3 Temperature.pdf",
+     "thumb": "thumbs/1.01b - Concept of Opposite and Repres/Learn/04 - Scenario 3 Temperature.jpg",
+     "activity": "Learn",
+     "label": "Scenario 3: Temperature",
+     "bytes": 20576
+    },
+    {
+     "path": "1.01b - Concept of Opposite and Repres/Examples/01 - Example 1.pdf",
+     "thumb": "thumbs/1.01b - Concept of Opposite and Repres/Examples/01 - Example 1.jpg",
+     "activity": "Examples",
+     "label": "Example 1",
+     "bytes": 19837
+    },
+    {
+     "path": "1.01b - Concept of Opposite and Repres/Examples/02 - Example 2.pdf",
+     "thumb": "thumbs/1.01b - Concept of Opposite and Repres/Examples/02 - Example 2.jpg",
+     "activity": "Examples",
+     "label": "Example 2",
+     "bytes": 20982
+    },
+    {
+     "path": "1.01b - Concept of Opposite and Repres/Examples/03 - Moment 1 - Example 3.pdf",
+     "thumb": "thumbs/1.01b - Concept of Opposite and Repres/Examples/03 - Moment 1 - Example 3.jpg",
+     "activity": "Examples",
+     "label": "Bank Account: If you deposited $30 into your bank account, what would the opposite be?",
+     "bytes": 21788
+    },
+    {
+     "path": "1.01b - Concept of Opposite and Repres/Examples/04 - Moment 2 - Example A.pdf",
+     "thumb": "thumbs/1.01b - Concept of Opposite and Repres/Examples/04 - Moment 2 - Example A.jpg",
+     "activity": "Examples",
+     "label": "Adding 6 vs. Subtracting 10",
+     "bytes": 18965
+    },
+    {
+     "path": "1.01b - Concept of Opposite and Repres/Examples/05 - Moment 3 - Example B.pdf",
+     "thumb": "thumbs/1.01b - Concept of Opposite and Repres/Examples/05 - Moment 3 - Example B.jpg",
+     "activity": "Examples",
+     "label": "Spending $50 vs. Depositing $42",
+     "bytes": 20281
+    }
+   ]
+  },
+  {
+   "page": "1-01c-comparing-opposite-quantities-the-meaning-of-zero.html",
+   "heading": "1.01c",
+   "title": "Comparing Opposite Quantities & The Meaning of Zero",
+   "folder": "1.01c - Comparing Opposite Quantities",
+   "combined": {
+    "path": "1.01c - Comparing Opposite Quantities/1.01c - all cards.pdf",
+    "bytes": 37813
+   },
+   "files": [
+    {
+     "path": "1.01c - Comparing Opposite Quantities/Learn/01 - Sign - Comparing Opposite Quantities & The Meaning of Zero.pdf",
+     "thumb": "thumbs/1.01c - Comparing Opposite Quantities/Learn/01 - Sign - Comparing Opposite Quantities & The Meaning of Zero.jpg",
+     "activity": "Learn",
+     "label": "Comparing Opposite Quantities & The Meaning of Zero",
+     "bytes": 19876
+    },
+    {
+     "path": "1.01c - Comparing Opposite Quantities/Examples/01 - Moment 1 - Mathematical Example.pdf",
+     "thumb": "thumbs/1.01c - Comparing Opposite Quantities/Examples/01 - Moment 1 - Mathematical Example.jpg",
+     "activity": "Examples",
+     "label": "Compare +7 and -3:",
+     "bytes": 18175
+    },
+    {
+     "path": "1.01c - Comparing Opposite Quantities/Examples/02 - Moment 2 - Real-World Example.pdf",
+     "thumb": "thumbs/1.01c - Comparing Opposite Quantities/Examples/02 - Moment 2 - Real-World Example.jpg",
+     "activity": "Examples",
+     "label": "Finances: Depositing $20 (adding 20) is better than owing $15 (subtracting 15).",
+     "bytes": 20592
+    },
+    {
+     "path": "1.01c - Comparing Opposite Quantities/Examples/03 - Practice Problem 1 Representing Opposites.pdf",
+     "thumb": "thumbs/1.01c - Comparing Opposite Quantities/Examples/03 - Practice Problem 1 Representing Opposites.jpg",
+     "activity": "Examples",
+     "label": "Practice Problem 1: Representing Opposites",
+     "bytes": 20860
+    },
+    {
+     "path": "1.01c - Comparing Opposite Quantities/Examples/04 - Practice Problem 1 Representing Opposites.pdf",
+     "thumb": "thumbs/1.01c - Comparing Opposite Quantities/Examples/04 - Practice Problem 1 Representing Opposites.jpg",
+     "activity": "Examples",
+     "label": "Practice Problem 1: Representing Opposites",
+     "bytes": 21580
+    },
+    {
+     "path": "1.01c - Comparing Opposite Quantities/Examples/05 - Moment 3 - Example 1.pdf",
+     "thumb": "thumbs/1.01c - Comparing Opposite Quantities/Examples/05 - Moment 3 - Example 1.jpg",
+     "activity": "Examples",
+     "label": "Explain what zero means in your bank account.",
+     "bytes": 20362
+    },
+    {
+     "path": "1.01c - Comparing Opposite Quantities/Examples/06 - Practice Problem 3 Comparing Quantities.pdf",
+     "thumb": "thumbs/1.01c - Comparing Opposite Quantities/Examples/06 - Practice Problem 3 Comparing Quantities.jpg",
+     "activity": "Examples",
+     "label": "Practice Problem 3: Comparing Quantities",
+     "bytes": 21832
+    },
+    {
+     "path": "1.01c - Comparing Opposite Quantities/Examples/07 - Moment 4 - Practice Problem 3 Comparing Quantities.pdf",
+     "thumb": "thumbs/1.01c - Comparing Opposite Quantities/Examples/07 - Moment 4 - Practice Problem 3 Comparing Quantities.jpg",
+     "activity": "Examples",
+     "label": "Compare spending $30 (subtracting 30) and depositing $15 (adding 15).",
+     "bytes": 20002
+    }
+   ]
+  },
+  {
+   "page": "1-02a-plotting-rational-numbers.html",
+   "heading": "1.02a",
+   "title": "Plotting Rational Numbers",
+   "folder": "1.02a - Plotting Rational Numbers",
+   "combined": {
+    "path": "1.02a - Plotting Rational Numbers/1.02a - all cards.pdf",
+    "bytes": 1746773
+   },
+   "files": [
+    {
+     "path": "1.02a - Plotting Rational Numbers/Warm-Up/01 - Example 1.pdf",
+     "thumb": "thumbs/1.02a - Plotting Rational Numbers/Warm-Up/01 - Example 1.jpg",
+     "activity": "Warm-Up",
+     "label": "Example 1",
+     "bytes": 1043902
+    },
+    {
+     "path": "1.02a - Plotting Rational Numbers/Warm-Up/02 - Example 2.pdf",
+     "thumb": "thumbs/1.02a - Plotting Rational Numbers/Warm-Up/02 - Example 2.jpg",
+     "activity": "Warm-Up",
+     "label": "Example 2",
+     "bytes": 620863
+    },
+    {
+     "path": "1.02a - Plotting Rational Numbers/Learn/01 - Sign - Plotting Rational Numbers.pdf",
+     "thumb": "thumbs/1.02a - Plotting Rational Numbers/Learn/01 - Sign - Plotting Rational Numbers.jpg",
+     "activity": "Learn",
+     "label": "Plotting Rational Numbers",
+     "bytes": 18132
+    },
+    {
+     "path": "1.02a - Plotting Rational Numbers/Examples/01 - Example 1.pdf",
+     "thumb": "thumbs/1.02a - Plotting Rational Numbers/Examples/01 - Example 1.jpg",
+     "activity": "Examples",
+     "label": "Example 1",
+     "bytes": 49802
+    },
+    {
+     "path": "1.02a - Plotting Rational Numbers/Examples/02 - Example 2.pdf",
+     "thumb": "thumbs/1.02a - Plotting Rational Numbers/Examples/02 - Example 2.jpg",
+     "activity": "Examples",
+     "label": "Example 2",
+     "bytes": 80685
+    }
+   ]
+  },
+  {
+   "page": "1-02b-comparing-and-ordering-rational-numbers.html",
+   "heading": "1.02b",
+   "title": "Comparing and Ordering Rational Numbers",
+   "folder": "1.02b - Comparing and Ordering Rationa",
+   "combined": {
+    "path": "1.02b - Comparing and Ordering Rationa/1.02b - all cards.pdf",
+    "bytes": 4801655
+   },
+   "files": [
+    {
+     "path": "1.02b - Comparing and Ordering Rationa/Warm-Up/01 - Example 1.pdf",
+     "thumb": "thumbs/1.02b - Comparing and Ordering Rationa/Warm-Up/01 - Example 1.jpg",
+     "activity": "Warm-Up",
+     "label": "Example 1",
+     "bytes": 1367330
+    },
+    {
+     "path": "1.02b - Comparing and Ordering Rationa/Warm-Up/02 - Example 2.pdf",
+     "thumb": "thumbs/1.02b - Comparing and Ordering Rationa/Warm-Up/02 - Example 2.jpg",
+     "activity": "Warm-Up",
+     "label": "Example 2",
+     "bytes": 924579
+    },
+    {
+     "path": "1.02b - Comparing and Ordering Rationa/Warm-Up/03 - Moment 1 - Example 3.pdf",
+     "thumb": "thumbs/1.02b - Comparing and Ordering Rationa/Warm-Up/03 - Moment 1 - Example 3.jpg",
+     "activity": "Warm-Up",
+     "label": "Let's compare 0.45 and 0.42.",
+     "bytes": 18199
+    },
+    {
+     "path": "1.02b - Comparing and Ordering Rationa/Learn/01 - Sign - Comparing and Ordering Rational Numbers.pdf",
+     "thumb": "thumbs/1.02b - Comparing and Ordering Rationa/Learn/01 - Sign - Comparing and Ordering Rational Numbers.jpg",
+     "activity": "Learn",
+     "label": "Comparing and Ordering Rational Numbers",
+     "bytes": 18819
+    },
+    {
+     "path": "1.02b - Comparing and Ordering Rationa/Examples/01 - Example 1.pdf",
+     "thumb": "thumbs/1.02b - Comparing and Ordering Rationa/Examples/01 - Example 1.jpg",
+     "activity": "Examples",
+     "label": "Example 1",
+     "bytes": 1673321
+    },
+    {
+     "path": "1.02b - Comparing and Ordering Rationa/Examples/02 - Example 3.pdf",
+     "thumb": "thumbs/1.02b - Comparing and Ordering Rationa/Examples/02 - Example 3.jpg",
+     "activity": "Examples",
+     "label": "Example 3",
+     "bytes": 883658
+    }
+   ]
+  },
+  {
+   "page": "1-03a-defining-finding-absolute-values.html",
+   "heading": "1.03a",
+   "title": "Defining & Finding Absolute Values",
+   "folder": "1.03a - Defining & Finding Absolute Va",
+   "combined": {
+    "path": "1.03a - Defining & Finding Absolute Va/1.03a - all cards.pdf",
+    "bytes": 77048
+   },
+   "files": [
+    {
+     "path": "1.03a - Defining & Finding Absolute Va/Warm-Up/01 - Example.pdf",
+     "thumb": "thumbs/1.03a - Defining & Finding Absolute Va/Warm-Up/01 - Example.jpg",
+     "activity": "Warm-Up",
+     "label": "Example",
+     "bytes": 31747
+    },
+    {
+     "path": "1.03a - Defining & Finding Absolute Va/Warm-Up/02 - Example.pdf",
+     "thumb": "thumbs/1.03a - Defining & Finding Absolute Va/Warm-Up/02 - Example.jpg",
+     "activity": "Warm-Up",
+     "label": "Example",
+     "bytes": 32838
+    },
+    {
+     "path": "1.03a - Defining & Finding Absolute Va/Warm-Up/03 - Moment 1 - Example.pdf",
+     "thumb": "thumbs/1.03a - Defining & Finding Absolute Va/Warm-Up/03 - Moment 1 - Example.jpg",
+     "activity": "Warm-Up",
+     "label": "Find the distance of 4.25 from 0.",
+     "bytes": 17821
+    },
+    {
+     "path": "1.03a - Defining & Finding Absolute Va/Learn/01 - Sign - Defining & Finding Absolute Values.pdf",
+     "thumb": "thumbs/1.03a - Defining & Finding Absolute Va/Learn/01 - Sign - Defining & Finding Absolute Values.jpg",
+     "activity": "Learn",
+     "label": "Defining & Finding Absolute Values",
+     "bytes": 19876
+    },
+    {
+     "path": "1.03a - Defining & Finding Absolute Va/Learn/02 - Learn.pdf",
+     "thumb": "thumbs/1.03a - Defining & Finding Absolute Va/Learn/02 - Learn.jpg",
+     "activity": "Learn",
+     "label": "Learn",
+     "bytes": 39581
+    }
+   ]
+  },
+  {
+   "page": "1-03b-compare-absolute-value-numbers.html",
+   "heading": "1.03b",
+   "title": "Compare Absolute Value Numbers",
+   "folder": "1.03b - Compare Absolute Value Numbers",
+   "combined": {
+    "path": "1.03b - Compare Absolute Value Numbers/1.03b - all cards.pdf",
+    "bytes": 25651
+   },
+   "files": [
+    {
+     "path": "1.03b - Compare Absolute Value Numbers/Warm-Up/01 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/1.03b - Compare Absolute Value Numbers/Warm-Up/01 - Moment 1 - Example 1.jpg",
+     "activity": "Warm-Up",
+     "label": "Write an inequality statement to compare the numbers 2.42 and 2.47 .",
+     "bytes": 20014
+    },
+    {
+     "path": "1.03b - Compare Absolute Value Numbers/Warm-Up/02 - Moment 2 - Example 2.pdf",
+     "thumb": "thumbs/1.03b - Compare Absolute Value Numbers/Warm-Up/02 - Moment 2 - Example 2.jpg",
+     "activity": "Warm-Up",
+     "label": "Write an inequality statement to compare the numbers 3.4 and 3.04 .",
+     "bytes": 19794
+    },
+    {
+     "path": "1.03b - Compare Absolute Value Numbers/Learn/01 - Sign - Compare Absolute Value Numbers.pdf",
+     "thumb": "thumbs/1.03b - Compare Absolute Value Numbers/Learn/01 - Sign - Compare Absolute Value Numbers.jpg",
+     "activity": "Learn",
+     "label": "Compare Absolute Value Numbers",
+     "bytes": 18391
+    },
+    {
+     "path": "1.03b - Compare Absolute Value Numbers/Examples/01 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/1.03b - Compare Absolute Value Numbers/Examples/01 - Moment 1 - Example 1.jpg",
+     "activity": "Examples",
+     "label": "Compare |−8| and |6| .",
+     "bytes": 18614
+    },
+    {
+     "path": "1.03b - Compare Absolute Value Numbers/Examples/02 - Moment 2 - Example 2.pdf",
+     "thumb": "thumbs/1.03b - Compare Absolute Value Numbers/Examples/02 - Moment 2 - Example 2.jpg",
+     "activity": "Examples",
+     "label": "Which is smaller, |−2| or |1| ?",
+     "bytes": 18490
+    }
+   ]
+  },
+  {
+   "page": "1-03c-solve-problems-with-absolute-values.html",
+   "heading": "1.03c",
+   "title": "Solve Problems with Absolute Values",
+   "folder": "1.03c - Solve Problems with Absolute V",
+   "combined": {
+    "path": "1.03c - Solve Problems with Absolute V/1.03c - all cards.pdf",
+    "bytes": 25651
+   },
+   "files": [
+    {
+     "path": "1.03c - Solve Problems with Absolute V/Warm-Up/01 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/1.03c - Solve Problems with Absolute V/Warm-Up/01 - Moment 1 - Example 1.jpg",
+     "activity": "Warm-Up",
+     "label": "If the temperature changes by −7°C , what does this mean?",
+     "bytes": 21438
+    },
+    {
+     "path": "1.03c - Solve Problems with Absolute V/Warm-Up/02 - Moment 2 - Example 2.pdf",
+     "thumb": "thumbs/1.03c - Solve Problems with Absolute V/Warm-Up/02 - Moment 2 - Example 2.jpg",
+     "activity": "Warm-Up",
+     "label": "If you dove -35 feet, what does this mean?",
+     "bytes": 19998
+    },
+    {
+     "path": "1.03c - Solve Problems with Absolute V/Learn/01 - Sign - Solve Problems with Absolute Values.pdf",
+     "thumb": "thumbs/1.03c - Solve Problems with Absolute V/Learn/01 - Sign - Solve Problems with Absolute Values.jpg",
+     "activity": "Learn",
+     "label": "Solve Problems with Absolute Values",
+     "bytes": 19173
+    }
+   ]
+  },
+  {
+   "page": "2-01a-multiplying-decimals.html",
+   "heading": "2.01a",
+   "title": "Multiplying Decimals",
+   "folder": "2.01a - Multiplying Decimals",
+   "combined": {
+    "path": "2.01a - Multiplying Decimals/2.01a - all cards.pdf",
+    "bytes": 2787672
+   },
+   "files": [
+    {
+     "path": "2.01a - Multiplying Decimals/Warm-Up/01 - Warm-Up.pdf",
+     "thumb": "thumbs/2.01a - Multiplying Decimals/Warm-Up/01 - Warm-Up.jpg",
+     "activity": "Warm-Up",
+     "label": "Warm-Up",
+     "bytes": 30686
+    },
+    {
+     "path": "2.01a - Multiplying Decimals/Warm-Up/02 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/2.01a - Multiplying Decimals/Warm-Up/02 - Moment 1 - Example 1.jpg",
+     "activity": "Warm-Up",
+     "label": "Find the product. 6.25 × 0.1",
+     "bytes": 17905
+    },
+    {
+     "path": "2.01a - Multiplying Decimals/Warm-Up/03 - Warm-Up.pdf",
+     "thumb": "thumbs/2.01a - Multiplying Decimals/Warm-Up/03 - Warm-Up.jpg",
+     "activity": "Warm-Up",
+     "label": "Warm-Up",
+     "bytes": 32741
+    },
+    {
+     "path": "2.01a - Multiplying Decimals/Warm-Up/04 - Moment 2 - Example 2.pdf",
+     "thumb": "thumbs/2.01a - Multiplying Decimals/Warm-Up/04 - Moment 2 - Example 2.jpg",
+     "activity": "Warm-Up",
+     "label": "Find the product. 78.54 × 0.01",
+     "bytes": 18743
+    },
+    {
+     "path": "2.01a - Multiplying Decimals/Learn/01 - Sign - Multiplying Decimals.pdf",
+     "thumb": "thumbs/2.01a - Multiplying Decimals/Learn/01 - Sign - Multiplying Decimals.jpg",
+     "activity": "Learn",
+     "label": "Multiplying Decimals",
+     "bytes": 18490
+    },
+    {
+     "path": "2.01a - Multiplying Decimals/Examples/01 - Example 1.pdf",
+     "thumb": "thumbs/2.01a - Multiplying Decimals/Examples/01 - Example 1.jpg",
+     "activity": "Examples",
+     "label": "Example 1",
+     "bytes": 1602103
+    },
+    {
+     "path": "2.01a - Multiplying Decimals/Examples/02 - Example 3.pdf",
+     "thumb": "thumbs/2.01a - Multiplying Decimals/Examples/02 - Example 3.jpg",
+     "activity": "Examples",
+     "label": "Example 3",
+     "bytes": 1164293
+    }
+   ]
+  },
+  {
+   "page": "2-01b-dividing-decimals.html",
+   "heading": "2.01b",
+   "title": "Dividing Decimals",
+   "folder": "2.01b - Dividing Decimals",
+   "combined": {
+    "path": "2.01b - Dividing Decimals/2.01b - all cards.pdf",
+    "bytes": 2129894
+   },
+   "files": [
+    {
+     "path": "2.01b - Dividing Decimals/Warm-Up/01 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/2.01b - Dividing Decimals/Warm-Up/01 - Moment 1 - Example 1.jpg",
+     "activity": "Warm-Up",
+     "label": "Find the quotient of 9.34 ÷ 0.1 .",
+     "bytes": 19082
+    },
+    {
+     "path": "2.01b - Dividing Decimals/Warm-Up/02 - Moment 2 - Example 2.pdf",
+     "thumb": "thumbs/2.01b - Dividing Decimals/Warm-Up/02 - Moment 2 - Example 2.jpg",
+     "activity": "Warm-Up",
+     "label": "Find the quotient of 23.764 ÷ 0.01",
+     "bytes": 19006
+    },
+    {
+     "path": "2.01b - Dividing Decimals/Learn/01 - Sign - Dividing Decimals.pdf",
+     "thumb": "thumbs/2.01b - Dividing Decimals/Learn/01 - Sign - Dividing Decimals.jpg",
+     "activity": "Learn",
+     "label": "Dividing Decimals",
+     "bytes": 17907
+    },
+    {
+     "path": "2.01b - Dividing Decimals/Examples/01 - Example 1.pdf",
+     "thumb": "thumbs/2.01b - Dividing Decimals/Examples/01 - Example 1.jpg",
+     "activity": "Examples",
+     "label": "Example 1",
+     "bytes": 881475
+    },
+    {
+     "path": "2.01b - Dividing Decimals/Examples/02 - Example 2.pdf",
+     "thumb": "thumbs/2.01b - Dividing Decimals/Examples/02 - Example 2.jpg",
+     "activity": "Examples",
+     "label": "Example 2",
+     "bytes": 1258431
+    }
+   ]
+  },
+  {
+   "page": "2-02a-multiplying-fractions.html",
+   "heading": "2.02a",
+   "title": "Multiplying Fractions",
+   "folder": "2.02a - Multiplying Fractions",
+   "combined": {
+    "path": "2.02a - Multiplying Fractions/2.02a - all cards.pdf",
+    "bytes": 18473
+   },
+   "files": [
+    {
+     "path": "2.02a - Multiplying Fractions/Learn/01 - Sign - Multiplying Fractions.pdf",
+     "thumb": "thumbs/2.02a - Multiplying Fractions/Learn/01 - Sign - Multiplying Fractions.jpg",
+     "activity": "Learn",
+     "label": "Multiplying Fractions",
+     "bytes": 18473
+    }
+   ]
+  },
+  {
+   "page": "2-02b-dividing-fractions.html",
+   "heading": "2.02b",
+   "title": "Dividing Fractions",
+   "folder": "2.02b - Dividing Fractions",
+   "combined": {
+    "path": "2.02b - Dividing Fractions/2.02b - all cards.pdf",
+    "bytes": 21581
+   },
+   "files": [
+    {
+     "path": "2.02b - Dividing Fractions/Warm-Up/01 - Moment 1 - Example 3.pdf",
+     "thumb": "thumbs/2.02b - Dividing Fractions/Warm-Up/01 - Moment 1 - Example 3.jpg",
+     "activity": "Warm-Up",
+     "label": "Find the reciprocal of 13 and multiply them.",
+     "bytes": 18922
+    },
+    {
+     "path": "2.02b - Dividing Fractions/Learn/01 - Sign - Dividing Fractions.pdf",
+     "thumb": "thumbs/2.02b - Dividing Fractions/Learn/01 - Sign - Dividing Fractions.jpg",
+     "activity": "Learn",
+     "label": "Dividing Fractions",
+     "bytes": 18050
+    }
+   ]
+  },
+  {
+   "page": "2-03a-solving-problems-using-the-four-operations-on-decimals.html",
+   "heading": "2.03a",
+   "title": "Solving Problems using the Four Operations on Decimals",
+   "folder": "2.03a - Solving Problems using the Fou",
+   "combined": {
+    "path": "2.03a - Solving Problems using the Fou/2.03a - all cards.pdf",
+    "bytes": 8283785
+   },
+   "files": [
+    {
+     "path": "2.03a - Solving Problems using the Fou/Warm-Up/01 - Warm-Up.pdf",
+     "thumb": "thumbs/2.03a - Solving Problems using the Fou/Warm-Up/01 - Warm-Up.jpg",
+     "activity": "Warm-Up",
+     "label": "Warm-Up",
+     "bytes": 22515
+    },
+    {
+     "path": "2.03a - Solving Problems using the Fou/Warm-Up/02 - Example 1.pdf",
+     "thumb": "thumbs/2.03a - Solving Problems using the Fou/Warm-Up/02 - Example 1.jpg",
+     "activity": "Warm-Up",
+     "label": "Example 1",
+     "bytes": 1640183
+    },
+    {
+     "path": "2.03a - Solving Problems using the Fou/Warm-Up/03 - Example 2.pdf",
+     "thumb": "thumbs/2.03a - Solving Problems using the Fou/Warm-Up/03 - Example 2.jpg",
+     "activity": "Warm-Up",
+     "label": "Example 2",
+     "bytes": 1505697
+    },
+    {
+     "path": "2.03a - Solving Problems using the Fou/Warm-Up/04 - Multiplying Decimals.pdf",
+     "thumb": "thumbs/2.03a - Solving Problems using the Fou/Warm-Up/04 - Multiplying Decimals.jpg",
+     "activity": "Warm-Up",
+     "label": "Multiplying Decimals",
+     "bytes": 1599382
+    },
+    {
+     "path": "2.03a - Solving Problems using the Fou/Warm-Up/05 - Dividing Decimals.pdf",
+     "thumb": "thumbs/2.03a - Solving Problems using the Fou/Warm-Up/05 - Dividing Decimals.jpg",
+     "activity": "Warm-Up",
+     "label": "Dividing Decimals",
+     "bytes": 1052803
+    },
+    {
+     "path": "2.03a - Solving Problems using the Fou/Learn/01 - Sign - Solving Problems using the Four Operations on Decimals.pdf",
+     "thumb": "thumbs/2.03a - Solving Problems using the Fou/Learn/01 - Sign - Solving Problems using the Four Operations on Decimals.jpg",
+     "activity": "Learn",
+     "label": "Solving Problems using the Four Operations on Decimals",
+     "bytes": 20405
+    },
+    {
+     "path": "2.03a - Solving Problems using the Fou/Examples/01 - Example 1.pdf",
+     "thumb": "thumbs/2.03a - Solving Problems using the Fou/Examples/01 - Example 1.jpg",
+     "activity": "Examples",
+     "label": "Example 1",
+     "bytes": 1066613
+    },
+    {
+     "path": "2.03a - Solving Problems using the Fou/Examples/02 - Example 1, continued.pdf",
+     "thumb": "thumbs/2.03a - Solving Problems using the Fou/Examples/02 - Example 1, continued.jpg",
+     "activity": "Examples",
+     "label": "Example 1, continued",
+     "bytes": 1498771
+    }
+   ]
+  },
+  {
+   "page": "2-03b-solving-problems-using-the-four-operations-on-fractions.html",
+   "heading": "2.03b",
+   "title": "Solving Problems using the Four Operations on Fractions",
+   "folder": "2.03b - Solving Problems using the Fou",
+   "combined": {
+    "path": "2.03b - Solving Problems using the Fou/2.03b - all cards.pdf",
+    "bytes": 20070
+   },
+   "files": [
+    {
+     "path": "2.03b - Solving Problems using the Fou/Learn/01 - Sign - Solving Problems using the Four Operations on Fractions.pdf",
+     "thumb": "thumbs/2.03b - Solving Problems using the Fou/Learn/01 - Sign - Solving Problems using the Four Operations on Fractions.jpg",
+     "activity": "Learn",
+     "label": "Solving Problems using the Four Operations on Fractions",
+     "bytes": 20070
+    }
+   ]
+  },
+  {
+   "page": "2-04a-relating-three-decimals.html",
+   "heading": "2.04a",
+   "title": "Relating Three Decimals",
+   "folder": "2.04a - Relating Three Decimals",
+   "combined": {
+    "path": "2.04a - Relating Three Decimals/2.04a - all cards.pdf",
+    "bytes": 27035
+   },
+   "files": [
+    {
+     "path": "2.04a - Relating Three Decimals/Warm-Up/01 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/2.04a - Relating Three Decimals/Warm-Up/01 - Moment 1 - Example 1.jpg",
+     "activity": "Warm-Up",
+     "label": "Write the decimal number 36.09 in expanded form.",
+     "bytes": 20081
+    },
+    {
+     "path": "2.04a - Relating Three Decimals/Warm-Up/02 - Moment 2 - Example 2.pdf",
+     "thumb": "thumbs/2.04a - Relating Three Decimals/Warm-Up/02 - Moment 2 - Example 2.jpg",
+     "activity": "Warm-Up",
+     "label": "Write the standard form of the number 50 + 8 + 0.8 + 0.01",
+     "bytes": 19279
+    },
+    {
+     "path": "2.04a - Relating Three Decimals/Learn/01 - Sign - Relating Three Decimals.pdf",
+     "thumb": "thumbs/2.04a - Relating Three Decimals/Learn/01 - Sign - Relating Three Decimals.jpg",
+     "activity": "Learn",
+     "label": "Relating Three Decimals",
+     "bytes": 17622
+    },
+    {
+     "path": "2.04a - Relating Three Decimals/Examples/01 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/2.04a - Relating Three Decimals/Examples/01 - Moment 1 - Example 1.jpg",
+     "activity": "Examples",
+     "label": "Find the missing value in the equation x + 7.8 = 10 .",
+     "bytes": 19939
+    },
+    {
+     "path": "2.04a - Relating Three Decimals/Examples/02 - Moment 2 - Example 2.pdf",
+     "thumb": "thumbs/2.04a - Relating Three Decimals/Examples/02 - Moment 2 - Example 2.jpg",
+     "activity": "Examples",
+     "label": "Find the missing value in the equation (5.3) x = 25.44 .",
+     "bytes": 20107
+    }
+   ]
+  },
+  {
+   "page": "2-04b-relating-three-fractions.html",
+   "heading": "2.04b",
+   "title": "Relating Three Fractions",
+   "folder": "2.04b - Relating Three Fractions",
+   "combined": {
+    "path": "2.04b - Relating Three Fractions/2.04b - all cards.pdf",
+    "bytes": 18139
+   },
+   "files": [
+    {
+     "path": "2.04b - Relating Three Fractions/Learn/01 - Sign - Relating Three Fractions.pdf",
+     "thumb": "thumbs/2.04b - Relating Three Fractions/Learn/01 - Sign - Relating Three Fractions.jpg",
+     "activity": "Learn",
+     "label": "Relating Three Fractions",
+     "bytes": 18139
+    }
+   ]
+  },
+  {
+   "page": "3-01a-evaluating-numerical-expressions-with-exponents.html",
+   "heading": "3.01a",
+   "title": "Evaluating Numerical Expressions with Exponents",
+   "folder": "3.01a - Evaluating Numerical Expressio",
+   "combined": {
+    "path": "3.01a - Evaluating Numerical Expressio/3.01a - all cards.pdf",
+    "bytes": 5307433
+   },
+   "files": [
+    {
+     "path": "3.01a - Evaluating Numerical Expressio/Warm-Up/01 - Example 1.pdf",
+     "thumb": "thumbs/3.01a - Evaluating Numerical Expressio/Warm-Up/01 - Example 1.jpg",
+     "activity": "Warm-Up",
+     "label": "Example 1",
+     "bytes": 784140
+    },
+    {
+     "path": "3.01a - Evaluating Numerical Expressio/Warm-Up/02 - Moment 1 - Example 2.pdf",
+     "thumb": "thumbs/3.01a - Evaluating Numerical Expressio/Warm-Up/02 - Moment 1 - Example 2.jpg",
+     "activity": "Warm-Up",
+     "label": "Evaluate. 1.2 · 1.2 · 1.2",
+     "bytes": 17310
+    },
+    {
+     "path": "3.01a - Evaluating Numerical Expressio/Warm-Up/03 - Example 3.pdf",
+     "thumb": "thumbs/3.01a - Evaluating Numerical Expressio/Warm-Up/03 - Example 3.jpg",
+     "activity": "Warm-Up",
+     "label": "Example 3",
+     "bytes": 913381
+    },
+    {
+     "path": "3.01a - Evaluating Numerical Expressio/Learn/01 - Sign - Evaluating Numerical Expressions with Exponents.pdf",
+     "thumb": "thumbs/3.01a - Evaluating Numerical Expressio/Learn/01 - Sign - Evaluating Numerical Expressions with Exponents.jpg",
+     "activity": "Learn",
+     "label": "Evaluating Numerical Expressions with Exponents",
+     "bytes": 19441
+    },
+    {
+     "path": "3.01a - Evaluating Numerical Expressio/Examples/01 - Example 1.pdf",
+     "thumb": "thumbs/3.01a - Evaluating Numerical Expressio/Examples/01 - Example 1.jpg",
+     "activity": "Examples",
+     "label": "Example 1",
+     "bytes": 888821
+    },
+    {
+     "path": "3.01a - Evaluating Numerical Expressio/Examples/02 - Example 2.pdf",
+     "thumb": "thumbs/3.01a - Evaluating Numerical Expressio/Examples/02 - Example 2.jpg",
+     "activity": "Examples",
+     "label": "Example 2",
+     "bytes": 832954
+    },
+    {
+     "path": "3.01a - Evaluating Numerical Expressio/Examples/03 - Example 3.pdf",
+     "thumb": "thumbs/3.01a - Evaluating Numerical Expressio/Examples/03 - Example 3.jpg",
+     "activity": "Examples",
+     "label": "Example 3",
+     "bytes": 1112020
+    },
+    {
+     "path": "3.01a - Evaluating Numerical Expressio/Examples/04 - Example 4.pdf",
+     "thumb": "thumbs/3.01a - Evaluating Numerical Expressio/Examples/04 - Example 4.jpg",
+     "activity": "Examples",
+     "label": "Example 4",
+     "bytes": 858270
+    }
+   ]
+  },
+  {
+   "page": "3-01b-prime-factorization-of-a-composite-number.html",
+   "heading": "3.01b",
+   "title": "Prime Factorization of a Composite Number",
+   "folder": "3.01b - Prime Factorization of a Compo",
+   "combined": {
+    "path": "3.01b - Prime Factorization of a Compo/3.01b - all cards.pdf",
+    "bytes": 23991
+   },
+   "files": [
+    {
+     "path": "3.01b - Prime Factorization of a Compo/Warm-Up/01 - Moment 1 - Example A.pdf",
+     "thumb": "thumbs/3.01b - Prime Factorization of a Compo/Warm-Up/01 - Moment 1 - Example A.jpg",
+     "activity": "Warm-Up",
+     "label": "List the factor pairs of the number 12.",
+     "bytes": 18517
+    },
+    {
+     "path": "3.01b - Prime Factorization of a Compo/Learn/01 - Sign - Prime Factorization of a Composite Number.pdf",
+     "thumb": "thumbs/3.01b - Prime Factorization of a Compo/Learn/01 - Sign - Prime Factorization of a Composite Number.jpg",
+     "activity": "Learn",
+     "label": "Prime Factorization of a Composite Number",
+     "bytes": 19224
+    },
+    {
+     "path": "3.01b - Prime Factorization of a Compo/Examples/01 - Moment 1 - Example B.pdf",
+     "thumb": "thumbs/3.01b - Prime Factorization of a Compo/Examples/01 - Moment 1 - Example B.jpg",
+     "activity": "Examples",
+     "label": "For the number 36:",
+     "bytes": 17496
+    },
+    {
+     "path": "3.01b - Prime Factorization of a Compo/Examples/02 - Moment 2 - Example 1.pdf",
+     "thumb": "thumbs/3.01b - Prime Factorization of a Compo/Examples/02 - Moment 2 - Example 1.jpg",
+     "activity": "Examples",
+     "label": "Write the prime factorization of the number 60.",
+     "bytes": 19150
+    },
+    {
+     "path": "3.01b - Prime Factorization of a Compo/Examples/03 - Moment 3 - Example 2.pdf",
+     "thumb": "thumbs/3.01b - Prime Factorization of a Compo/Examples/03 - Moment 3 - Example 2.jpg",
+     "activity": "Examples",
+     "label": "Write the prime factorization of the number 72.",
+     "bytes": 19376
+    }
+   ]
+  },
+  {
+   "page": "3-02a-greatest-common-factors.html",
+   "heading": "3.02a",
+   "title": "Greatest Common Factors",
+   "folder": "3.02a - Greatest Common Factors",
+   "combined": {
+    "path": "3.02a - Greatest Common Factors/3.02a - all cards.pdf",
+    "bytes": 24775
+   },
+   "files": [
+    {
+     "path": "3.02a - Greatest Common Factors/Warm-Up/01 - Moment 1 - Example.pdf",
+     "thumb": "thumbs/3.02a - Greatest Common Factors/Warm-Up/01 - Moment 1 - Example.jpg",
+     "activity": "Warm-Up",
+     "label": "For the number 12 the factor pairs are:",
+     "bytes": 18444
+    },
+    {
+     "path": "3.02a - Greatest Common Factors/Learn/01 - Sign - Greatest Common Factors.pdf",
+     "thumb": "thumbs/3.02a - Greatest Common Factors/Learn/01 - Sign - Greatest Common Factors.jpg",
+     "activity": "Learn",
+     "label": "Greatest Common Factors",
+     "bytes": 17335
+    },
+    {
+     "path": "3.02a - Greatest Common Factors/Examples/01 - Moment 1 - Example 2.pdf",
+     "thumb": "thumbs/3.02a - Greatest Common Factors/Examples/01 - Moment 1 - Example 2.jpg",
+     "activity": "Examples",
+     "label": "Find the greatest common factor (GCF) of the numbers 20 and 28 using prime factors.",
+     "bytes": 19874
+    },
+    {
+     "path": "3.02a - Greatest Common Factors/Examples/02 - Moment 2 - Example 3.pdf",
+     "thumb": "thumbs/3.02a - Greatest Common Factors/Examples/02 - Moment 2 - Example 3.jpg",
+     "activity": "Examples",
+     "label": "Find the greatest common factor (GCF) of the numbers 180 and 84 using prime factors.",
+     "bytes": 20110
+    },
+    {
+     "path": "3.02a - Greatest Common Factors/Examples/03 - Moment 3 - Example 4.pdf",
+     "thumb": "thumbs/3.02a - Greatest Common Factors/Examples/03 - Moment 3 - Example 4.jpg",
+     "activity": "Examples",
+     "label": "Find the GCF for the numbers 12, 15, and 18.",
+     "bytes": 19206
+    }
+   ]
+  },
+  {
+   "page": "3-02b-least-common-multiple.html",
+   "heading": "3.02b",
+   "title": "Least Common Multiple",
+   "folder": "3.02b - Least Common Multiple",
+   "combined": {
+    "path": "3.02b - Least Common Multiple/3.02b - all cards.pdf",
+    "bytes": 24137
+   },
+   "files": [
+    {
+     "path": "3.02b - Least Common Multiple/Warm-Up/01 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/3.02b - Least Common Multiple/Warm-Up/01 - Moment 1 - Example 1.jpg",
+     "activity": "Warm-Up",
+     "label": "Find the first five multiples of the number 4.",
+     "bytes": 19043
+    },
+    {
+     "path": "3.02b - Least Common Multiple/Warm-Up/02 - Moment 2 - Example 2.pdf",
+     "thumb": "thumbs/3.02b - Least Common Multiple/Warm-Up/02 - Moment 2 - Example 2.jpg",
+     "activity": "Warm-Up",
+     "label": "Find the first eight multiples of 3.",
+     "bytes": 18779
+    },
+    {
+     "path": "3.02b - Least Common Multiple/Learn/01 - Sign - Least Common Multiple.pdf",
+     "thumb": "thumbs/3.02b - Least Common Multiple/Learn/01 - Sign - Least Common Multiple.jpg",
+     "activity": "Learn",
+     "label": "Least Common Multiple",
+     "bytes": 18324
+    },
+    {
+     "path": "3.02b - Least Common Multiple/Examples/01 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/3.02b - Least Common Multiple/Examples/01 - Moment 1 - Example 1.jpg",
+     "activity": "Examples",
+     "label": "Find the LCM for the numbers 4 and 5.",
+     "bytes": 19047
+    },
+    {
+     "path": "3.02b - Least Common Multiple/Examples/02 - Moment 2 - Example 2.pdf",
+     "thumb": "thumbs/3.02b - Least Common Multiple/Examples/02 - Moment 2 - Example 2.jpg",
+     "activity": "Examples",
+     "label": "Find the LCM for the numbers 12 and 15.",
+     "bytes": 18845
+    }
+   ]
+  },
+  {
+   "page": "3-03a-distributive-property.html",
+   "heading": "3.03a",
+   "title": "Distributive Property",
+   "folder": "3.03a - Distributive Property",
+   "combined": {
+    "path": "3.03a - Distributive Property/3.03a - all cards.pdf",
+    "bytes": 35685
+   },
+   "files": [
+    {
+     "path": "3.03a - Distributive Property/Warm-Up/01 - Example 1.pdf",
+     "thumb": "thumbs/3.03a - Distributive Property/Warm-Up/01 - Example 1.jpg",
+     "activity": "Warm-Up",
+     "label": "Example 1",
+     "bytes": 20130
+    },
+    {
+     "path": "3.03a - Distributive Property/Warm-Up/02 - Example 1.pdf",
+     "thumb": "thumbs/3.03a - Distributive Property/Warm-Up/02 - Example 1.jpg",
+     "activity": "Warm-Up",
+     "label": "Example 1",
+     "bytes": 20718
+    },
+    {
+     "path": "3.03a - Distributive Property/Warm-Up/03 - Example 2.pdf",
+     "thumb": "thumbs/3.03a - Distributive Property/Warm-Up/03 - Example 2.jpg",
+     "activity": "Warm-Up",
+     "label": "Example 2",
+     "bytes": 20176
+    },
+    {
+     "path": "3.03a - Distributive Property/Warm-Up/04 - Example 2.pdf",
+     "thumb": "thumbs/3.03a - Distributive Property/Warm-Up/04 - Example 2.jpg",
+     "activity": "Warm-Up",
+     "label": "Example 2",
+     "bytes": 20894
+    },
+    {
+     "path": "3.03a - Distributive Property/Learn/01 - Sign - Distributive Property.pdf",
+     "thumb": "thumbs/3.03a - Distributive Property/Learn/01 - Sign - Distributive Property.jpg",
+     "activity": "Learn",
+     "label": "Distributive Property",
+     "bytes": 18651
+    },
+    {
+     "path": "3.03a - Distributive Property/Examples/01 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/3.03a - Distributive Property/Examples/01 - Moment 1 - Example 1.jpg",
+     "activity": "Examples",
+     "label": "Use the distributive property to evaluate the expression 23(45 + 12) .",
+     "bytes": 20918
+    },
+    {
+     "path": "3.03a - Distributive Property/Examples/02 - Moment 2 - Example 2.pdf",
+     "thumb": "thumbs/3.03a - Distributive Property/Examples/02 - Moment 2 - Example 2.jpg",
+     "activity": "Examples",
+     "label": "Use the distributive property to evaluate the expression 15(56 + 24) .",
+     "bytes": 20917
+    }
+   ]
+  },
+  {
+   "page": "3-03b-rewrite-the-sum-of-two-whole-numbers-with-a-common-factor.html",
+   "heading": "3.03b",
+   "title": "Rewrite the Sum of Two Whole Numbers with a Common Factor",
+   "folder": "3.03b - Rewrite the Sum of Two Whole N",
+   "combined": {
+    "path": "3.03b - Rewrite the Sum of Two Whole N/3.03b - all cards.pdf",
+    "bytes": 3058869
+   },
+   "files": [
+    {
+     "path": "3.03b - Rewrite the Sum of Two Whole N/Warm-Up/01 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/3.03b - Rewrite the Sum of Two Whole N/Warm-Up/01 - Moment 1 - Example 1.jpg",
+     "activity": "Warm-Up",
+     "label": "Find the greatest common factor (GCF) of the numbers 18 and 24 by finding their factor pairs and the factors they have in common.",
+     "bytes": 20901
+    },
+    {
+     "path": "3.03b - Rewrite the Sum of Two Whole N/Warm-Up/02 - Example 2.pdf",
+     "thumb": "thumbs/3.03b - Rewrite the Sum of Two Whole N/Warm-Up/02 - Example 2.jpg",
+     "activity": "Warm-Up",
+     "label": "Example 2",
+     "bytes": 867220
+    },
+    {
+     "path": "3.03b - Rewrite the Sum of Two Whole N/Learn/01 - Sign - Rewrite the Sum of Two Whole Numbers with a Common Factor.pdf",
+     "thumb": "thumbs/3.03b - Rewrite the Sum of Two Whole N/Learn/01 - Sign - Rewrite the Sum of Two Whole Numbers with a Common Factor.jpg",
+     "activity": "Learn",
+     "label": "Rewrite the Sum of Two Whole Numbers with a Common Factor",
+     "bytes": 20007
+    },
+    {
+     "path": "3.03b - Rewrite the Sum of Two Whole N/Examples/01 - Example 1.pdf",
+     "thumb": "thumbs/3.03b - Rewrite the Sum of Two Whole N/Examples/01 - Example 1.jpg",
+     "activity": "Examples",
+     "label": "Example 1",
+     "bytes": 1216236
+    },
+    {
+     "path": "3.03b - Rewrite the Sum of Two Whole N/Examples/02 - Example 2.pdf",
+     "thumb": "thumbs/3.03b - Rewrite the Sum of Two Whole N/Examples/02 - Example 2.jpg",
+     "activity": "Examples",
+     "label": "Example 2",
+     "bytes": 1003284
+    }
+   ]
+  },
+  {
+   "page": "4-01a-converting-between-fractions-and-decimals.html",
+   "heading": "4.01a",
+   "title": "Converting Between Fractions and Decimals",
+   "folder": "4.01a - Converting Between Fractions a",
+   "combined": {
+    "path": "4.01a - Converting Between Fractions a/4.01a - all cards.pdf",
+    "bytes": 5456402
+   },
+   "files": [
+    {
+     "path": "4.01a - Converting Between Fractions a/Learn/01 - Sign - Converting Between Fractions and Decimals.pdf",
+     "thumb": "thumbs/4.01a - Converting Between Fractions a/Learn/01 - Sign - Converting Between Fractions and Decimals.jpg",
+     "activity": "Learn",
+     "label": "Converting Between Fractions and Decimals",
+     "bytes": 19305
+    },
+    {
+     "path": "4.01a - Converting Between Fractions a/Examples/01 - Example 1.pdf",
+     "thumb": "thumbs/4.01a - Converting Between Fractions a/Examples/01 - Example 1.jpg",
+     "activity": "Examples",
+     "label": "Example 1",
+     "bytes": 1148509
+    },
+    {
+     "path": "4.01a - Converting Between Fractions a/Examples/02 - Example 2.pdf",
+     "thumb": "thumbs/4.01a - Converting Between Fractions a/Examples/02 - Example 2.jpg",
+     "activity": "Examples",
+     "label": "Example 2",
+     "bytes": 936573
+    },
+    {
+     "path": "4.01a - Converting Between Fractions a/Examples/03 - Example 3.pdf",
+     "thumb": "thumbs/4.01a - Converting Between Fractions a/Examples/03 - Example 3.jpg",
+     "activity": "Examples",
+     "label": "Example 3",
+     "bytes": 1015196
+    },
+    {
+     "path": "4.01a - Converting Between Fractions a/Examples/04 - Place Value - Decimals.pdf",
+     "thumb": "thumbs/4.01a - Converting Between Fractions a/Examples/04 - Place Value - Decimals.jpg",
+     "activity": "Examples",
+     "label": "Place Value - Decimals",
+     "bytes": 24415
+    },
+    {
+     "path": "4.01a - Converting Between Fractions a/Examples/05 - Example 4.pdf",
+     "thumb": "thumbs/4.01a - Converting Between Fractions a/Examples/05 - Example 4.jpg",
+     "activity": "Examples",
+     "label": "Example 4",
+     "bytes": 750809
+    },
+    {
+     "path": "4.01a - Converting Between Fractions a/Examples/06 - Example 5.pdf",
+     "thumb": "thumbs/4.01a - Converting Between Fractions a/Examples/06 - Example 5.jpg",
+     "activity": "Examples",
+     "label": "Example 5",
+     "bytes": 924809
+    },
+    {
+     "path": "4.01a - Converting Between Fractions a/Examples/07 - Example 6.pdf",
+     "thumb": "thumbs/4.01a - Converting Between Fractions a/Examples/07 - Example 6.jpg",
+     "activity": "Examples",
+     "label": "Example 6",
+     "bytes": 755344
+    }
+   ]
+  },
+  {
+   "page": "4-01b-converting-between-fractions-decimals-and-percents.html",
+   "heading": "4.01b",
+   "title": "Converting Between Fractions, Decimals, and Percents",
+   "folder": "4.01b - Converting Between Fractions,",
+   "combined": {
+    "path": "4.01b - Converting Between Fractions,/4.01b - all cards.pdf",
+    "bytes": 2854583
+   },
+   "files": [
+    {
+     "path": "4.01b - Converting Between Fractions,/Learn/01 - Sign - Converting Between Fractions, Decimals, and Percents.pdf",
+     "thumb": "thumbs/4.01b - Converting Between Fractions,/Learn/01 - Sign - Converting Between Fractions, Decimals, and Percents.jpg",
+     "activity": "Learn",
+     "label": "Converting Between Fractions, Decimals, and Percents",
+     "bytes": 20052
+    },
+    {
+     "path": "4.01b - Converting Between Fractions,/Examples/01 - Example 1.pdf",
+     "thumb": "thumbs/4.01b - Converting Between Fractions,/Examples/01 - Example 1.jpg",
+     "activity": "Examples",
+     "label": "Example 1",
+     "bytes": 1022662
+    },
+    {
+     "path": "4.01b - Converting Between Fractions,/Examples/02 - Example 2.pdf",
+     "thumb": "thumbs/4.01b - Converting Between Fractions,/Examples/02 - Example 2.jpg",
+     "activity": "Examples",
+     "label": "Example 2",
+     "bytes": 940422
+    },
+    {
+     "path": "4.01b - Converting Between Fractions,/Examples/03 - Example 3.pdf",
+     "thumb": "thumbs/4.01b - Converting Between Fractions,/Examples/03 - Example 3.jpg",
+     "activity": "Examples",
+     "label": "Example 3",
+     "bytes": 922328
+    }
+   ]
+  },
+  {
+   "page": "4-02a-defining-writing-and-interpreting-ratios.html",
+   "heading": "4.02a",
+   "title": "Defining, Writing, and Interpreting Ratios",
+   "folder": "4.02a - Defining, Writing, and Interpr",
+   "combined": {
+    "path": "4.02a - Defining, Writing, and Interpr/4.02a - all cards.pdf",
+    "bytes": 26908
+   },
+   "files": [
+    {
+     "path": "4.02a - Defining, Writing, and Interpr/Learn/01 - Sign - Defining, Writing, and Interpreting Ratios.pdf",
+     "thumb": "thumbs/4.02a - Defining, Writing, and Interpr/Learn/01 - Sign - Defining, Writing, and Interpreting Ratios.jpg",
+     "activity": "Learn",
+     "label": "Defining, Writing, and Interpreting Ratios",
+     "bytes": 18984
+    },
+    {
+     "path": "4.02a - Defining, Writing, and Interpr/Examples/01 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/4.02a - Defining, Writing, and Interpr/Examples/01 - Moment 1 - Example 1.jpg",
+     "activity": "Examples",
+     "label": "If a recipe calls for 2 cups of flour to 1 cup of sugar, what is the ratio of flour to sugar?",
+     "bytes": 19950
+    },
+    {
+     "path": "4.02a - Defining, Writing, and Interpr/Examples/02 - Moment 2 - Example 2.pdf",
+     "thumb": "thumbs/4.02a - Defining, Writing, and Interpr/Examples/02 - Moment 2 - Example 2.jpg",
+     "activity": "Examples",
+     "label": "The ratio of boys to girls in Mrs. Starling's class is 8:17. What does this ratio represent and what is the ratio of girls to total students in the class?",
+     "bytes": 22409
+    },
+    {
+     "path": "4.02a - Defining, Writing, and Interpr/Examples/03 - Moment 3 - Example 3.pdf",
+     "thumb": "thumbs/4.02a - Defining, Writing, and Interpr/Examples/03 - Moment 3 - Example 3.jpg",
+     "activity": "Examples",
+     "label": "If you have 5 red marbles and 13 blue marbles in a bag, what is the ratio of blue marbles to total marbles?",
+     "bytes": 21186
+    }
+   ]
+  },
+  {
+   "page": "4-02b-defining-writing-and-interpreting-rates.html",
+   "heading": "4.02b",
+   "title": "Defining, Writing, and Interpreting Rates",
+   "folder": "4.02b - Defining, Writing, and Interpr",
+   "combined": {
+    "path": "4.02b - Defining, Writing, and Interpr/4.02b - all cards.pdf",
+    "bytes": 29118
+   },
+   "files": [
+    {
+     "path": "4.02b - Defining, Writing, and Interpr/Warm-Up/01 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/4.02b - Defining, Writing, and Interpr/Warm-Up/01 - Moment 1 - Example 1.jpg",
+     "activity": "Warm-Up",
+     "label": "We have 8 pounds (lb) of flour that needs to be divided into 3 containers. How much will go into each container?",
+     "bytes": 22006
+    },
+    {
+     "path": "4.02b - Defining, Writing, and Interpr/Learn/01 - Sign - Defining, Writing, and Interpreting Rates.pdf",
+     "thumb": "thumbs/4.02b - Defining, Writing, and Interpr/Learn/01 - Sign - Defining, Writing, and Interpreting Rates.jpg",
+     "activity": "Learn",
+     "label": "Defining, Writing, and Interpreting Rates",
+     "bytes": 19104
+    },
+    {
+     "path": "4.02b - Defining, Writing, and Interpr/Examples/01 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/4.02b - Defining, Writing, and Interpr/Examples/01 - Moment 1 - Example 1.jpg",
+     "activity": "Examples",
+     "label": "Baking Cookies: If it takes 2.5 cups of flour to make 25 cookies, what is the rate of flour used per cookie?",
+     "bytes": 22198
+    },
+    {
+     "path": "4.02b - Defining, Writing, and Interpr/Examples/02 - Moment 2 - Example 2.pdf",
+     "thumb": "thumbs/4.02b - Defining, Writing, and Interpr/Examples/02 - Moment 2 - Example 2.jpg",
+     "activity": "Examples",
+     "label": "Walking a dog: If you walk your dog for a total of 6 miles in 2 hours, what is the rate of miles to hours?",
+     "bytes": 21473
+    },
+    {
+     "path": "4.02b - Defining, Writing, and Interpr/Examples/03 - Moment 3 - Example 3.pdf",
+     "thumb": "thumbs/4.02b - Defining, Writing, and Interpr/Examples/03 - Moment 3 - Example 3.jpg",
+     "activity": "Examples",
+     "label": "Filling a Pool: A hose fills a swimming pool with 750 gallons of water in 5 hours. What is the rate of gallons per hour?",
+     "bytes": 21769
+    }
+   ]
+  },
+  {
+   "page": "4-02c-defining-writing-and-interpreting-unit-rates.html",
+   "heading": "4.02c",
+   "title": "Defining, Writing, and Interpreting Unit Rates",
+   "folder": "4.02c - Defining, Writing, and Interpr",
+   "combined": {
+    "path": "4.02c - Defining, Writing, and Interpr/4.02c - all cards.pdf",
+    "bytes": 230869
+   },
+   "files": [
+    {
+     "path": "4.02c - Defining, Writing, and Interpr/Warm-Up/01 - Dividing Fractions.pdf",
+     "thumb": "thumbs/4.02c - Defining, Writing, and Interpr/Warm-Up/01 - Dividing Fractions.jpg",
+     "activity": "Warm-Up",
+     "label": "Dividing Fractions",
+     "bytes": 62026
+    },
+    {
+     "path": "4.02c - Defining, Writing, and Interpr/Warm-Up/02 - Example 1.pdf",
+     "thumb": "thumbs/4.02c - Defining, Writing, and Interpr/Warm-Up/02 - Example 1.jpg",
+     "activity": "Warm-Up",
+     "label": "Example 1",
+     "bytes": 81004
+    },
+    {
+     "path": "4.02c - Defining, Writing, and Interpr/Warm-Up/03 - Example 2.pdf",
+     "thumb": "thumbs/4.02c - Defining, Writing, and Interpr/Warm-Up/03 - Example 2.jpg",
+     "activity": "Warm-Up",
+     "label": "Example 2",
+     "bytes": 113386
+    },
+    {
+     "path": "4.02c - Defining, Writing, and Interpr/Learn/01 - Sign - Defining, Writing, and Interpreting Unit Rates.pdf",
+     "thumb": "thumbs/4.02c - Defining, Writing, and Interpr/Learn/01 - Sign - Defining, Writing, and Interpreting Unit Rates.jpg",
+     "activity": "Learn",
+     "label": "Defining, Writing, and Interpreting Unit Rates",
+     "bytes": 19149
+    },
+    {
+     "path": "4.02c - Defining, Writing, and Interpr/Examples/01 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/4.02c - Defining, Writing, and Interpr/Examples/01 - Moment 1 - Example 1.jpg",
+     "activity": "Examples",
+     "label": "If 8 apples cost $4, what is the unit rate of cost per apple?",
+     "bytes": 20605
+    },
+    {
+     "path": "4.02c - Defining, Writing, and Interpr/Examples/02 - Moment 2 - Example 2.pdf",
+     "thumb": "thumbs/4.02c - Defining, Writing, and Interpr/Examples/02 - Moment 2 - Example 2.jpg",
+     "activity": "Examples",
+     "label": "If a car uses 15 gallons of fuel to travel 300 miles, what is the unit rate of miles per gallon?",
+     "bytes": 20863
+    },
+    {
+     "path": "4.02c - Defining, Writing, and Interpr/Examples/03 - Moment 3 - Example 3.pdf",
+     "thumb": "thumbs/4.02c - Defining, Writing, and Interpr/Examples/03 - Moment 3 - Example 3.jpg",
+     "activity": "Examples",
+     "label": "The cost of 2.4 pounds (lb) of oranges is $3.84. What is the unit price per pound of oranges?",
+     "bytes": 21203
+    }
+   ]
+  },
+  {
+   "page": "4-03a-part-to-part-ratio-tables.html",
+   "heading": "4.03a",
+   "title": "Part-to-Part Ratio Tables",
+   "folder": "4.03a - Part-to-Part Ratio Tables",
+   "combined": {
+    "path": "4.03a - Part-to-Part Ratio Tables/4.03a - all cards.pdf",
+    "bytes": 25560
+   },
+   "files": [
+    {
+     "path": "4.03a - Part-to-Part Ratio Tables/Warm-Up/01 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/4.03a - Part-to-Part Ratio Tables/Warm-Up/01 - Moment 1 - Example 1.jpg",
+     "activity": "Warm-Up",
+     "label": "In the Classroom: Suppose there are 12 boys and 8 girls in a class. What is the ratio of boys to girls?",
+     "bytes": 22058
+    },
+    {
+     "path": "4.03a - Part-to-Part Ratio Tables/Warm-Up/02 - Moment 2 - Example 2.pdf",
+     "thumb": "thumbs/4.03a - Part-to-Part Ratio Tables/Warm-Up/02 - Moment 2 - Example 2.jpg",
+     "activity": "Warm-Up",
+     "label": "Cooking: A recipe requires 4 cups of flour and 2 cups of sugar. What is the ratio of flour to sugar for the recipe?",
+     "bytes": 21254
+    },
+    {
+     "path": "4.03a - Part-to-Part Ratio Tables/Learn/01 - Sign - Part-to-Part Ratio Tables.pdf",
+     "thumb": "thumbs/4.03a - Part-to-Part Ratio Tables/Learn/01 - Sign - Part-to-Part Ratio Tables.jpg",
+     "activity": "Learn",
+     "label": "Part-to-Part Ratio Tables",
+     "bytes": 17657
+    }
+   ]
+  },
+  {
+   "page": "4-03b-part-to-part-to-whole-ratio-tables.html",
+   "heading": "4.03b",
+   "title": "Part-to-Part-to-Whole Ratio Tables",
+   "folder": "4.03b - Part-to-Part-to-Whole Ratio Ta",
+   "combined": {
+    "path": "4.03b - Part-to-Part-to-Whole Ratio Ta/4.03b - all cards.pdf",
+    "bytes": 26725
+   },
+   "files": [
+    {
+     "path": "4.03b - Part-to-Part-to-Whole Ratio Ta/Warm-Up/01 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/4.03b - Part-to-Part-to-Whole Ratio Ta/Warm-Up/01 - Moment 1 - Example 1.jpg",
+     "activity": "Warm-Up",
+     "label": "In the Classroom: Suppose there are 12 boys and 8 girls in a class. What is the ratio of boys to whole class?",
+     "bytes": 22551
+    },
+    {
+     "path": "4.03b - Part-to-Part-to-Whole Ratio Ta/Learn/01 - Sign - Part-to-Part-to-Whole Ratio Tables.pdf",
+     "thumb": "thumbs/4.03b - Part-to-Part-to-Whole Ratio Ta/Learn/01 - Sign - Part-to-Part-to-Whole Ratio Tables.jpg",
+     "activity": "Learn",
+     "label": "Part-to-Part-to-Whole Ratio Tables",
+     "bytes": 18196
+    },
+    {
+     "path": "4.03b - Part-to-Part-to-Whole Ratio Ta/Examples/01 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/4.03b - Part-to-Part-to-Whole Ratio Ta/Examples/01 - Moment 1 - Example 1.jpg",
+     "activity": "Examples",
+     "label": "In a garden, there are 10 roses, 15 tulips, and 5 daisies. Create a ratio table to show how you can expand your garden to include more flowers and keep the same ratios.",
+     "bytes": 22040
+    }
+   ]
+  },
+  {
+   "page": "4-04a-solving-problems-involving-percentages.html",
+   "heading": "4.04a",
+   "title": "Solving Problems Involving Percentages",
+   "folder": "4.04a - Solving Problems Involving Per",
+   "combined": {
+    "path": "4.04a - Solving Problems Involving Per/4.04a - all cards.pdf",
+    "bytes": 3164453
+   },
+   "files": [
+    {
+     "path": "4.04a - Solving Problems Involving Per/Warm-Up/01 - Example 1.pdf",
+     "thumb": "thumbs/4.04a - Solving Problems Involving Per/Warm-Up/01 - Example 1.jpg",
+     "activity": "Warm-Up",
+     "label": "Example 1",
+     "bytes": 1022511
+    },
+    {
+     "path": "4.04a - Solving Problems Involving Per/Warm-Up/02 - Example 2.pdf",
+     "thumb": "thumbs/4.04a - Solving Problems Involving Per/Warm-Up/02 - Example 2.jpg",
+     "activity": "Warm-Up",
+     "label": "Example 2",
+     "bytes": 940083
+    },
+    {
+     "path": "4.04a - Solving Problems Involving Per/Warm-Up/03 - Example 3.pdf",
+     "thumb": "thumbs/4.04a - Solving Problems Involving Per/Warm-Up/03 - Example 3.jpg",
+     "activity": "Warm-Up",
+     "label": "Example 3",
+     "bytes": 921994
+    },
+    {
+     "path": "4.04a - Solving Problems Involving Per/Learn/01 - Sign - Solving Problems Involving Percentages.pdf",
+     "thumb": "thumbs/4.04a - Solving Problems Involving Per/Learn/01 - Sign - Solving Problems Involving Percentages.jpg",
+     "activity": "Learn",
+     "label": "Solving Problems Involving Percentages",
+     "bytes": 18539
+    },
+    {
+     "path": "4.04a - Solving Problems Involving Per/Examples/01 - Example 1.pdf",
+     "thumb": "thumbs/4.04a - Solving Problems Involving Per/Examples/01 - Example 1.jpg",
+     "activity": "Examples",
+     "label": "Example 1",
+     "bytes": 132351
+    },
+    {
+     "path": "4.04a - Solving Problems Involving Per/Examples/02 - Example 1.pdf",
+     "thumb": "thumbs/4.04a - Solving Problems Involving Per/Examples/02 - Example 1.jpg",
+     "activity": "Examples",
+     "label": "Example 1",
+     "bytes": 105934
+    },
+    {
+     "path": "4.04a - Solving Problems Involving Per/Examples/03 - Example 1.pdf",
+     "thumb": "thumbs/4.04a - Solving Problems Involving Per/Examples/03 - Example 1.jpg",
+     "activity": "Examples",
+     "label": "Example 1",
+     "bytes": 71567
+    },
+    {
+     "path": "4.04a - Solving Problems Involving Per/Examples/04 - Example 2.pdf",
+     "thumb": "thumbs/4.04a - Solving Problems Involving Per/Examples/04 - Example 2.jpg",
+     "activity": "Examples",
+     "label": "Example 2",
+     "bytes": 66726
+    },
+    {
+     "path": "4.04a - Solving Problems Involving Per/Examples/05 - Moment 1 - Example 3.pdf",
+     "thumb": "thumbs/4.04a - Solving Problems Involving Per/Examples/05 - Moment 1 - Example 3.jpg",
+     "activity": "Examples",
+     "label": "76% of what number is 132?",
+     "bytes": 19526
+    }
+   ]
+  },
+  {
+   "page": "4-05a-solving-problems-involving-comparisons-mixtures-and-time.html",
+   "heading": "4.05a",
+   "title": "Solving Problems Involving Comparisons, Mixtures, and Time",
+   "folder": "4.05a - Solving Problems Involving Com",
+   "combined": {
+    "path": "4.05a - Solving Problems Involving Com/4.05a - all cards.pdf",
+    "bytes": 31653
+   },
+   "files": [
+    {
+     "path": "4.05a - Solving Problems Involving Com/Warm-Up/01 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/4.05a - Solving Problems Involving Com/Warm-Up/01 - Moment 1 - Example 1.jpg",
+     "activity": "Warm-Up",
+     "label": "If a recipe calls for 2 cups of flour to 1 cup of sugar, what is the ratio of flour to sugar?",
+     "bytes": 20353
+    },
+    {
+     "path": "4.05a - Solving Problems Involving Com/Warm-Up/02 - Moment 2 - Example 2.pdf",
+     "thumb": "thumbs/4.05a - Solving Problems Involving Com/Warm-Up/02 - Moment 2 - Example 2.jpg",
+     "activity": "Warm-Up",
+     "label": "The ratio of boys to girls in Mrs. Starling's class is 8:17. What does this ratio represent and what is the ratio of girls to total students in the class?",
+     "bytes": 22758
+    },
+    {
+     "path": "4.05a - Solving Problems Involving Com/Warm-Up/03 - Moment 3 - Example 3.pdf",
+     "thumb": "thumbs/4.05a - Solving Problems Involving Com/Warm-Up/03 - Moment 3 - Example 3.jpg",
+     "activity": "Warm-Up",
+     "label": "If you have 5 red marbles and 13 blue marbles in a bag, what is the ratio of blue marbles to total marbles?",
+     "bytes": 20956
+    },
+    {
+     "path": "4.05a - Solving Problems Involving Com/Learn/01 - Sign - Solving Problems Involving Comparisons, Mixtures, and Time.pdf",
+     "thumb": "thumbs/4.05a - Solving Problems Involving Com/Learn/01 - Sign - Solving Problems Involving Comparisons, Mixtures, and Time.jpg",
+     "activity": "Learn",
+     "label": "Solving Problems Involving Comparisons, Mixtures, and Time",
+     "bytes": 20957
+    },
+    {
+     "path": "4.05a - Solving Problems Involving Com/Examples/01 - Moment 1 - Example 2.pdf",
+     "thumb": "thumbs/4.05a - Solving Problems Involving Com/Examples/01 - Moment 1 - Example 2.jpg",
+     "activity": "Examples",
+     "label": "You want to mix a drink with a ratio of 3 parts water to 2 parts juice. How much juice do you need if you have 9 cups of water?",
+     "bytes": 22412
+    },
+    {
+     "path": "4.05a - Solving Problems Involving Com/Examples/02 - Moment 2 - Example 1.pdf",
+     "thumb": "thumbs/4.05a - Solving Problems Involving Com/Examples/02 - Moment 2 - Example 1.jpg",
+     "activity": "Examples",
+     "label": "How many hours are in 3 days?",
+     "bytes": 19306
+    },
+    {
+     "path": "4.05a - Solving Problems Involving Com/Examples/03 - Moment 3 - Example 2.pdf",
+     "thumb": "thumbs/4.05a - Solving Problems Involving Com/Examples/03 - Moment 3 - Example 2.jpg",
+     "activity": "Examples",
+     "label": "If you are in school for 480 minutes, how many hours were you in school for?",
+     "bytes": 20054
+    }
+   ]
+  },
+  {
+   "page": "4-05b-customary-conversions.html",
+   "heading": "4.05b",
+   "title": "Customary Conversions",
+   "folder": "4.05b - Customary Conversions",
+   "combined": {
+    "path": "4.05b - Customary Conversions/4.05b - all cards.pdf",
+    "bytes": 30386
+   },
+   "files": [
+    {
+     "path": "4.05b - Customary Conversions/Warm-Up/01 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/4.05b - Customary Conversions/Warm-Up/01 - Moment 1 - Example 1.jpg",
+     "activity": "Warm-Up",
+     "label": "Baking Cookies: If it takes 2.5 cups of flour to make 25 cookies, what is the rate of flour used per cookie?",
+     "bytes": 22198
+    },
+    {
+     "path": "4.05b - Customary Conversions/Warm-Up/02 - Moment 2 - Example 1.pdf",
+     "thumb": "thumbs/4.05b - Customary Conversions/Warm-Up/02 - Moment 2 - Example 1.jpg",
+     "activity": "Warm-Up",
+     "label": "If 8 apples cost $4, what is the unit rate of cost per apple?",
+     "bytes": 21117
+    },
+    {
+     "path": "4.05b - Customary Conversions/Warm-Up/03 - Moment 3 - Example 2.pdf",
+     "thumb": "thumbs/4.05b - Customary Conversions/Warm-Up/03 - Moment 3 - Example 2.jpg",
+     "activity": "Warm-Up",
+     "label": "If a car uses 15 gallons of fuel to travel 300 miles, what is the unit rate of miles per gallon?",
+     "bytes": 20945
+    },
+    {
+     "path": "4.05b - Customary Conversions/Learn/01 - Sign - Customary Conversions.pdf",
+     "thumb": "thumbs/4.05b - Customary Conversions/Learn/01 - Sign - Customary Conversions.jpg",
+     "activity": "Learn",
+     "label": "Customary Conversions",
+     "bytes": 18395
+    },
+    {
+     "path": "4.05b - Customary Conversions/Examples/01 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/4.05b - Customary Conversions/Examples/01 - Moment 1 - Example 1.jpg",
+     "activity": "Examples",
+     "label": "How many feet are in 5 miles?",
+     "bytes": 19670
+    },
+    {
+     "path": "4.05b - Customary Conversions/Examples/02 - Moment 2 - Example 2.pdf",
+     "thumb": "thumbs/4.05b - Customary Conversions/Examples/02 - Moment 2 - Example 2.jpg",
+     "activity": "Examples",
+     "label": "How many pounds are in 112 ounces?",
+     "bytes": 20186
+    },
+    {
+     "path": "4.05b - Customary Conversions/Examples/03 - Moment 3 - Example 4.pdf",
+     "thumb": "thumbs/4.05b - Customary Conversions/Examples/03 - Moment 3 - Example 4.jpg",
+     "activity": "Examples",
+     "label": "You have 7 feet of fabric and are going to cut it into smaller pieces using inches for a smaller sewing project. How many inches of fabric do you have?",
+     "bytes": 21983
+    }
+   ]
+  },
+  {
+   "page": "4-05c-metric-conversions.html",
+   "heading": "4.05c",
+   "title": "Metric Conversions",
+   "folder": "4.05c - Metric Conversions",
+   "combined": {
+    "path": "4.05c - Metric Conversions/4.05c - all cards.pdf",
+    "bytes": 27420
+   },
+   "files": [
+    {
+     "path": "4.05c - Metric Conversions/Learn/01 - Sign - Metric Conversions.pdf",
+     "thumb": "thumbs/4.05c - Metric Conversions/Learn/01 - Sign - Metric Conversions.jpg",
+     "activity": "Learn",
+     "label": "Metric Conversions",
+     "bytes": 17286
+    },
+    {
+     "path": "4.05c - Metric Conversions/Examples/01 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/4.05c - Metric Conversions/Examples/01 - Moment 1 - Example 1.jpg",
+     "activity": "Examples",
+     "label": "How many kilometers are in 3500 meters?",
+     "bytes": 19518
+    },
+    {
+     "path": "4.05c - Metric Conversions/Examples/02 - Moment 2 - Example 2.pdf",
+     "thumb": "thumbs/4.05c - Metric Conversions/Examples/02 - Moment 2 - Example 2.jpg",
+     "activity": "Examples",
+     "label": "How many milliliters are in 7.2 liters?",
+     "bytes": 18926
+    },
+    {
+     "path": "4.05c - Metric Conversions/Examples/03 - Moment 3 - Example 3.pdf",
+     "thumb": "thumbs/4.05c - Metric Conversions/Examples/03 - Moment 3 - Example 3.jpg",
+     "activity": "Examples",
+     "label": "A science experiment requires 2500 ml of water, but you have a 1-liter bottle. How many liters of water will you use?",
+     "bytes": 22419
+    },
+    {
+     "path": "4.05c - Metric Conversions/Examples/04 - Moment 4 - Example 4.pdf",
+     "thumb": "thumbs/4.05c - Metric Conversions/Examples/04 - Moment 4 - Example 4.jpg",
+     "activity": "Examples",
+     "label": "A recipe needs 500 grams of flour, but your scale measures in kilograms. How many kilograms of flour do you need?",
+     "bytes": 21343
+    }
+   ]
+  },
+  {
+   "page": "5-01a-integers-in-the-real-world.html",
+   "heading": "5.01a",
+   "title": "Integers in the Real World",
+   "folder": "5.01a - Integers in the Real World",
+   "combined": {
+    "path": "5.01a - Integers in the Real World/5.01a - all cards.pdf",
+    "bytes": 26998
+   },
+   "files": [
+    {
+     "path": "5.01a - Integers in the Real World/Learn/01 - Sign - Integers in the Real World.pdf",
+     "thumb": "thumbs/5.01a - Integers in the Real World/Learn/01 - Sign - Integers in the Real World.jpg",
+     "activity": "Learn",
+     "label": "Integers in the Real World",
+     "bytes": 18077
+    },
+    {
+     "path": "5.01a - Integers in the Real World/Examples/01 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/5.01a - Integers in the Real World/Examples/01 - Moment 1 - Example 1.jpg",
+     "activity": "Examples",
+     "label": "Represent the following situation with an integer. You are deep sea diving and dive 30 feet below sea level.",
+     "bytes": 21042
+    },
+    {
+     "path": "5.01a - Integers in the Real World/Examples/02 - Moment 2 - Example 2.pdf",
+     "thumb": "thumbs/5.01a - Integers in the Real World/Examples/02 - Moment 2 - Example 2.jpg",
+     "activity": "Examples",
+     "label": "Represent the following situation with an integer. You swim up 15 feet from your current position.",
+     "bytes": 20683
+    },
+    {
+     "path": "5.01a - Integers in the Real World/Examples/03 - Moment 3 - Example 3.pdf",
+     "thumb": "thumbs/5.01a - Integers in the Real World/Examples/03 - Moment 3 - Example 3.jpg",
+     "activity": "Examples",
+     "label": "Represent the following situation with an integer. You deposit $50 into your account.",
+     "bytes": 21306
+    },
+    {
+     "path": "5.01a - Integers in the Real World/Examples/04 - Moment 4 - Example 4.pdf",
+     "thumb": "thumbs/5.01a - Integers in the Real World/Examples/04 - Moment 4 - Example 4.jpg",
+     "activity": "Examples",
+     "label": "Represent the following situation with an integer. You spend or make a debit of $36.",
+     "bytes": 21672
+    }
+   ]
+  },
+  {
+   "page": "5-01b-adding-integers.html",
+   "heading": "5.01b",
+   "title": "Adding Integers",
+   "folder": "5.01b - Adding Integers",
+   "combined": {
+    "path": "5.01b - Adding Integers/5.01b - all cards.pdf",
+    "bytes": 27552
+   },
+   "files": [
+    {
+     "path": "5.01b - Adding Integers/Warm-Up/01 - Moment 1 - Example 2.pdf",
+     "thumb": "thumbs/5.01b - Adding Integers/Warm-Up/01 - Moment 1 - Example 2.jpg",
+     "activity": "Warm-Up",
+     "label": "Add 152 + 76",
+     "bytes": 17499
+    },
+    {
+     "path": "5.01b - Adding Integers/Learn/01 - Sign - Adding Integers.pdf",
+     "thumb": "thumbs/5.01b - Adding Integers/Learn/01 - Sign - Adding Integers.jpg",
+     "activity": "Learn",
+     "label": "Adding Integers",
+     "bytes": 17460
+    },
+    {
+     "path": "5.01b - Adding Integers/Examples/01 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/5.01b - Adding Integers/Examples/01 - Moment 1 - Example 1.jpg",
+     "activity": "Examples",
+     "label": "Add (−12) + (−18)",
+     "bytes": 18389
+    },
+    {
+     "path": "5.01b - Adding Integers/Examples/02 - Moment 2 - Example 2.pdf",
+     "thumb": "thumbs/5.01b - Adding Integers/Examples/02 - Moment 2 - Example 2.jpg",
+     "activity": "Examples",
+     "label": "Evaluate 26 + (−37)",
+     "bytes": 19074
+    },
+    {
+     "path": "5.01b - Adding Integers/Examples/03 - Moment 3 - Example 3.pdf",
+     "thumb": "thumbs/5.01b - Adding Integers/Examples/03 - Moment 3 - Example 3.jpg",
+     "activity": "Examples",
+     "label": "Evaluate −13 + 42",
+     "bytes": 18566
+    },
+    {
+     "path": "5.01b - Adding Integers/Examples/04 - Moment 4 - Example 4.pdf",
+     "thumb": "thumbs/5.01b - Adding Integers/Examples/04 - Moment 4 - Example 4.jpg",
+     "activity": "Examples",
+     "label": "Imagine the temperature is −5°C and it rises 8° . What is the new temperature after it rises?",
+     "bytes": 21320
+    }
+   ]
+  },
+  {
+   "page": "5-01c-subtracting-integers.html",
+   "heading": "5.01c",
+   "title": "Subtracting Integers",
+   "folder": "5.01c - Subtracting Integers",
+   "combined": {
+    "path": "5.01c - Subtracting Integers/5.01c - all cards.pdf",
+    "bytes": 28503
+   },
+   "files": [
+    {
+     "path": "5.01c - Subtracting Integers/Warm-Up/01 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/5.01c - Subtracting Integers/Warm-Up/01 - Moment 1 - Example 1.jpg",
+     "activity": "Warm-Up",
+     "label": "Subtract 35 − 27 .",
+     "bytes": 18356
+    },
+    {
+     "path": "5.01c - Subtracting Integers/Warm-Up/02 - Moment 2 - Example 2.pdf",
+     "thumb": "thumbs/5.01c - Subtracting Integers/Warm-Up/02 - Moment 2 - Example 2.jpg",
+     "activity": "Warm-Up",
+     "label": "Subtract 137 − 54 .",
+     "bytes": 18548
+    },
+    {
+     "path": "5.01c - Subtracting Integers/Learn/01 - Sign - Subtracting Integers.pdf",
+     "thumb": "thumbs/5.01c - Subtracting Integers/Learn/01 - Sign - Subtracting Integers.jpg",
+     "activity": "Learn",
+     "label": "Subtracting Integers",
+     "bytes": 18273
+    },
+    {
+     "path": "5.01c - Subtracting Integers/Examples/01 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/5.01c - Subtracting Integers/Examples/01 - Moment 1 - Example 1.jpg",
+     "activity": "Examples",
+     "label": "Evaluate −12 − (−18)",
+     "bytes": 18402
+    },
+    {
+     "path": "5.01c - Subtracting Integers/Examples/02 - Moment 2 - Example 2.pdf",
+     "thumb": "thumbs/5.01c - Subtracting Integers/Examples/02 - Moment 2 - Example 2.jpg",
+     "activity": "Examples",
+     "label": "Evaluate 26 − 37",
+     "bytes": 18288
+    },
+    {
+     "path": "5.01c - Subtracting Integers/Examples/03 - Moment 3 - Example 3.pdf",
+     "thumb": "thumbs/5.01c - Subtracting Integers/Examples/03 - Moment 3 - Example 3.jpg",
+     "activity": "Examples",
+     "label": "Evaluate −13 − 42",
+     "bytes": 18070
+    },
+    {
+     "path": "5.01c - Subtracting Integers/Examples/04 - Moment 4 - Example 4.pdf",
+     "thumb": "thumbs/5.01c - Subtracting Integers/Examples/04 - Moment 4 - Example 4.jpg",
+     "activity": "Examples",
+     "label": "Imagine the temperature is 10°C . Overnight the temperature drops 18° . What is the new temperature?",
+     "bytes": 21043
+    }
+   ]
+  },
+  {
+   "page": "5-02a-multiplying-integers.html",
+   "heading": "5.02a",
+   "title": "Multiplying Integers",
+   "folder": "5.02a - Multiplying Integers",
+   "combined": {
+    "path": "5.02a - Multiplying Integers/5.02a - all cards.pdf",
+    "bytes": 67131
+   },
+   "files": [
+    {
+     "path": "5.02a - Multiplying Integers/Warm-Up/01 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/5.02a - Multiplying Integers/Warm-Up/01 - Moment 1 - Example 1.jpg",
+     "activity": "Warm-Up",
+     "label": "Multiply 3 × 12",
+     "bytes": 18463
+    },
+    {
+     "path": "5.02a - Multiplying Integers/Warm-Up/02 - Example 2.pdf",
+     "thumb": "thumbs/5.02a - Multiplying Integers/Warm-Up/02 - Example 2.jpg",
+     "activity": "Warm-Up",
+     "label": "Example 2",
+     "bytes": 33703
+    },
+    {
+     "path": "5.02a - Multiplying Integers/Warm-Up/03 - Example 3.pdf",
+     "thumb": "thumbs/5.02a - Multiplying Integers/Warm-Up/03 - Example 3.jpg",
+     "activity": "Warm-Up",
+     "label": "Example 3",
+     "bytes": 40486
+    },
+    {
+     "path": "5.02a - Multiplying Integers/Learn/01 - Sign - Multiplying Integers.pdf",
+     "thumb": "thumbs/5.02a - Multiplying Integers/Learn/01 - Sign - Multiplying Integers.jpg",
+     "activity": "Learn",
+     "label": "Multiplying Integers",
+     "bytes": 18609
+    },
+    {
+     "path": "5.02a - Multiplying Integers/Examples/01 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/5.02a - Multiplying Integers/Examples/01 - Moment 1 - Example 1.jpg",
+     "activity": "Examples",
+     "label": "Find the product of −11(26) .",
+     "bytes": 18854
+    },
+    {
+     "path": "5.02a - Multiplying Integers/Examples/02 - Moment 2 - Example 2.pdf",
+     "thumb": "thumbs/5.02a - Multiplying Integers/Examples/02 - Moment 2 - Example 2.jpg",
+     "activity": "Examples",
+     "label": "Find the product of (−23)(−8) .",
+     "bytes": 19082
+    },
+    {
+     "path": "5.02a - Multiplying Integers/Examples/03 - Moment 3 - Example 3.pdf",
+     "thumb": "thumbs/5.02a - Multiplying Integers/Examples/03 - Moment 3 - Example 3.jpg",
+     "activity": "Examples",
+     "label": "You are hiking along a trail on a week-long expedition. For three days you descend 20 feet down the mountain each day. How far have you hiked in total for those 3 days?",
+     "bytes": 22246
+    }
+   ]
+  },
+  {
+   "page": "5-02b-dividing-integers.html",
+   "heading": "5.02b",
+   "title": "Dividing Integers",
+   "folder": "5.02b - Dividing Integers",
+   "combined": {
+    "path": "5.02b - Dividing Integers/5.02b - all cards.pdf",
+    "bytes": 68228
+   },
+   "files": [
+    {
+     "path": "5.02b - Dividing Integers/Warm-Up/01 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/5.02b - Dividing Integers/Warm-Up/01 - Moment 1 - Example 1.jpg",
+     "activity": "Warm-Up",
+     "label": "Divide 56 ÷ 7 .",
+     "bytes": 17857
+    },
+    {
+     "path": "5.02b - Dividing Integers/Warm-Up/02 - Example 2.pdf",
+     "thumb": "thumbs/5.02b - Dividing Integers/Warm-Up/02 - Example 2.jpg",
+     "activity": "Warm-Up",
+     "label": "Example 2",
+     "bytes": 57175
+    },
+    {
+     "path": "5.02b - Dividing Integers/Learn/01 - Sign - Dividing Integers.pdf",
+     "thumb": "thumbs/5.02b - Dividing Integers/Learn/01 - Sign - Dividing Integers.jpg",
+     "activity": "Learn",
+     "label": "Dividing Integers",
+     "bytes": 18198
+    },
+    {
+     "path": "5.02b - Dividing Integers/Examples/01 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/5.02b - Dividing Integers/Examples/01 - Moment 1 - Example 1.jpg",
+     "activity": "Examples",
+     "label": "Find the quotient of −266 ÷ −38 .",
+     "bytes": 19445
+    },
+    {
+     "path": "5.02b - Dividing Integers/Examples/02 - Moment 2 - Example 3.pdf",
+     "thumb": "thumbs/5.02b - Dividing Integers/Examples/02 - Moment 2 - Example 3.jpg",
+     "activity": "Examples",
+     "label": "You made a total withdrawal of $240 over 8 days. How much money did you withdraw each day?",
+     "bytes": 21345
+    }
+   ]
+  },
+  {
+   "page": "5-03a-evaluating-algebraic-expressions-using-substitution-and-order-of-operations.html",
+   "heading": "5.03a",
+   "title": "Evaluating Algebraic Expressions using Substitution and Order of Operations",
+   "folder": "5.03a - Evaluating Algebraic Expressio",
+   "combined": {
+    "path": "5.03a - Evaluating Algebraic Expressio/5.03a - all cards.pdf",
+    "bytes": 27032
+   },
+   "files": [
+    {
+     "path": "5.03a - Evaluating Algebraic Expressio/Warm-Up/01 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/5.03a - Evaluating Algebraic Expressio/Warm-Up/01 - Moment 1 - Example 1.jpg",
+     "activity": "Warm-Up",
+     "label": "Evaluate. 8 · (5 + 6)",
+     "bytes": 18352
+    },
+    {
+     "path": "5.03a - Evaluating Algebraic Expressio/Warm-Up/02 - Moment 2 - Example 2.pdf",
+     "thumb": "thumbs/5.03a - Evaluating Algebraic Expressio/Warm-Up/02 - Moment 2 - Example 2.jpg",
+     "activity": "Warm-Up",
+     "label": "Evaluate. 16 − 9 + 12 · 5",
+     "bytes": 18348
+    },
+    {
+     "path": "5.03a - Evaluating Algebraic Expressio/Warm-Up/03 - Moment 3 - Example 3.pdf",
+     "thumb": "thumbs/5.03a - Evaluating Algebraic Expressio/Warm-Up/03 - Moment 3 - Example 3.jpg",
+     "activity": "Warm-Up",
+     "label": "Evaluate. 90 ÷ 10 · 28 − 1",
+     "bytes": 18760
+    },
+    {
+     "path": "5.03a - Evaluating Algebraic Expressio/Learn/01 - Sign - Evaluating Algebraic Expressions using Substitution and Order of Opera.pdf",
+     "thumb": "thumbs/5.03a - Evaluating Algebraic Expressio/Learn/01 - Sign - Evaluating Algebraic Expressions using Substitution and Order of Opera.jpg",
+     "activity": "Learn",
+     "label": "Evaluating Algebraic Expressions using Substitution and Order of Operations",
+     "bytes": 20492
+    },
+    {
+     "path": "5.03a - Evaluating Algebraic Expressio/Examples/01 - Moment 1 - Example 2.pdf",
+     "thumb": "thumbs/5.03a - Evaluating Algebraic Expressio/Examples/01 - Moment 1 - Example 2.jpg",
+     "activity": "Examples",
+     "label": "Evaluate the given expression when h = 4 . 17 − 6 h + 2(3 + h )",
+     "bytes": 21316
+    }
+   ]
+  }
+ ]
+}

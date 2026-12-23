@@ -1,0 +1,1897 @@
+{
+ "module": "M/J Grade 6 Mathematics",
+ "note": "Semester 1 sparkle lessons (1.01a to 5.03a). Per lesson: a title sign, every picture the lesson shows, and each worked example's question when it is plain text. The owl logo, the teacher portrait and figures drawn in HTML are left out.",
+ "look": {
+  "accent": "#C7922C",
+  "paper": "#F6F7FC",
+  "ink": "#0E1C42",
+  "muted": "#5d6883"
+ },
+ "lessons": [
+  {
+   "page": "1-01a-defining-identifying-rational-numbers.html",
+   "heading": "1.01a",
+   "title": "Defining & Identifying Rational Numbers",
+   "folder": "1.01a - Defining & Identifying Rationa",
+   "activities": [
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Defining & Identifying Rational Numbers"
+      },
+      {
+       "type": "picture",
+       "img": "MAT07M01L01aIMGSetsofNumbers.png",
+       "label": "Rational Numbers - ℚ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "1-01b-concept-of-opposite-and-representing-opposite-quantities.html",
+   "heading": "1.01b",
+   "title": "Concept of Opposite and Representing Opposite Quantities",
+   "folder": "1.01b - Concept of Opposite and Repres",
+   "activities": [
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Concept of Opposite and Representing Opposite Quantities"
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M01L01bIMGOppositesonNumLine1.png",
+       "label": "Scenario 1: Elevation"
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M01L01bIMGOppositesonNumLine2.png",
+       "label": "Scenario 2: Bank Account Balance"
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M01L01bIMGOppositesonNumLine3.png",
+       "label": "Scenario 3: Temperature"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "MAT06M01L01bIMGOppositesonNumLineExp1.png",
+       "label": "Example 1"
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M01L01bIMGOppositesonNumLineExp2.png",
+       "label": "Example 2"
+      },
+      {
+       "type": "moment",
+       "text": "Bank Account: If you deposited $30 into your bank account, what would the opposite be?",
+       "short": "Example 3",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Adding 6 vs. Subtracting 10",
+       "short": "Example A",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Spending $50 vs. Depositing $42",
+       "short": "Example B",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "1-01c-comparing-opposite-quantities-the-meaning-of-zero.html",
+   "heading": "1.01c",
+   "title": "Comparing Opposite Quantities & The Meaning of Zero",
+   "folder": "1.01c - Comparing Opposite Quantities",
+   "activities": [
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Comparing Opposite Quantities & The Meaning of Zero"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Compare +7 and -3:",
+       "short": "Mathematical Example",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Finances: Depositing $20 (adding 20) is better than owing $15 (subtracting 15).",
+       "short": "Real-World Example",
+       "imgs": []
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M01L01cIMGNumberLine1.png",
+       "label": "Practice Problem 1: Representing Opposites"
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M01L01cIMGNumberLine2.png",
+       "label": "Practice Problem 1: Representing Opposites"
+      },
+      {
+       "type": "moment",
+       "text": "Explain what zero means in your bank account.",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M01L01cIMGNumberLine3.png",
+       "label": "Practice Problem 3: Comparing Quantities"
+      },
+      {
+       "type": "moment",
+       "text": "Compare spending $30 (subtracting 30) and depositing $15 (adding 15).",
+       "short": "Practice Problem 3: Comparing Quantities",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "1-02a-plotting-rational-numbers.html",
+   "heading": "1.02a",
+   "title": "Plotting Rational Numbers",
+   "folder": "1.02a - Plotting Rational Numbers",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "MAT07M01L02aIMGPKCPlottingDecimals1.jpg",
+       "label": "Example 1"
+      },
+      {
+       "type": "picture",
+       "img": "MAT07M01L02aIMGPKCPlottingDecimals2.jpg",
+       "label": "Example 2"
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Plotting Rational Numbers"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "MAT06M01L01bIMGPlottingDecimals.png",
+       "label": "Example 1"
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M01L01bIMGPlottingFractions.png",
+       "label": "Example 2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "1-02b-comparing-and-ordering-rational-numbers.html",
+   "heading": "1.02b",
+   "title": "Comparing and Ordering Rational Numbers",
+   "folder": "1.02b - Comparing and Ordering Rationa",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "MAT06M01L01cIMGPKCCompareFractions.jpg",
+       "label": "Example 1"
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M01L01cPKCComparingFractions2.jpg",
+       "label": "Example 2"
+      },
+      {
+       "type": "moment",
+       "text": "Let's compare 0.45 and 0.42.",
+       "short": "Example 3",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Comparing and Ordering Rational Numbers"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "MAT06M01L01cIMGComparingDecimals.jpg",
+       "label": "Example 1"
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M01L01cIMGComparingRational.jpg",
+       "label": "Example 3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "1-03a-defining-finding-absolute-values.html",
+   "heading": "1.03a",
+   "title": "Defining & Finding Absolute Values",
+   "folder": "1.03a - Defining & Finding Absolute Va",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "MAT06M01L03aIMGPKCWholeNumdist.png",
+       "label": "Example"
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M01L03aIMGPKCFractionNumdist.png",
+       "label": "Example"
+      },
+      {
+       "type": "moment",
+       "text": "Find the distance of 4.25 from 0.",
+       "short": "Example",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Defining & Finding Absolute Values"
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M01L03aIMGDistance.png",
+       "label": "Learn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "1-03b-compare-absolute-value-numbers.html",
+   "heading": "1.03b",
+   "title": "Compare Absolute Value Numbers",
+   "folder": "1.03b - Compare Absolute Value Numbers",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Write an inequality statement to compare the numbers 2.42 and 2.47 .",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Write an inequality statement to compare the numbers 3.4 and 3.04 .",
+       "short": "Example 2",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Compare Absolute Value Numbers"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Compare |−8| and |6| .",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Which is smaller, |−2| or |1| ?",
+       "short": "Example 2",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "1-03c-solve-problems-with-absolute-values.html",
+   "heading": "1.03c",
+   "title": "Solve Problems with Absolute Values",
+   "folder": "1.03c - Solve Problems with Absolute V",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "If the temperature changes by −7°C , what does this mean?",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "If you dove -35 feet, what does this mean?",
+       "short": "Example 2",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Solve Problems with Absolute Values"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "2-01a-multiplying-decimals.html",
+   "heading": "2.01a",
+   "title": "Multiplying Decimals",
+   "folder": "2.01a - Multiplying Decimals",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "MAT06M02L01aIMGPKCPlaceValue1.png",
+       "label": "Warm-Up"
+      },
+      {
+       "type": "moment",
+       "text": "Find the product. 6.25 × 0.1",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M02L01aIMGPKCPlaceValue2.png",
+       "label": "Warm-Up"
+      },
+      {
+       "type": "moment",
+       "text": "Find the product. 78.54 × 0.01",
+       "short": "Example 2",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Multiplying Decimals"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "MAT06M02L01aIMGMultiplyingDecimals1.jpg",
+       "label": "Example 1"
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M02L01aIMGMultiplyingDecimals2.jpg",
+       "label": "Example 3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "2-01b-dividing-decimals.html",
+   "heading": "2.01b",
+   "title": "Dividing Decimals",
+   "folder": "2.01b - Dividing Decimals",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Find the quotient of 9.34 ÷ 0.1 .",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Find the quotient of 23.764 ÷ 0.01",
+       "short": "Example 2",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Dividing Decimals"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "MAT06M02L01bIMGDividng1.jpg",
+       "label": "Example 1"
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M02L01bIMGDividing2.jpg",
+       "label": "Example 2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "2-02a-multiplying-fractions.html",
+   "heading": "2.02a",
+   "title": "Multiplying Fractions",
+   "folder": "2.02a - Multiplying Fractions",
+   "activities": [
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Multiplying Fractions"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "2-02b-dividing-fractions.html",
+   "heading": "2.02b",
+   "title": "Dividing Fractions",
+   "folder": "2.02b - Dividing Fractions",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Find the reciprocal of 13 and multiply them.",
+       "short": "Example 3",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Dividing Fractions"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "2-03a-solving-problems-using-the-four-operations-on-decimals.html",
+   "heading": "2.03a",
+   "title": "Solving Problems using the Four Operations on Decimals",
+   "folder": "2.03a - Solving Problems using the Fou",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "MAT06M02L03aIMGPKCPlaceValue.png",
+       "label": "Warm-Up"
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M02L03aIMGPKCAdding.jpg",
+       "label": "Example 1"
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M02L03aIMGPKCSubtracting.jpg",
+       "label": "Example 2"
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M02L03aIMGPKCMultiplying.jpg",
+       "label": "Multiplying Decimals"
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M02L03aIMGPKCDividing.jpg",
+       "label": "Dividing Decimals"
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Solving Problems using the Four Operations on Decimals"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "MAT06M02L03aIMGDecimals1.jpg",
+       "label": "Example 1"
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M02L03aIMGDecimals2.jpg",
+       "label": "Example 1, continued"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "2-03b-solving-problems-using-the-four-operations-on-fractions.html",
+   "heading": "2.03b",
+   "title": "Solving Problems using the Four Operations on Fractions",
+   "folder": "2.03b - Solving Problems using the Fou",
+   "activities": [
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Solving Problems using the Four Operations on Fractions"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "2-04a-relating-three-decimals.html",
+   "heading": "2.04a",
+   "title": "Relating Three Decimals",
+   "folder": "2.04a - Relating Three Decimals",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Write the decimal number 36.09 in expanded form.",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Write the standard form of the number 50 + 8 + 0.8 + 0.01",
+       "short": "Example 2",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Relating Three Decimals"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Find the missing value in the equation x + 7.8 = 10 .",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Find the missing value in the equation (5.3) x = 25.44 .",
+       "short": "Example 2",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "2-04b-relating-three-fractions.html",
+   "heading": "2.04b",
+   "title": "Relating Three Fractions",
+   "folder": "2.04b - Relating Three Fractions",
+   "activities": [
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Relating Three Fractions"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "3-01a-evaluating-numerical-expressions-with-exponents.html",
+   "heading": "3.01a",
+   "title": "Evaluating Numerical Expressions with Exponents",
+   "folder": "3.01a - Evaluating Numerical Expressio",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "MAT06M03L01aIMGPKCWholeNum.jpg",
+       "label": "Example 1"
+      },
+      {
+       "type": "moment",
+       "text": "Evaluate. 1.2 · 1.2 · 1.2",
+       "short": "Example 2",
+       "imgs": []
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M03L01aIMGPKCFraction.jpg",
+       "label": "Example 3"
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Evaluating Numerical Expressions with Exponents"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "MAT06M03L01aIMGExponents1.jpg",
+       "label": "Example 1"
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M03L01aIMGExponents2.jpg",
+       "label": "Example 2"
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M03L01aIMGExponents3.jpg",
+       "label": "Example 3"
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M03L01aIMGExponents4.jpg",
+       "label": "Example 4"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "3-01b-prime-factorization-of-a-composite-number.html",
+   "heading": "3.01b",
+   "title": "Prime Factorization of a Composite Number",
+   "folder": "3.01b - Prime Factorization of a Compo",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "List the factor pairs of the number 12.",
+       "short": "Example A",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Prime Factorization of a Composite Number"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "For the number 36:",
+       "short": "Example B",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Write the prime factorization of the number 60.",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Write the prime factorization of the number 72.",
+       "short": "Example 2",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "3-02a-greatest-common-factors.html",
+   "heading": "3.02a",
+   "title": "Greatest Common Factors",
+   "folder": "3.02a - Greatest Common Factors",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "For the number 12 the factor pairs are:",
+       "short": "Example",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Greatest Common Factors"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Find the greatest common factor (GCF) of the numbers 20 and 28 using prime factors.",
+       "short": "Example 2",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Find the greatest common factor (GCF) of the numbers 180 and 84 using prime factors.",
+       "short": "Example 3",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Find the GCF for the numbers 12, 15, and 18.",
+       "short": "Example 4",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "3-02b-least-common-multiple.html",
+   "heading": "3.02b",
+   "title": "Least Common Multiple",
+   "folder": "3.02b - Least Common Multiple",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Find the first five multiples of the number 4.",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Find the first eight multiples of 3.",
+       "short": "Example 2",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Least Common Multiple"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Find the LCM for the numbers 4 and 5.",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Find the LCM for the numbers 12 and 15.",
+       "short": "Example 2",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "3-03a-distributive-property.html",
+   "heading": "3.03a",
+   "title": "Distributive Property",
+   "folder": "3.03a - Distributive Property",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "image.png",
+       "label": "Example 1"
+      },
+      {
+       "type": "picture",
+       "img": "image-1.png",
+       "label": "Example 1"
+      },
+      {
+       "type": "picture",
+       "img": "image-2.png",
+       "label": "Example 2"
+      },
+      {
+       "type": "picture",
+       "img": "image-3.png",
+       "label": "Example 2"
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Distributive Property"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Use the distributive property to evaluate the expression 23(45 + 12) .",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Use the distributive property to evaluate the expression 15(56 + 24) .",
+       "short": "Example 2",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "3-03b-rewrite-the-sum-of-two-whole-numbers-with-a-common-factor.html",
+   "heading": "3.03b",
+   "title": "Rewrite the Sum of Two Whole Numbers with a Common Factor",
+   "folder": "3.03b - Rewrite the Sum of Two Whole N",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Find the greatest common factor (GCF) of the numbers 18 and 24 by finding their factor pairs and the factors they have in common.",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M03L02aIMGGCF1.jpg",
+       "label": "Example 2"
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Rewrite the Sum of Two Whole Numbers with a Common Factor"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "MAT06M03L03bIMGSum1.jpg",
+       "label": "Example 1"
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M03L03bIMGSum2.jpg",
+       "label": "Example 2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "4-01a-converting-between-fractions-and-decimals.html",
+   "heading": "4.01a",
+   "title": "Converting Between Fractions and Decimals",
+   "folder": "4.01a - Converting Between Fractions a",
+   "activities": [
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Converting Between Fractions and Decimals"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "MAT06M04L01aIMGFractiontoDecimal1.jpg",
+       "label": "Example 1"
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M04L01aIMGFractiontoDecimal2.jpg",
+       "label": "Example 2"
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M04L01aIMGFractiontoDecimal3.jpg",
+       "label": "Example 3"
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M04L01aIMGPlaceValueChart.png",
+       "label": "Place Value - Decimals"
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M04L01aIMGDecimaltoFraction1.jpg",
+       "label": "Example 4"
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M04L01aIMGDecimaltoFraction2.jpg",
+       "label": "Example 5"
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M04L01aIMGDecimaltoFraction3.jpg",
+       "label": "Example 6"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "4-01b-converting-between-fractions-decimals-and-percents.html",
+   "heading": "4.01b",
+   "title": "Converting Between Fractions, Decimals, and Percents",
+   "folder": "4.01b - Converting Between Fractions,",
+   "activities": [
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Converting Between Fractions, Decimals, and Percents"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "MAT06M04L01bIMGConverting1.jpg",
+       "label": "Example 1"
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M04L01bIMGConverting2.jpg",
+       "label": "Example 2"
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M04L01bIMGConverting3.jpg",
+       "label": "Example 3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "4-02a-defining-writing-and-interpreting-ratios.html",
+   "heading": "4.02a",
+   "title": "Defining, Writing, and Interpreting Ratios",
+   "folder": "4.02a - Defining, Writing, and Interpr",
+   "activities": [
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Defining, Writing, and Interpreting Ratios"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "If a recipe calls for 2 cups of flour to 1 cup of sugar, what is the ratio of flour to sugar?",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "The ratio of boys to girls in Mrs. Starling's class is 8:17. What does this ratio represent and what is the ratio of girls to total students in the class?",
+       "short": "Example 2",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "If you have 5 red marbles and 13 blue marbles in a bag, what is the ratio of blue marbles to total marbles?",
+       "short": "Example 3",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "4-02b-defining-writing-and-interpreting-rates.html",
+   "heading": "4.02b",
+   "title": "Defining, Writing, and Interpreting Rates",
+   "folder": "4.02b - Defining, Writing, and Interpr",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "We have 8 pounds (lb) of flour that needs to be divided into 3 containers. How much will go into each container?",
+       "short": "Example 1",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Defining, Writing, and Interpreting Rates"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Baking Cookies: If it takes 2.5 cups of flour to make 25 cookies, what is the rate of flour used per cookie?",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Walking a dog: If you walk your dog for a total of 6 miles in 2 hours, what is the rate of miles to hours?",
+       "short": "Example 2",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Filling a Pool: A hose fills a swimming pool with 750 gallons of water in 5 hours. What is the rate of gallons per hour?",
+       "short": "Example 3",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "4-02c-defining-writing-and-interpreting-unit-rates.html",
+   "heading": "4.02c",
+   "title": "Defining, Writing, and Interpreting Unit Rates",
+   "folder": "4.02c - Defining, Writing, and Interpr",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "MAT06M04L02cIMGPKCDivide1.png",
+       "label": "Dividing Fractions"
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M04L02cIMGPKCDivide2.png",
+       "label": "Example 1"
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M04L02cIMGPKCDivide3.png",
+       "label": "Example 2"
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Defining, Writing, and Interpreting Unit Rates"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "If 8 apples cost $4, what is the unit rate of cost per apple?",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "If a car uses 15 gallons of fuel to travel 300 miles, what is the unit rate of miles per gallon?",
+       "short": "Example 2",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "The cost of 2.4 pounds (lb) of oranges is $3.84. What is the unit price per pound of oranges?",
+       "short": "Example 3",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "4-03a-part-to-part-ratio-tables.html",
+   "heading": "4.03a",
+   "title": "Part-to-Part Ratio Tables",
+   "folder": "4.03a - Part-to-Part Ratio Tables",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "In the Classroom: Suppose there are 12 boys and 8 girls in a class. What is the ratio of boys to girls?",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Cooking: A recipe requires 4 cups of flour and 2 cups of sugar. What is the ratio of flour to sugar for the recipe?",
+       "short": "Example 2",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Part-to-Part Ratio Tables"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "4-03b-part-to-part-to-whole-ratio-tables.html",
+   "heading": "4.03b",
+   "title": "Part-to-Part-to-Whole Ratio Tables",
+   "folder": "4.03b - Part-to-Part-to-Whole Ratio Ta",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "In the Classroom: Suppose there are 12 boys and 8 girls in a class. What is the ratio of boys to whole class?",
+       "short": "Example 1",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Part-to-Part-to-Whole Ratio Tables"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "In a garden, there are 10 roses, 15 tulips, and 5 daisies. Create a ratio table to show how you can expand your garden to include more flowers and keep the same ratios.",
+       "short": "Example 1",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "4-04a-solving-problems-involving-percentages.html",
+   "heading": "4.04a",
+   "title": "Solving Problems Involving Percentages",
+   "folder": "4.04a - Solving Problems Involving Per",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "MAT06M04L01bIMGConverting1.jpg",
+       "label": "Example 1"
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M04L01bIMGConverting2.jpg",
+       "label": "Example 2"
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M04L01bIMGConverting3.jpg",
+       "label": "Example 3"
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Solving Problems Involving Percentages"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "MAT06M04L01aIMGBarModel.png",
+       "label": "Example 1"
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M04L01aIMGComparison.png",
+       "label": "Example 1"
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M04L01aIMGEquation.png",
+       "label": "Example 1"
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M04L04aIMGExample2.png",
+       "label": "Example 2"
+      },
+      {
+       "type": "moment",
+       "text": "76% of what number is 132?",
+       "short": "Example 3",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "4-05a-solving-problems-involving-comparisons-mixtures-and-time.html",
+   "heading": "4.05a",
+   "title": "Solving Problems Involving Comparisons, Mixtures, and Time",
+   "folder": "4.05a - Solving Problems Involving Com",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "If a recipe calls for 2 cups of flour to 1 cup of sugar, what is the ratio of flour to sugar?",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "The ratio of boys to girls in Mrs. Starling's class is 8:17. What does this ratio represent and what is the ratio of girls to total students in the class?",
+       "short": "Example 2",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "If you have 5 red marbles and 13 blue marbles in a bag, what is the ratio of blue marbles to total marbles?",
+       "short": "Example 3",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Solving Problems Involving Comparisons, Mixtures, and Time"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "You want to mix a drink with a ratio of 3 parts water to 2 parts juice. How much juice do you need if you have 9 cups of water?",
+       "short": "Example 2",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "How many hours are in 3 days?",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "If you are in school for 480 minutes, how many hours were you in school for?",
+       "short": "Example 2",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "4-05b-customary-conversions.html",
+   "heading": "4.05b",
+   "title": "Customary Conversions",
+   "folder": "4.05b - Customary Conversions",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Baking Cookies: If it takes 2.5 cups of flour to make 25 cookies, what is the rate of flour used per cookie?",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "If 8 apples cost $4, what is the unit rate of cost per apple?",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "If a car uses 15 gallons of fuel to travel 300 miles, what is the unit rate of miles per gallon?",
+       "short": "Example 2",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Customary Conversions"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "How many feet are in 5 miles?",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "How many pounds are in 112 ounces?",
+       "short": "Example 2",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "You have 7 feet of fabric and are going to cut it into smaller pieces using inches for a smaller sewing project. How many inches of fabric do you have?",
+       "short": "Example 4",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "4-05c-metric-conversions.html",
+   "heading": "4.05c",
+   "title": "Metric Conversions",
+   "folder": "4.05c - Metric Conversions",
+   "activities": [
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Metric Conversions"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "How many kilometers are in 3500 meters?",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "How many milliliters are in 7.2 liters?",
+       "short": "Example 2",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "A science experiment requires 2500 ml of water, but you have a 1-liter bottle. How many liters of water will you use?",
+       "short": "Example 3",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "A recipe needs 500 grams of flour, but your scale measures in kilograms. How many kilograms of flour do you need?",
+       "short": "Example 4",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "5-01a-integers-in-the-real-world.html",
+   "heading": "5.01a",
+   "title": "Integers in the Real World",
+   "folder": "5.01a - Integers in the Real World",
+   "activities": [
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Integers in the Real World"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Represent the following situation with an integer. You are deep sea diving and dive 30 feet below sea level.",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Represent the following situation with an integer. You swim up 15 feet from your current position.",
+       "short": "Example 2",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Represent the following situation with an integer. You deposit $50 into your account.",
+       "short": "Example 3",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Represent the following situation with an integer. You spend or make a debit of $36.",
+       "short": "Example 4",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "5-01b-adding-integers.html",
+   "heading": "5.01b",
+   "title": "Adding Integers",
+   "folder": "5.01b - Adding Integers",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Add 152 + 76",
+       "short": "Example 2",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Adding Integers"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Add (−12) + (−18)",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Evaluate 26 + (−37)",
+       "short": "Example 2",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Evaluate −13 + 42",
+       "short": "Example 3",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Imagine the temperature is −5°C and it rises 8° . What is the new temperature after it rises?",
+       "short": "Example 4",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "5-01c-subtracting-integers.html",
+   "heading": "5.01c",
+   "title": "Subtracting Integers",
+   "folder": "5.01c - Subtracting Integers",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Subtract 35 − 27 .",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Subtract 137 − 54 .",
+       "short": "Example 2",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Subtracting Integers"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Evaluate −12 − (−18)",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Evaluate 26 − 37",
+       "short": "Example 2",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Evaluate −13 − 42",
+       "short": "Example 3",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Imagine the temperature is 10°C . Overnight the temperature drops 18° . What is the new temperature?",
+       "short": "Example 4",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "5-02a-multiplying-integers.html",
+   "heading": "5.02a",
+   "title": "Multiplying Integers",
+   "folder": "5.02a - Multiplying Integers",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Multiply 3 × 12",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M05L02aIMGPKCMult1.png",
+       "label": "Example 2"
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M05L02aIMGPKCMult2.png",
+       "label": "Example 3"
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Multiplying Integers"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Find the product of −11(26) .",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Find the product of (−23)(−8) .",
+       "short": "Example 2",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "You are hiking along a trail on a week-long expedition. For three days you descend 20 feet down the mountain each day. How far have you hiked in total for those 3 days?",
+       "short": "Example 3",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "5-02b-dividing-integers.html",
+   "heading": "5.02b",
+   "title": "Dividing Integers",
+   "folder": "5.02b - Dividing Integers",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Divide 56 ÷ 7 .",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "picture",
+       "img": "MAT06M05L02bIMGPKCDivide1.png",
+       "label": "Example 2"
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Dividing Integers"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Find the quotient of −266 ÷ −38 .",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "You made a total withdrawal of $240 over 8 days. How much money did you withdraw each day?",
+       "short": "Example 3",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "5-03a-evaluating-algebraic-expressions-using-substitution-and-order-of-operations.html",
+   "heading": "5.03a",
+   "title": "Evaluating Algebraic Expressions using Substitution and Order of Operations",
+   "folder": "5.03a - Evaluating Algebraic Expressio",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Evaluate. 8 · (5 + 6)",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Evaluate. 16 − 9 + 12 · 5",
+       "short": "Example 2",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Evaluate. 90 ÷ 10 · 28 − 1",
+       "short": "Example 3",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Evaluating Algebraic Expressions using Substitution and Order of Operations"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Evaluate the given expression when h = 4 . 17 − 6 h + 2(3 + h )",
+       "short": "Example 2",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
