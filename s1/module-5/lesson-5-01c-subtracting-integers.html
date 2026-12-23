@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 5.01c Subtracting Integers</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">GRADE 6 MATHEMATICS</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q2 &middot; Module 5</div>
+        <div style="font-size: 13px; color: #666;">Integers</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">5.01c</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Integers</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">5.01c</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Subtracting Integers</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Difference:</strong> <span>The result of subtracting one number from another. For example, the difference between 8 and 3 is 5, because 8 - 3 = 5.</span></p>
+<p><strong>Integer:</strong> <span>A whole number that can be positive, negative, or zero. Examples of integers include -3, 0, and 4. Integers do not include fractions or decimals.</span></p>
+<p><strong>Negative Number:</strong> <span>A number less than zero, often represented with a minus sign (-). For example, -5 is a negative number. Negative numbers are located to the left of zero on a number line.</span></p>
+<p><strong>Number Line:</strong> <span>A line that shows numbers in increasing order, typically with zero in the middle, positive numbers to the right, and negative numbers to the left. It is used to represent numbers and their relationships visually.</span></p>
+<p><strong>Opposite Quantities:</strong> <span>Two numbers that are the same distance from zero on the number line but in opposite directions. For example, -7 and 7 are opposite quantities because they are both 7 units away from zero but on opposite sides of the number line.</span></p>
+<p><strong>Positive Number:</strong> <span>A number greater than zero, often represented without a sign or with a plus sign (+). For example, 5 is a positive number. Positive numbers are located to the right of zero on a number line.</span></p>
+<p><strong>Sum:</strong> <span>The result of adding two or more numbers together. For example, the sum of 2 and 3 is 5, because 2 + 3 = 5.</span></p>
+<p><strong>Whole Number:</strong> <span>A non-negative integer, including zero. Whole numbers include 0, 1, 2, 3, etc. They do not include negative numbers, fractions, or decimals.</span></p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p><span>Today, we're going to explore how to subtract integers and how to solve real-world problems involving integers and subtraction. When subtracting integers, we can subtract a negative from a negative or a negative from a positive. We will explore what happens when subtracting a negative as this creates a double negative. We can also subtract a positive from a negative or a positive from a smaller positive. We are going to explore all these examples using two-color counters and number lines to understand the rules for subtracting integers and determining the sign of the answer. </span>In a previous lesson, we learned what opposite quantities are and began exploring positive and negative numbers on a number line. As we get ready to explore subtracting integers, it is important to remember how we can represent integers from real-world situations.</p>
+<h4><strong><br>Understanding Integers</strong></h4>
+<p>An <strong>integer</strong> is a type of number that can be positive (like 5 or 15), negative (like -3 or -8), or zero (0). Unlike fractions or decimals, integers are whole numbers without any fractional parts.</p>
+<p>Now, we will explore subtracting integers. Let's begin by watching this video.</p>
+<p><video controls preload="metadata" style="width: 640px; height: 360px; display: inline-block;" title="MAT06 M5 L1c P1.mp4" data-media-type="video" allowfullscreen="allowfullscreen" allow="fullscreen" data-titletext="MAT06 M5 L1c P1.mp4" data-media-id="m-3hp1bcgAaQ6QjACvwdMXEdA4BWe1gxBa" loading="lazy"><source src="https://optimaondemand.github.io/mj-grade-6-mathematics/media/MAT06%20M5%20L1c%20P1.mp4" data-media-id="m-3hp1bcgAaQ6QjACvwdMXEdA4BWe1gxBa" data-media-type="video"></video></p>
+<h4><strong><br>Basic Rules for Subtracting Integers</strong></h4>
+<ol>
+<li>
+<p><strong>Subtracting a Negative from a Negative:</strong><span> When you subtract a negative integer from another negative integer, it's like adding the absolute value of the second number. Two negatives or the subtraction of a negative, will make a positive. Then you can apply the rules for adding since it becomes a plus sign.</span></p>
+<ul>
+<li>Example: <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY3z84MyMpDEUtLzUtOTQEyivLL0RQbQxTrQ6T0EUrz7WyhirCbrY1uBA4dcAuAbrUDABBFnzfaAAAA" alt="negative 6 minus open parentheses negative 3 close parentheses equals negative 6 plus 3 equals negative 3" loading="lazy"><span class="math math-inline"><span class="katex"><br></span></span></li>
+</ul>
+</li>
+<li>
+<p><strong>Subtracting a Negative from a Positive:</strong><span> Subtracting a negative is the same as adding a positive. The result will be more positive.</span></p>
+<ul>
+<li>Example: <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXamNvpA0iY3304XyMoHstJS85JTU4CMovxyFIk8OxOIYn2IlD5Cab6dLVwRwkRtdI0o6ixhhgFdYwcACyrp0LwAAAA%3D" alt="5 minus open parentheses negative 4 close parentheses equals 5 plus 4 equals 9" loading="lazy"><span class="math math-inline"><span class="katex"><br></span></span></li>
+</ul>
+</li>
+<li>
+<p><strong>Subtracting a Positive from a Negative:</strong><span> This will result in a more negative number. You will add together the digits and make the answer negative. It can be rewritten as a negative plus a negative and use the adding rules.</span></p>
+<ul>
+<li>Example: <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY3z84cyMpDEzOCi9lCxdJS85JTU4CMovxy7AboQ6T0EUrz7bQJ6zbCrRtmN7JyS5hyoF%2FsAIqHHYb6AAAA" alt="negative 7 minus 2 equals open parentheses negative 7 close parentheses plus open parentheses negative 2 close parentheses equals negative 9" loading="lazy"></li>
+</ul>
+</li>
+<li>
+<p><strong>Subtracting a Positive from a Positive Resulting in a Negative:</strong><span> If the number you're subtracting is larger, the result will be negative.</span></p>
+<ul>
+<li>Example: <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXbmNvpA0iY3304XyMoHixkawgVtoYLI0iYQWX2QdXYAqEUASXUAAAA%3D" alt="7 minus 11 equals negative 4" loading="lazy"></li>
+</ul>
+</li>
+</ol>
+<h4><strong><br><br>Determining the Sign of the Answer</strong></h4>
+<ul>
+<li>If you are subtracting a negative, it becomes plus a positive. Then, you use the sign of the larger digit.</li>
+<li>If you are subtracting the numbers, always use the sign of the larger digit.</li>
+<li>If you are subtracting a number from a negative, it becomes more negative. So, the answer will always be negative.</li>
+</ul>
+<h4><br>Example 1</h4>
+<p>Add <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY3z87QCMjMQxFMS81LTk0BMoryy9FVW0BU60Pk9OFq9UGusAMAxanejYwAAAA%3D" alt="negative 12 minus open parentheses negative 18 close parentheses" loading="lazy"></p>
+<ul>
+<li>First, we will rewrite the minus a negative as plus a positive. So, the problem becomes <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY3z87QCMjMAwtqIwQtIIL6ILPtALYw5zNiAAAA" alt="negative 12 plus 18" loading="lazy">.</li>
+<li>Since only one of the numbers is negative, we will subtract the numbers. So, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaGFjb6QMomN99OF8jKhwgawQVt4YJmEDF9kC12AKhStK5sAAAA" alt="18 minus 12 equals 6" loading="lazy"></li>
+<li>Then we take the sign of the larger digit. Since 18 is larger than 12, we take its positive sign.</li>
+<li>The difference is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eQogPWWJRZmJeSW2Skn5OSlKdmY2%2Brl5dkACKGUHAA7EAdJVAAAA" alt="bold 6" loading="lazy">.</li>
+</ul>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY3z87QCMjMQxFMS81LTk0BMoryy9FVW0BU60Pk9BFq8%2B1sYaoUQC4qSyzKTMwrsVVKys9JUbIzg%2BkDStkBAMP7HQ2zAAAA" alt="negative 12 minus open parentheses negative 18 close parentheses equals bold 6" loading="lazy"></p>
+<h4><br>Example 2</h4>
+<p>Evaluate <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXZGZjb6QMomN99OF8jKBwsam0ME9UEm2gEA8L2Oq1gAAAA%3D" alt="26 minus 37" loading="lazy"></p>
+<ul>
+<li>Since only one of the numbers is negative, we will subtract the numbers. So, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXbG5jb6QMomN99OF8jKBwsamcEFbeGChoYQQX2QNXYAutgZj20AAAA%3D" alt="37 minus 26 equals 11" loading="lazy"></li>
+<li>Then we take the sign of the larger digits. Since 37 is larger than 26, we take its negative or minus sign.</li>
+<li>So, the answer is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BQogPWWJRZmJeSW2Skn5OSlKdro2%2Brn5QMk8bJKGhkDZPDsgAZSzAwAascXKcwAAAA%3D%3D" alt="bold minus bold 11" loading="lazy">.</li>
+</ul>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXZGZjb6QMomN99OF8jKBwsam8MFbaGCyNKGhhBpfZCFdgA4YytAdwAAAA%3D%3D" alt="26 minus 37 equals negative 11" loading="lazy"></p>
+<p>** You might see 37 as negative because you see that as a subtraction sign. Subtracting a number is equivalent to adding a negative. So, to help you can think of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXZGZjb6QMomN99OF8jKBwsam0ME9UEm2gEA8L2Oq1gAAAA%3D" alt="26 minus 37" loading="lazy"> as <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXZGZjb6QMomN99OG8jKB7LSUvOSU1OAjKL8crCELlQiz87YHKJaHyKnD1erD7LbDgCkwzG4ggAAAA%3D%3D" alt="26 plus open parentheses negative 37 close parentheses" loading="lazy">. Then you can apply the rules for adding integers.</p>
+<p><br>Now, we will explore subtracting a negative from a negative and how this might vary from the previous examples we looked at. Let's begin by watching this video and then looking at another example.</p>
+<p><video controls preload="metadata" style="width: 640px; height: 360px; display: inline-block;" title="MAT06 M5 L1c P2.mp4" data-media-type="video" allowfullscreen="allowfullscreen" allow="fullscreen" data-titletext="MAT06 M5 L1c P2.mp4" data-media-id="m-3f7dhxGNCVw2xrkcEhU5f4zgys15ahwJ" loading="lazy"><source src="https://optimaondemand.github.io/mj-grade-6-mathematics/media/MAT06%20M5%20L1c%20P2.mp4" data-media-id="m-3f7dhxGNCVw2xrkcEhU5f4zgys15ahwJ" data-media-type="video"></video></p>
+<h4><br>Example 3</h4>
+<p>Evaluate <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY3z87QGMjMQxM0MYII6oPMtgMAmzukGWIAAAA%3D" alt="negative 13 minus 42" loading="lazy"></p>
+<ul>
+<li>Since both numbers are negative, we can rewrite it as an addition problem or add the two numbers. So, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY3z87QGMjMQxM0MYILqilXOBpYQ2Xy7WzhLDQJrCZqY5GmyGxTU4hmfZCn7QCrD5oO%2BwAAAA%3D%3D" alt="negative 13 minus 42 space equals space minus 13 plus negative 42 space equals space minus 55" loading="lazy">.</li>
+<li>Since we are adding two negatives, the answer gets more negative. So, we keep the negative sign.</li>
+<li>So, the answer is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BQogPWWJRZmJeSW2Skn5OSlKdro2%2Brn5QMk8bJKmpkDZPDsgAZSzAwCXVNATcwAAAA%3D%3D" alt="bold minus bold 55" loading="lazy">.</li>
+</ul>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY3z87QGMjMQxM0MYIL2kIF8xVA9pQlFmUm5pXYKiXl56QoIXRgkzQ1hRiiD5KzAwAwY6ScpwAAAA%3D%3D" alt="negative 13 minus 42 equals bold minus bold 55" loading="lazy"></p>
+<h4><br>Example 4</h4>
+<p>Imagine the temperature is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaGBjb6QMomN99OTbnCycAayM0HcjPtnIGsTDsgAVRtBwCt%2FaAlXAAAAA%3D%3D" alt="10 degree C" loading="lazy">. Overnight the temperature drops <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaGFjb6QMomN99OTbnCycAayM23AxJANXYAyrTnNVIAAAA%3D" alt="18 degree" loading="lazy">. What is the new temperature?</p>
+<ul>
+<li>Since the temperature is dropping, this would mean a negative or subtracting. We would represent this situation as <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaGBjb6QMomN99OF8jKhwhawAXVlCscDayhMpl2%2BUBWJphVBGWhKUExURsqmJaal5yaAmQU5ZfjsEofIqcPV6sP8o0dAPDpLHXUAAAA" alt="10 minus 18 space o r space 10 plus open parentheses negative 18 close parentheses" loading="lazy">.</li>
+<li>Since only one of the numbers is negative, we would subtract the numbers. So, 18-10=8.</li>
+<li>We keep the sign of the larger digit which is 18 and it is negative.</li>
+<li>So, the temperature is now <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY3z84CyMoDi6kpVzgZWEMlMu2cgaxMOyAB1GYHAPzWPmxlAAAA" alt="negative 8 degree C" loading="lazy">.</li>
+</ul>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128203; CONCLUSION</div>
+    <p><span>Subtracting integers can be a bit challenging at first, especially when dealing with negative numbers. But once you understand the rules, it becomes much simpler. Remember, practice makes perfect! Use these rules in real-life situations, like temperature changes or managing money, and you'll soon master the art of subtracting integers. When you subtract a negative this becomes plus a positive. When one number is negative, we follow similar rules to adding; you keep the sign of the larger digit. When you subtract a positive from a negative it becomes more negative as this is similar to adding two negatives.</span></p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. <span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">What are the rules for subtracting integers?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">2. What does it mean to "add the opposite" in integer subtraction?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">3. How can a number line be used to add integers?</span></p>
+<p>4. How can integer subtraction be applied in real-world situations?</p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; GRADE 6 MATHEMATICS &middot; Quarter 2 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">5.01c &middot; Subtracting Integers</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

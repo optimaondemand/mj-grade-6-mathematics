@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 5.03a Evaluating Algebraic Expressions using Substitution and Order of Operations</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">GRADE 6 MATHEMATICS</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q2 &middot; Module 5</div>
+        <div style="font-size: 13px; color: #666;">Integers</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">5.03a</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Integers</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">5.03a</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Evaluating Algebraic Expressions using Substitution and Order of Operations</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Algebraic Expression:</strong> <span>An algebraic expression is a mathematical phrase that can include numbers, variables, and operation symbols (like +, -, ×, ÷). It doesn't have an equal sign. For example, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXamNvpA0iY30y4RyMoEsvLtdIGsfLCsEVw2CS6rDZe1hMjqg%2By1AwCJcd8BfgAAAA%3D%3D" alt="5 a minus 2 b plus 9" loading="lazy"> is an algebraic expression.</span></p>
+<p><strong>Base:</strong> <span>In mathematics, the base of an exponent is the number that is being raised to a power. For example, in <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDLPzshGH0iCWMYQlj5ESh9kpB0A1tJWd1kAAAA%3D" alt="2 cubed" loading="lazy">, 2 is the base.</span></p>
+<p><strong>Coefficient:</strong> <span>A coefficient is a number used to multiply a variable. For example, in <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXamNvpA0iY30y4RyMq0AxJAWTsAjDKHeEwAAAA%3D" alt="5 a" loading="lazy">, 5 is the coefficient and a is the variable.</span></p>
+<p><strong>Evaluate:</strong> <span>To evaluate a mathematical expression means to perform the operations and calculate the value. For example, evaluating <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXbGNvpA0iY3304byMoHi5lAxPRB5tkBAHQpN3FWAAAA" alt="3 plus 4" loading="lazy"> gives 7.</span></p>
+<p><strong>Exponent:</strong> <span>An exponent is a number that indicates how many times the base is multiplied by itself. For example, in <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDLPzshGH0iCWMYQlj5ESh9kpB0A1tJWd1kAAAA%3D" alt="2 cubed" loading="lazy">, 3 is the exponent meaning <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXZGNvpA0iY3305NucLJ3BrIzSdKQh9kmx0A95e6HHQAAAA%3D" alt="2 times 2 times 2" loading="lazy">.</span></p>
+<p><strong>Order of Operations:</strong> <span>This is a set of rules that tells you the correct sequence of steps to evaluate expressions. It can be remembered by Parentheses, Exponents, Multiplication, and Division from left to right, and Addition and Subtraction from left to right.</span></p>
+<p><strong>Substitution:</strong> <span>In algebra, substitution means replacing a variable with a number. For example, if <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaJNvpA0iY3384WyMoHsvLsjIGsPLCYmnKFo4E1VAKhONMuD85KgRuApjgJi8kmEJP1QS61AwCdDvxAsAAAAA%3D%3D" alt="a equals 3 space a n d space b equals 4" loading="lazy"> in the expression <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXamNvpA0iY30y4RyMoEsvLtdIGsfLCsEVw2CS6rDZe1hMjqg%2By1AwCJcd8BfgAAAA%3D%3D" alt="5 a minus 2 b plus 9" loading="lazy">, you substitute 3 in for a and 4 in for b, making the expression <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXamNvpA0iY3LTUvOTUFLGQMEdJHiOXb6QK5%2BWBZI0wNJlg0aMM1WMJkgbbaAQCx6lMIpAAAAA%3D%3D" alt="5 open parentheses 3 close parentheses minus 2 open parentheses 4 close parentheses plus 9" loading="lazy">.</span></p>
+<p><strong>Variable:</strong> <span>A variable is a symbol, usually a letter, used to represent an unknown or changeable number. For example, in <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXamNvpA0iY30y4RyMoEsvLtdIGsfLCsEVw2CS6rDZe1hMjqg%2By1AwCJcd8BfgAAAA%3D%3D" alt="5 a minus 2 b plus 9" loading="lazy"> a and b are variables.</span></p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today's lesson, we will be exploring evaluating algebraic expressions when given the value of the variables using substitution and order of operations. <span>An algebraic expression is a combination of numbers, variables (like x or y), and operation symbols (like +, -, ×, ÷). Evaluating these expressions means finding out what they equal when you replace the variables with specific numbers. This process involves two key steps: substitution and following the order of operations.</span></p>
+<p><span><br>We reviewed evaluating numerical expressions using the order of operations that included parenthesis, multiplication, division, addition, and subtraction. We will use this foundation to build on the order of operations for this lesson as we add another operation; exponents.</span></p>
+<p><span>Let's begin by watching this video on evaluating algebraic expressions.</span></p>
+<p><video controls preload="metadata" style="width: 640px; height: 360px; display: inline-block;" title="MAT06M05L03aVIDLesson.mp4" data-media-type="video" allowfullscreen="allowfullscreen" allow="fullscreen" data-titletext="MAT06M05L03aVIDLesson.mp4" data-media-id="m-5c9ZuYDhtRv1ak33SjYGXd1uR9nVqYC5" loading="lazy"><source src="https://optimaondemand.github.io/mj-grade-6-mathematics/media/MAT06M05L03aVIDLesson.mp4" data-media-id="m-5c9ZuYDhtRv1ak33SjYGXd1uR9nVqYC5" data-media-type="video"></video></p>
+<h4><span><br>Step 1: Substitution</span></h4>
+<ul>
+<li><span>Substitution means replacing each variable in an expression with a given number.</span></li>
+<li><span>If you have the expression <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY3z84IyMoDsjLtKoCsTLCsNlzWECqtD7LEDgA%2Fl2CzawAAAA%3D%3D" alt="negative 2 x plus 12" loading="lazy"> where <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYVNvpA0iY3384WyMoHsvLsjIGsPDsgAVRnBwCaje%2F3VgAAAA%3D%3D" alt="x equals 3" loading="lazy">, you substitute 3 for <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYVNvpAEkgAxewANN2YBUIAAAA%3D" alt="x" loading="lazy">, turning the expression into <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY3z84IyMoDstJS85JTU8BCxhAhfYRYvp02XIOhEUwaaJ4dADuXrY1%2BAAAA" alt="negative 2 open parentheses 3 close parentheses plus 12" loading="lazy">.</span></li>
+</ul>
+<h4><span>Step 2: Order of Operations</span></h4>
+<ul>
+<li><span>Once you've substituted the numbers for variables, use the order of operations to solve the expression.</span></li>
+<li><span>It can be remembered by Parentheses, Exponents, Multiplication and Division (together worked left to right), and Addition and Subtraction (together worked left to right).</span></li>
+<li><span>Using the expression from step 1, we begin with finding the product of -2 and 3 - <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY3z84IyMoDstJS85JTU8BCxhAhfYRYvp0tVAOyVjOYOqDBdgBd%2FZ3xhwAAAA%3D%3D" alt="negative 2 open parentheses 3 close parentheses equals negative 6" loading="lazy"></span></li>
+<li><span>This gives us the expression <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY3z84MyMoDi2nDxQyNIIL6IKPtAPmw%2BR9hAAAA" alt="negative 6 plus 12" loading="lazy">.</span></li>
+<li><span>Then we evaluate the sum of -6 and 12 - <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY3z84MyMoDi2nDxQyN4IK2MEEFkDVliUWZiXkltkpJ%2BTkpSjC9%2BiApOwD4l0epiAAAAA%3D%3D" alt="negative 6 plus 12 equals bold 6" loading="lazy">.</span></li>
+</ul>
+<p><span><br>Now, we will review a few examples.</span></p>
+<p><span>Example 1</span></p>
+<p><span>Evaluate the given expression when <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaVNvpA0iY3384WyMoHsvLsjIGsPDsgAVRnBwBpHR3BVgAAAA%3D%3D" alt="y equals 3" loading="lazy">.</span></p>
+<p><span><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXamNvpA0ia3uLQASGbaVQL5mWAZI4iMPlQq304XyM4HS1nApIAG2QEAA3I7ZXcAAAA%3D" alt="5 y squared minus 8" loading="lazy"></span></p>
+<ul>
+<li><span>We begin by substituting in 3 for the variable y in the expression.</span>
+<ul>
+<li><span><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAE2MXQ5AMBAGryJ9Z4NISmpPwCHqX6KtUOr4tkTiZbLZ%2BTJCSTsFl1r0XrLJ2rUAcM5FLo3MNkKc5xxqmjyoK4ZCacwEEIXaj5U49LrtOy8CHzvlNkttS9aYpWOYvlv4zTD5fm%2FAYEi3eRT%2FFJXwBtZbsS%2BdAAAA" alt="5 open parentheses bold 3 close parentheses squared minus 8" loading="lazy"></span></li>
+</ul>
+</li>
+<li><span>There is no operation inside the parenthesis. So, we begin with the exponents.</span>
+<ul>
+<li><span><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAADWMWwqAIBBFtxIuwKH6ydBZQS7CCCrwRVm2%2FMYeP4cD53KlM2mpLmf9rtiSUuwBcs48tzxsM9RCdKBp8kAPDKXbj0j02EogFmtegy8FVOShpKrcn2ZbjU%2BKjcFODMW%2FpoQ3BL5yZIAAAAA%3D" alt="3 squared equals bold 9" loading="lazy"></span></li>
+</ul>
+</li>
+<li><span>This will give us the expression <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXamNvpA0iY3LTUvOTUFLGQJEdJHiOXb6QK5%2BWBZC5gs0BA7AFFukUJzAAAA" alt="5 open parentheses 9 close parentheses minus 8" loading="lazy">.</span></li>
+<li><span>Next, we will find the product of 5 and 9.</span>
+<ul>
+<li><span><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXamNvpA0iY3LTUvOTUFLGQJEdJHiOXb2QK5%2BSBZBZAlZYlFmYl5JbZKSfk5KUp2JqYwHUA5OwAZm3z0hwAAAA%3D%3D" alt="5 open parentheses 9 close parentheses equals bold 45" loading="lazy"></span></li>
+</ul>
+</li>
+<li><span>This will give us the expression <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXYmpjb6QMomN99OF8jKBwtaQMT0QQbaAQDlMvGDVwAAAA%3D%3D" alt="45 minus 8" loading="lazy">.</span></li>
+<li><span>Finally, we find the difference.</span>
+<ul>
+<li><span><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXYmpjb6QMomN99OF8jKBwtawMVsYWIKIMPLEosyE%2FNKbJWS8nNSlOyMzSHq9EFydgDYpwPnfwAAAA%3D%3D" alt="45 minus 8 equals bold 37" loading="lazy"></span></li>
+</ul>
+</li>
+</ul>
+<p><span>Therefore, when <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaVNvpA0iY3384WyMoHsvLsjIGsPDsgAVRnBwBpHR3BVgAAAA%3D%3D" alt="y equals 3" loading="lazy"> for the expression <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXamNvpA0ia3uLQASGbaVQL5mWAZI4iMPlQq304XyM4HS1nApIAG2QEAA3I7ZXcAAAA%3D" alt="5 y squared minus 8" loading="lazy"> this evaluates as <strong>37</strong>.</span></p>
+<p><span><br>Example 2</span></p>
+<p><span>Evaluate the given expression when <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYZNvpA0iY3384WyMoHsvLsTICsPDsgAVRnBwBwiFdTVgAAAA%3D%3D" alt="h equals 4" loading="lazy">.</span></p>
+<p><span><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaG5jb6QMomN99OF8jKBwuaQcUy7TKArEywrDZc1giuQwMuZgwXg6lD1qsJEdMHOdAOADmZ1KKnAAAA" alt="17 minus 6 h plus 2 left parenthesis 3 plus h right parenthesis" loading="lazy"></span></p>
+<ul>
+<li><span>We begin by substituting 4 for the variable h in the expression.</span>
+<ul>
+<li><span><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaG5jb6QMomN99OF8jKBwuaQcXSUvOSU1NAQgogs8sSizIT80pslZLyc1KU7EwgqvQRyvLttOFmGKGbUZRfDpYwhlsIV4zXdLA%2BhCX6ILV2ADUcTQTsAAAA" alt="17 minus 6 open parentheses bold 4 close parentheses plus 2 open parentheses 3 plus bold 4 close parentheses" loading="lazy"></span></li>
+</ul>
+</li>
+<li><span>Using the order of operations, begin with evaluating the parenthesis by finding the sum of 3 and 4.</span>
+<ul>
+<li><span><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAEWOUQqDQAxEryL7WzAUhWrZzQnqIbbV1oKblO1iPL5Rq%2F15DMObEBt86rMpDPR1pk%2FpcwUQkVyKnOMLznVdQaPKiuZm0IZnR4%2Bu1RBZlISFBaUNjCdNvHbl1sEmwX%2FE6H7SUVG2PDH6%2BPaUnLnz0Bq87Ad2DRYJZ00SfQiwAAAA" alt="open parentheses 3 plus 4 close parentheses equals open parentheses bold 7 close parentheses" loading="lazy"></span></li>
+</ul>
+</li>
+<li><span>This will give us the expression <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAGWOXQ7CIBCEr9LwpDF2UzVqG8oJ7CGwRTHhx8Aq9vZSaOqDL7ubLzOzQzVHWXy0Mr4lEvHZAIQQyrAvrbtDVddn6KIkje5CGNWGVScKcVFt2TZeNsHjzG7C9GJI6JAR%2FJhlm8Wwmw0eRyWKqcebuwc32JKrVcP0yhYencBeji1B9xKErRb70uFPs84ayMnTEbPZF%2FOhCX%2FqAAAA" alt="17 minus 6 open parentheses 4 close parentheses plus 2 begin bold style stretchy left parenthesis 7 stretchy right parenthesis end style" loading="lazy">.</span></li>
+<li><span>The next order of operation to evaluate will be the multiplication, working left to right. We find the product of 6 and 4.</span>
+<ul>
+<li><span><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXZmNvpA0iY3LTUvOTUFLGQCEdJHiOXb2QK5%2BSBZBZAlZYlFmYl5JbZKSfk5KUp2RnAdQDk7AGq3%2FHCHAAAA" alt="6 open parentheses 4 close parentheses equals bold 24" loading="lazy"></span></li>
+</ul>
+</li>
+<li><span>This will give us the expression <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAD2MWwqAIBBFtxL%2BRg49oAc2K6hF2DtIjZJs%2BalUP3OHw%2BEwwfUS3GKTZ00WrfcKwBhDTUrVMUNclgW0VvGnbQgyITHOGdhhQmFkP%2BVg4EIXP1YudU06tQ0Ek%2Bz3ws%2FD5GXTKPtx8OjNwc%2FAxfABQX2XCpwAAAA%3D" alt="17 minus bold 24 plus 2 open parentheses 7 close parentheses" loading="lazy">.</span></li>
+<li><span>We will now find the second product of 2 and 7.</span>
+<ul>
+<li><span><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXZGNvpA0iY3LTUvOTUFLGQOEdJHiOXb2QK5%2BSBZBZAlZYlFmYl5JbZKSfk5KUp2hiYwHUA5OwBDpC1uhwAAAA%3D%3D" alt="2 open parentheses 7 close parentheses equals bold 14" loading="lazy"></span></li>
+</ul>
+</li>
+<li><span>This will give us the expression <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaG5jb6QMomN99OF8jKBwsamcAFtWGCCiDTyxKLMhPzSmyVkvJzUpTsDKHq9EFydgAjm1wDgAAAAA%3D%3D" alt="17 minus 24 plus bold 14" loading="lazy">.</span></li>
+<li><span>Next, we will work the addition and subtraction from left to right. Since the subtraction comes first when starting on the left, we find the difference of 17 and 24 first.</span>
+<ul>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaG5jb6QMomN99OF8jKBwsamcAFbaGC%2BQog08sSizIT80pslZLyc1KUEDqwSUIN1gdJ2QEAdd7G9pwAAAA%3D" alt="17 minus 24 equals bold minus bold 7" loading="lazy"></li>
+<li>Remember to use your integer rules in addition and subtraction from a previous lesson. Subtract the numbers and keep the sign of the larger digit. Since 24 is larger than 17, the answer will be negative, and 24-17 = 7.</li>
+</ul>
+</li>
+<li>This will now give us the expression <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BQogPWWJRZmJeSW2Skn5OSlKdro2%2Brn5QMk8bJLmQMk8kE47bZgyO0MTiKA%2BSL0dAFkTFViHAAAA" alt="bold minus bold 7 plus 14" loading="lazy">.</li>
+<li>Final step, we will find the sum of -7 and 14. Again, make sure we use our rules for adding integers.
+<ul>
+<li>If the integers have different signs, we subtract the numbers and keep the sign of the larger digit.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY3z84cyMoDi2nDxQxN4IK2MEEFkDVliUWZiXkltkpJ%2BTkpSjC9%2BiApOwAcHMYsiAAAAA%3D%3D" alt="negative 7 plus 14 equals bold 7" loading="lazy"></li>
+</ul>
+</li>
+</ul>
+<p>Therefore, when <span><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYZNvpA0iY3384WyMoHsvLsTICsPDsgAVRnBwBwiFdTVgAAAA%3D%3D" alt="h equals 4" loading="lazy"> for the expression <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaG5jb6QMomN99OF8jKBwuaQcUy7TKArEywrDZc1giuQwMuZgwXg6lD1qsJEdMHOdAOADmZ1KKnAAAA" alt="17 minus 6 h plus 2 left parenthesis 3 plus h right parenthesis" loading="lazy"> it evaluates as <strong>7</strong>.</span></p>
+<p><span><br>Example 3</span></p>
+<p><span>Evaluate the given expression when <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYVNvpA0iY3384WyMoHs3ShrDw7EyArDyymplzhaGANlci0S4Rqy7TLg7NS4EahKa7EsCPPzhhisj7IzXYAi2IVDboAAAA%3D" alt="x equals negative 4 space a n d space y equals 3" loading="lazy">.</span></p>
+<p><span><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaGBjb6QMomN99OG8jKBwsaQ8Uy7SqArEywrC5Utri0ACxTCZXJszOCqNaHSOmDXGEHALbefaCMAAAA" alt="10 plus 3 x minus y squared" loading="lazy"></span></p>
+<ul>
+<li><span>Start by substituting the values for the variables.</span>
+<ul>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaGBjb6QMomN99OG8jKBwsaQ8XSUvOSU1OAjKL8crASXbgSE4gSfYiUPkIpQlFxaQGyGXBj9ZHFjGBiYNX6IC%2FYAQBVeVpLyQAAAA%3D%3D" alt="10 plus 3 open parentheses negative 4 close parentheses minus open parentheses 3 close parentheses squared" loading="lazy"></li>
+</ul>
+</li>
+</ul>
+<ul>
+<li><span>There are no operations inside the parenthesis to work out. So, we begin with exponents.</span>
+<ul>
+<li><span><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDLPzthGH0iCWEYQlj5UKt%2FOFsjOB0tZwqSA2u0Apeoilm0AAAA%3D" alt="3 squared equals 9" loading="lazy"></span></li>
+</ul>
+</li>
+<li><span>This gives the expression <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaGBjb6QMomN99OG8jKBwsaQ8XSUvOSU1OAjKL8crASXbgSE4gSfYiUPkIpsiJLmCKghXYAoYM63J8AAAA%3D" alt="10 plus 3 open parentheses negative 4 close parentheses minus 9" loading="lazy">.</span></li>
+<li><span>Next, we find the product of 3 and -4. Remember to use your integer rules for multiplying from a previous lesson.</span>
+<ul>
+<li><span><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXbGNvpA0iY3LTUvOTUFyCjKLweS%2BXa6QIl8sBITiBJ9iJQ%2BQmm%2BnS1UEbJyQyOYeqA1dgCL%2F4f1lQAAAA%3D%3D" alt="3 open parentheses negative 4 close parentheses equals negative 12" loading="lazy"></span></li>
+</ul>
+</li>
+<li><span>This will give us the expression <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaGBjb6QMomN99OF8jKhwgaYRG0hIjpg2yxAwBhTJuFbAAAAA%3D%3D" alt="10 minus 12 minus 9" loading="lazy">.</span></li>
+<li><span>Now, we will find the difference of 10 and 12. Remember to use your integer rules for subtraction.</span>
+<ul>
+<li><span><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaGBjb6QMomN99OF8jKhwgawQVtoYLI0lBZfZB9dgAJr1MHdgAAAA%3D%3D" alt="10 minus 12 equals negative 2" loading="lazy"></span></li>
+</ul>
+</li>
+<li><span>This will give us the expression <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY3z84IyMpDE7OEiOmDTLYDANBxMWxgAAAA" alt="negative 2 minus 9" loading="lazy">.</span></li>
+<li><span>Last, we will find the difference of -2 and 9. Remember to use your integer rules for subtraction.</span>
+<ul>
+<li><span><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY3z84IyMpDE7OEi9lCxZBlDQ0h0vogi%2B0Az%2B1o9X8AAAA%3D" alt="negative 2 minus 9 equals negative 11" loading="lazy"></span></li>
+</ul>
+</li>
+</ul>
+<p><span>Therefore, when <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYVNvpA0iY3384WyMoHs3ShrDw7EyArDyymplzhaGANlci0S4Rqy7TLg7NS4EahKa7EsCPPzhhisj7IzXYAi2IVDboAAAA%3D" alt="x equals negative 4 space a n d space y equals 3" loading="lazy"> for the expression <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaGBjb6QMomN99OG8jKBwsaQ8Uy7SqArEywrC5Utri0ACxTCZXJszOCqNaHSOmDXGEHALbefaCMAAAA" alt="10 plus 3 x minus y squared" loading="lazy">, this evaluates as <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BQogPWWJRZmJeSW2Skn5OSlKdro2%2Brn5QMk8bJKGhkDZPDsgAZSzAwAascXKcwAAAA%3D%3D" alt="bold minus bold 11" loading="lazy">.</span></p>
+<p><span><br>Example 4</span></p>
+<p><span>Suppose you have a budget formula for a party, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaGBjb6QMomN9MuD8jKBLLy7bSBrHywtClUWh9kth0AcgJcuWIAAAA%3D" alt="10 n plus 50" loading="lazy">, where n is the number of guests and the expression will give you your total budget for n guests.</span></p>
+<p><span>If you invite 5 guests, what will your total budget be for the party?</span></p>
+<ul>
+<li><span>Substitute 5 in for n.</span>
+<ul>
+<li><span><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaGBjb6QMomNy01Lzk1BSxmChHSR4jl22kDufkQWQOYNNAYOwC%2BFgfwdQAAAA%3D%3D" alt="10 open parentheses 5 close parentheses plus 50" loading="lazy"></span></li>
+</ul>
+</li>
+<li><span>Find the product of 10 and 5.</span>
+<ul>
+<li><span><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaGBjb6QMomNy01Lzk1BSxmChHSR4jl22kDufkQWZiOfDs15QpHA2uoDJhrZGhphCKAkEfRiWmcPsj1dgBiz1eUxAAAAA%3D%3D" alt="10 open parentheses 5 close parentheses plus 50 space rightwards arrow space 50 plus 50" loading="lazy"></span></li>
+</ul>
+</li>
+<li><span>Find the sum of 50 and 50.</span>
+<ul>
+<li><span><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXamBjb6QMomN99OG8jKRxe0hQsaGkBF9UH22AEA2dz1Fm4AAAA%3D" alt="50 plus 50 equals 100" loading="lazy"></span></li>
+</ul>
+</li>
+</ul>
+<p><span>The total budget for the party if you invite 5 guests will be $100.</span></p>
+<h4><span><br><strong>Conclusion</strong></span></h4>
+<p><span>Evaluating algebraic expressions is like solving a puzzle. By substituting values for variables and following the order of operations, you can find out what these expressions represent in real numbers. This skill is not only useful in math class but also in solving everyday problems. When you evaluate the operations in the expression, you need to remember your rules for adding, subtracting, multiplying, and dividing integers. You also need to remember the order of the operations and when they work together from left to right.</span></p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. What is an algebraic expression, and what are its key components?</p>
+<p>2. How do you substitute numerical values for variables in an algebraic expression?</p>
+<p>3. What is the order of operations, and why is it important in evaluating algebraic expressions?</p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; GRADE 6 MATHEMATICS &middot; Quarter 2 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">5.03a &middot; Evaluating Algebraic Expressions using Substitution and Order of Operations</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

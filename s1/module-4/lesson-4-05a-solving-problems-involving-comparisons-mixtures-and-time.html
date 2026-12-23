@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 4.05a Solving Problems Involving Comparisons, Mixtures, and Time</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">GRADE 6 MATHEMATICS</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q2 &middot; Module 4</div>
+        <div style="font-size: 13px; color: #666;">Ratios, Rates, Percentages, &amp; Conversions</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">4.05a</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Ratios, Rates, Percentages, &amp; Conversions</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">4.05a</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Solving Problems Involving Comparisons, Mixtures, and Time</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Comparison:</strong><span> In math, comparison is the process of evaluating two or more numbers or quantities to determine their relationship. This can involve finding out which is larger, smaller, or if they are equal.</span></p>
+<p><span><strong>Conversion:</strong> Conversion in mathematics refers to changing a number or quantity from one unit or form to another. For example, converting inches to centimeters.</span></p>
+<p><span><strong>Conversion Factor:</strong> A conversion factor is a number used to change one set of units to another, by multiplying or dividing. For example, to convert inches to centimeters, the conversion factor is 2.54 (since 1 inch equals 2.54 centimeters).</span></p>
+<p><span><strong>Customary Units:</strong> Customary units are the units of measurement traditionally used in the United States. These include units like inches, feet, pounds, and gallons.</span></p>
+<p><span><strong>Metric Units:</strong> Metric units are the units of measurement based on the metric system, which is used by most countries. These include units like meters, liters, and grams.</span></p>
+<p><span><strong>Mixture:</strong> In math, a mixture problem involves combining two or more substances or quantities, such as mixing water and juice to make a drink, and calculating the resulting concentration or quantity.</span></p>
+<p><span><strong>Rate:</strong> A rate is a ratio that compares two quantities of different units, such as miles per hour (speed) or dollars per pound (price).</span></p>
+<p><span><strong>Ratio Table:</strong> A ratio table is a table that lists pairs of numbers that form equivalent ratios. It is used to solve problems involving ratios and proportional relationships.</span></p>
+<p><span><strong>Unit Rate:</strong> A unit rate is a rate in which the second quantity in the comparison is one unit. For example, if a car travels 300 miles in 5 hours, the unit rate is 60 miles per hour, because it travels 60 miles in each hour.</span></p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today's lesson, we will explore solving mixture and comparison problems using ratios and rates. We will also explore converting time into different units of time, like seconds to minutes or days to hours. Understanding how to use ratios or rates to solve problems helps us understand how to use the given information to find additional information for a situation. Like if you survey a population to find what a preference might be like cats versus dogs, you can use that information to understand what the preference might be if your population grows or shrinks. We also use rates to help convert lengths so that we can express things in different units to understand how long something is or how big it is.</p>
+<h4><strong><br>Understanding Ratios</strong></h4>
+<p>A <strong>ratio</strong> is a way to compare two quantities. It tells us how much of one thing there is compared to another. For example, if you have 2 apples and 3 oranges, the ratio of apples to oranges is 2 to 3, written as 2:3 or 2/3.</p>
+<h4><strong>Exploring Rates</strong></h4>
+<p>A <strong>rate</strong> is a special type of ratio where the two quantities have different units. For example, if a car travels 60 miles in 2 hours, the rate is 30 miles per hour.</p>
+<h4><br>Example 1</h4>
+<p><span> If a recipe requires 4 cups of flour for every 2 cups of sugar, what is the ratio of flour to sugar?</span></p>
+<p><span>If we use 8 cups of sugar, how many cups of flour will we need to keep the recipe balanced?</span></p>
+<p style="padding-left: 40px;"><span>We can use ratios to understand the ratio of ingredients in a recipe. This way if we need to increase the amount the recipe will make or reduce the amount, we know how to keep the ingredients balanced so the food will taste the same.</span></p>
+<p style="padding-left: 40px;"><span>The ratio of flour to sugar is 4:2 or <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAqz87ERh9IglhGEJY%2BTC7fzhbIyUdWbARXbIiqWB%2FkAjsAp0LfsIgAAAA%3D" alt="4 over 2 equals 2 over 1" loading="lazy">. This means that for every 2 cups of flour, we need 1 cup of sugar.</span></p>
+<p style="padding-left: 40px;"><span>If we use 8 cups of sugar, we can think of this as 1*8 = 8. Whatever factor we increase the sugar by, we need to do the same to the flour.</span></p>
+<p style="padding-left: 40px;"><span>So, we multiply the cups of flour 2 by 8 to get 2*8 or 16 cups of flour.</span></p>
+<h4><span><br>Example 2</span></h4>
+<p><span>You want to mix a drink with a ratio of 3 parts water to 2 parts juice. How much juice do you need if you have 9 cups of water?</span></p>
+<p style="padding-left: 40px;"><span>The ratio of water to juice is 3:2.</span></p>
+<p style="padding-left: 40px;"><span>If we use 9 cups of water, we know that 3*3=9.</span></p>
+<p style="padding-left: 40px;"><span>So, if we multiplied the cups of water by a factor of 3, we must do the same to the cups of juice.</span></p>
+<p style="padding-left: 40px;"><span>Therefore, 2*3 = 6.</span></p>
+<p style="padding-left: 40px;"><span>We will need 6 cups of juice to keep the ratio balanced.</span></p>
+<p><span><br>Now, we will explore converting units of time to other units of time. Like if we have 60 seconds that is 1 minute. Let's watch this video on coverting units of time.</span></p>
+<p><span>(myrec)</span></p>
+<p><span>&nbsp;</span></p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128203; BASIC TIME UNITS</div>
+    <ul>
+<li><strong>Second (sec):</strong> The basic unit of time.</li>
+<li><strong>Minute (min):</strong> 1 minute = 60 seconds.</li>
+<li><strong>Hour (hr):</strong> 1 hour = 60 minutes.</li>
+<li><strong>Day:</strong> 1 day = 24 hours.</li>
+<li><strong>Week:</strong> 1 week = 7 days.</li>
+<li><strong>Year:</strong> 1 year = 365 days (or 366 days in a leap year).</li>
+</ul>
+<p><br>When you are converting time you need to understand if you multiply or divide by the units.</p>
+<p>Rules for Converting:</p>
+<ul>
+<li>Converting a larger unit of time to a smaller unit of time, you multiply.
+<ul>
+<li>For example: minutes to seconds - minutes is a larger unit of time than seconds. So, we multiply the number of minutes by 60 to find how many seconds.</li>
+</ul>
+</li>
+<li>Converting a smaller unit of time to a larger unit of time, you divide.
+<ul>
+<li>For example: hours to days - hours is a smaller unit of time than days. So, we divide the number of hours by 24 to find how many days.</li>
+</ul>
+</li>
+</ul>
+<h4><br>Example 1</h4>
+<p>How many hours are in 3 days?</p>
+<ul>
+<li>1 day = 24 hours</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXbGNvpA0iY3305NucLF3BrIzQdLGJnAZWzhguZGEEF9kFV2AN5j0XFxAAAA" alt="3 cross times 24 equals 72" loading="lazy"></li>
+<li>There are 24 hours in 1 day so there are 72 hours in 3 days.</li>
+</ul>
+<h4><br>Example 2</h4>
+<p>If you are in school for 480 minutes, how many hours were you in school for?</p>
+<ul>
+<li>1 hour = 60 minutes</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXYmFgY2%2BkDaJjffTk25ws3cGsjNB0uZIWRs4YIWEDF9kF12ADc%2BnopyAAAA" alt="480 divided by 60 equals 8" loading="lazy"></li>
+<li>If we have a total of 480 minutes, we need to divide by 60 minutes to find how many hours. So, 480 minutes is 8 hours.</li>
+</ul>
+<p>&nbsp;</p>
+<h4>Tips for Conversion</h4>
+<ul>
+<li>Always remember the basic conversion factors.</li>
+<li>Use multiplication for converting to a larger unit to a smaller unit (e.g., hours to minutes).</li>
+<li>Use division for converting a smaller unit to a larger unit (e.g., minutes to hours).</li>
+</ul>
+<h4><br><strong>Conclusion</strong></h4>
+<p><span>Ratios and rates are everywhere in our daily lives. From cooking to traveling, they help us make sense of the world around us. Understanding how to solve problems using ratios and rates will help us understand how to solve everyday problems we may face in things like cooking to driving.</span></p>
+<p>Time conversion is a handy skill that can help you in various situations, from planning your day to understanding historical timelines. Practice these conversions, and soon you'll be able to do them quickly and accurately!</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. How can ratios be used to compare two quantities?</p>
+<p>2. What strategies can be employed to solve mixture problems?</p>
+<p>3. How can a ratio table assist in solving comparison and mixture problems?</p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; GRADE 6 MATHEMATICS &middot; Quarter 2 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">4.05a &middot; Solving Problems Involving Comparisons, Mixtures, and Time</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>
