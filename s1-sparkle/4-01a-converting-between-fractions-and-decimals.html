@@ -760,6 +760,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
 .ex-try .fb.try{background:#fff}
 .ex-try .wsq .wsl{font:600 14px/1.4 var(--ui);color:var(--ink2);margin:0 0 6px}
 </style>
+<style>.px{display:none}.ps-card .obl-stem{margin:0 0 10px;font-weight:600}.ps-card .obl-opt .fr{font-size:.9em}.ps-how{margin:6px 0 0;color:var(--muted,#55606E);font-size:.95em}</style>
 
 </head>
 <body>
@@ -1345,6 +1346,48 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
       <label class="field" style="margin:0"><span class="label">Your name</span><br><input class="name" type="text" autocomplete="name" placeholder="First and last name"></label>
       <div class="score"><div><b data-score="done">0</b>solved</div><div><b data-score="first">0</b>first try</div></div>
     </div>
+    <div class="card ps-card">
+      <h3 class="eq-h">Problem Set</h3>
+      <p class="ps-how">Type each answer as a number only, with no units or labels. Write a fraction with a slash, like 3/4, and a mixed number with a space, like 1 1/2.</p>
+      <div data-obl-pset>
+        <div data-obl-q="p1" data-obl-hint="Find what the denominator was multiplied by, then multiply the numerator by the same number." data-obl-ans="35" data-obl-work="0">
+          <p class="obl-stem">1. To convert <span class="m"><span class="fr"><span>7</span><span class="px">/</span><span>20</span></span></span> to a decimal, you can first write an equivalent fraction with a denominator of 100: <span class="m"><span class="fr"><span>7</span><span class="px">/</span><span>20</span></span></span> = <span class="m"><span class="fr"><span>?</span><span class="px">/</span><span>100</span></span></span>. What is the missing numerator?</p>
+        </div>
+        <div data-obl-q="p2" data-obl-hint="Divide the numerator by the denominator. Add a decimal point and zeros, and keep dividing until there is no remainder." data-obl-work="1">
+          <p class="obl-stem">2. What is <span class="m"><span class="fr"><span>5</span><span class="px">/</span><span>8</span></span></span> as a decimal?</p>
+          <button class="obl-opt">0.58</button>
+          <button class="obl-opt">1.6</button>
+          <button class="obl-opt" data-ok="1">0.625</button>
+          <button class="obl-opt">0.0625</button>
+        </div>
+        <div data-obl-q="p3" data-obl-hint="Count the decimal places. Each decimal place adds one zero to the denominator." data-obl-ans="1000|1,000" data-obl-work="0">
+          <p class="obl-stem">3. To write 0.125 as a fraction using place value, you write 125 as the numerator. What is the denominator before you simplify?</p>
+        </div>
+        <div data-obl-q="p4" data-obl-hint="Convert the fractional part to a decimal, then add the whole number." data-obl-work="1">
+          <p class="obl-stem">4. What is the mixed number 4<span class="px"> </span><span class="m"><span class="fr"><span>3</span><span class="px">/</span><span>25</span></span></span> as a decimal?</p>
+          <button class="obl-opt">4.3</button>
+          <button class="obl-opt" data-ok="1">4.12</button>
+          <button class="obl-opt">0.12</button>
+          <button class="obl-opt">4.325</button>
+        </div>
+        <div data-obl-q="p5" data-obl-hint="Divide the denominator by the same common factor that was used on the numerator." data-obl-ans="25">
+          <p class="obl-stem">5. To write 0.48 as a fraction, start with <span class="m"><span class="fr"><span>48</span><span class="px">/</span><span>100</span></span></span>. Dividing the numerator and the denominator by 4 gives <span class="m"><span class="fr"><span>12</span><span class="px">/</span><span>?</span></span></span>. What is the missing denominator?</p>
+        </div>
+        <div data-obl-q="p6" data-obl-hint="Compare the numerator with the denominator to decide whether the fraction is less than one or greater than one.">
+          <p class="obl-stem">6. A student converts <span class="m"><span class="fr"><span>9</span><span class="px">/</span><span>8</span></span></span> to a decimal and writes 0.125. Which statement explains why this answer cannot be correct?</p>
+          <button class="obl-opt">A decimal cannot have three digits to the right of the decimal point.</button>
+          <button class="obl-opt"><span class="m"><span class="fr"><span>9</span><span class="px">/</span><span>8</span></span></span> is a proper fraction, so its decimal must be greater than one.</button>
+          <button class="obl-opt">The denominator 8 is even, so the decimal must end in an even digit.</button>
+          <button class="obl-opt" data-ok="1"><span class="m"><span class="fr"><span>9</span><span class="px">/</span><span>8</span></span></span> is an improper fraction, so its decimal must have 1 or more to the left of the decimal point.</button>
+        </div>
+        <div data-obl-q="p7" data-obl-hint="Write the decimal over its place value denominator, then divide the numerator and the denominator by the same common factor." data-obl-ans="3">
+          <p class="obl-stem">7. A bolt is 0.375 inch long. A wrench set is labeled in eighths of an inch. Write the length as a fraction: 0.375 = <span class="m"><span class="fr"><span>?</span><span class="px">/</span><span>8</span></span></span>. What is the missing numerator?</p>
+        </div>
+        <div data-obl-q="p8" data-obl-hint="Keep the whole number. Write only the decimal part over its place value denominator, then reduce the fraction." data-obl-ans="3">
+          <p class="obl-stem">8. A recipe needs 2.75 cups of flour. Written as a mixed number in simplest form, this amount is 2<span class="px"> </span><span class="m"><span class="fr"><span>?</span><span class="px">/</span><span>4</span></span></span> cups. What is the missing numerator?</p>
+        </div>
+      </div>
+    </div>
     <div class="card">
       <h3 class="eq-h">Essential Questions</h3>
       <div class="field"><p class="q">How are fractions and decimals related?</p>
@@ -1699,7 +1742,7 @@ function openPrint(){
     'table.ps{border-collapse:collapse;width:100%;font-size:13.5px}table.ps th{font:700 10.5px/1.3 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-align:left;color:#65707C;border-bottom:1px solid #C3CED9;padding:4px 8px 4px 0}' +
     'table.ps td{vertical-align:top;border-bottom:1px solid #E2EAF3;padding:6px 8px 6px 0}table.ps td:last-child{white-space:nowrap;font:12px Arial,sans-serif}' +
     '.q{font:700 13px/1.45 Arial,sans-serif;margin-top:10px}.a{white-space:pre-wrap;margin:3px 0 0}.missing{color:#C43D27;font-style:italic}img{max-width:100%}.m{white-space:nowrap}sup{font-size:.7em}.fr{display:inline-block;text-align:center;vertical-align:middle}.fr>span{display:block}.fr>span:first-child{border-bottom:1px solid}';
-  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + (window.OBL && OBL.pdf ? OBL.pdf.sections({ parts: ['points'] }) : '') + pdfHtml() + '<\/body><\/html>';
+  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + (window.OBL && OBL.pdf ? OBL.pdf.sections({ parts: ['points', 'pset'] }) : '') + pdfHtml() + '<\/body><\/html>';
   var win = window.open('', '_blank');
   if (!win) { $$('.print-note').forEach(function(n){ n.textContent = 'The PDF window was blocked. Allow pop-ups for this page and try again.'; n.classList.add('show'); }); return; }
   win.document.write(html); win.document.close();
@@ -2427,13 +2470,13 @@ document.addEventListener('tabchange', function(){
 setTimeout(function(){ window.__tabReady = true; psetScore(); }, 0);
 
 </script>
-<script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1205010","tagged":"2026-12-23","frameworks":[{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson Math Standards"},{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"tx","state":"TX","label":"TEKS"}],"item":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"assess"},{"fw":"ar","code":"6.NCC.5","role":"assess"},{"fw":"mo","code":"6.NS.C.8","role":"assess"},{"fw":"tx","code":"111.26(b)(4)(G)","role":"assess"}],"blocks":{"converting-proper-and-improper-fractions":{"hash":"7a146936b755","tags":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"teach"},{"fw":"ar","code":"6.NCC.5","role":"teach"},{"fw":"mo","code":"6.NS.C.8","role":"teach"},{"fw":"tx","code":"111.26(b)(4)(G)","role":"teach"}]},"example-1":{"hash":"ddb8a96b2593","tags":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"teach"},{"fw":"ar","code":"6.NCC.5","role":"teach"},{"fw":"mo","code":"6.NS.C.8","role":"teach"},{"fw":"tx","code":"111.26(b)(4)(G)","role":"teach"}]},"example-2":{"hash":"33210dd19865","tags":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"practice"},{"fw":"ar","code":"6.NCC.5","role":"practice"},{"fw":"mo","code":"6.NS.C.8","role":"practice"},{"fw":"tx","code":"111.26(b)(4)(G)","role":"practice"}]},"converting-mixed-numbers-to-decimals":{"hash":"b332fdb0d30e","tags":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"teach"},{"fw":"ar","code":"6.NCC.5","role":"teach"},{"fw":"mo","code":"6.NS.C.8","role":"teach"},{"fw":"tx","code":"111.26(b)(4)(G)","role":"teach"}]},"example-3":{"hash":"14c5e969446f","tags":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"practice"},{"fw":"ar","code":"6.NCC.5","role":"practice"},{"fw":"mo","code":"6.NS.C.8","role":"practice"},{"fw":"tx","code":"111.26(b)(4)(G)","role":"practice"}]},"place-value-decimals":{"hash":"f5fec27252d4","tags":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"teach"},{"fw":"ar","code":"6.NCC.5","role":"teach"},{"fw":"mo","code":"6.NS.C.8","role":"teach"},{"fw":"tx","code":"111.26(b)(4)(G)","role":"teach"}]},"example-4":{"hash":"1b53ff15bf1b","tags":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"practice"},{"fw":"ar","code":"6.NCC.5","role":"practice"},{"fw":"mo","code":"6.NS.C.8","role":"practice"},{"fw":"tx","code":"111.26(b)(4)(G)","role":"practice"}]},"example-5":{"hash":"8458a70aa908","tags":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"practice"},{"fw":"ar","code":"6.NCC.5","role":"practice"},{"fw":"mo","code":"6.NS.C.8","role":"practice"},{"fw":"tx","code":"111.26(b)(4)(G)","role":"practice"}]},"example-6":{"hash":"fce5241fe3b6","tags":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"practice"},{"fw":"ar","code":"6.NCC.5","role":"practice"},{"fw":"mo","code":"6.NS.C.8","role":"practice"},{"fw":"tx","code":"111.26(b)(4)(G)","role":"practice"}]},"essential-questions":{"hash":"e1eea8bda240","tags":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"assess"},{"fw":"ar","code":"6.NCC.5","role":"assess"},{"fw":"mo","code":"6.NS.C.8","role":"assess"},{"fw":"tx","code":"111.26(b)(4)(G)","role":"assess"}]}}}</script>
 <script>/* answer boxes that are not lesson work (the Ask drawer) stay out of the progress count */document.querySelectorAll('textarea:not(.jbox)').forEach(function(t){ t.setAttribute('data-obl-skip', ''); });</script>
-<script type="application/json" id="obl-config">{"subject": "math", "lesson": "1205010-4-01a-converting-between-fractions-and-decimals", "title": "Lesson 4.01a Converting Between Fractions and Decimals", "grading": {"points": 10}, "pad": {"paper": "lined", "save": false, "selector": "textarea.jbox", "required": true}}</script>
+<script type="application/json" id="obl-config">{"subject": "math", "lesson": "1205010-4-01a-converting-between-fractions-and-decimals", "title": "Lesson 4.01a Converting Between Fractions and Decimals", "grading": {"completion": 2, "correct": 8, "attempts": 3}, "pad": {"paper": "lined", "save": false, "selector": "textarea.jbox", "required": true}}</script>
 <!-- OBL:start -->
 <link rel="stylesheet" href="obl/obl.css">
 <script src="obl/obl.js"></script>
 <script src="obl/obl-pad.js"></script>
 <!-- OBL:end -->
+<script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1205010","tagged":"2026-12-24","frameworks":[{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson Math Standards"},{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"tx","state":"TX","label":"TEKS"}],"item":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"assess"},{"fw":"ar","code":"6.NCC.5","role":"assess"},{"fw":"mo","code":"6.NS.C.8","role":"assess"},{"fw":"tx","code":"111.26(b)(4)(G)","role":"assess"}],"blocks":{"converting-proper-and-improper-fractions":{"hash":"7a146936b755","tags":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"teach"},{"fw":"ar","code":"6.NCC.5","role":"teach"},{"fw":"mo","code":"6.NS.C.8","role":"teach"},{"fw":"tx","code":"111.26(b)(4)(G)","role":"teach"}]},"example-1":{"hash":"ddb8a96b2593","tags":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"teach"},{"fw":"ar","code":"6.NCC.5","role":"teach"},{"fw":"mo","code":"6.NS.C.8","role":"teach"},{"fw":"tx","code":"111.26(b)(4)(G)","role":"teach"}]},"example-2":{"hash":"33210dd19865","tags":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"practice"},{"fw":"ar","code":"6.NCC.5","role":"practice"},{"fw":"mo","code":"6.NS.C.8","role":"practice"},{"fw":"tx","code":"111.26(b)(4)(G)","role":"practice"}]},"converting-mixed-numbers-to-decimals":{"hash":"b332fdb0d30e","tags":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"teach"},{"fw":"ar","code":"6.NCC.5","role":"teach"},{"fw":"mo","code":"6.NS.C.8","role":"teach"},{"fw":"tx","code":"111.26(b)(4)(G)","role":"teach"}]},"example-3":{"hash":"14c5e969446f","tags":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"practice"},{"fw":"ar","code":"6.NCC.5","role":"practice"},{"fw":"mo","code":"6.NS.C.8","role":"practice"},{"fw":"tx","code":"111.26(b)(4)(G)","role":"practice"}]},"place-value-decimals":{"hash":"f5fec27252d4","tags":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"teach"},{"fw":"ar","code":"6.NCC.5","role":"teach"},{"fw":"mo","code":"6.NS.C.8","role":"teach"},{"fw":"tx","code":"111.26(b)(4)(G)","role":"teach"}]},"example-4":{"hash":"1b53ff15bf1b","tags":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"practice"},{"fw":"ar","code":"6.NCC.5","role":"practice"},{"fw":"mo","code":"6.NS.C.8","role":"practice"},{"fw":"tx","code":"111.26(b)(4)(G)","role":"practice"}]},"example-5":{"hash":"8458a70aa908","tags":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"practice"},{"fw":"ar","code":"6.NCC.5","role":"practice"},{"fw":"mo","code":"6.NS.C.8","role":"practice"},{"fw":"tx","code":"111.26(b)(4)(G)","role":"practice"}]},"example-6":{"hash":"fce5241fe3b6","tags":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"practice"},{"fw":"ar","code":"6.NCC.5","role":"practice"},{"fw":"mo","code":"6.NS.C.8","role":"practice"},{"fw":"tx","code":"111.26(b)(4)(G)","role":"practice"}]},"problem-set":{"hash":"4dfcd9834a2e","tags":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"assess"},{"fw":"ar","code":"6.NCC.5","role":"assess"},{"fw":"mo","code":"6.NS.C.8","role":"assess"},{"fw":"tx","code":"111.26(b)(4)(G)","role":"assess"}]},"essential-questions":{"hash":"e1eea8bda240","tags":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"assess"},{"fw":"ar","code":"6.NCC.5","role":"assess"},{"fw":"mo","code":"6.NS.C.8","role":"assess"},{"fw":"tx","code":"111.26(b)(4)(G)","role":"assess"}]}}}</script>
 </body>
 </html>

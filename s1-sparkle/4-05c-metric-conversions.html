@@ -745,6 +745,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
 .ex-try .fb.try{background:#fff}
 .ex-try .wsq .wsl{font:600 14px/1.4 var(--ui);color:var(--ink2);margin:0 0 6px}
 </style>
+<style>.px{display:none}.ps-card .obl-stem{margin:0 0 10px;font-weight:600}.ps-card .obl-opt .fr{font-size:.9em}.ps-how{margin:6px 0 0;color:var(--muted,#55606E);font-size:.95em}</style>
 
 </head>
 <body>
@@ -1288,6 +1289,44 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
       <label class="field" style="margin:0"><span class="label">Your name</span><br><input class="name" type="text" autocomplete="name" placeholder="First and last name"></label>
       <div class="score"><div><b data-score="done">0</b>solved</div><div><b data-score="first">0</b>first try</div></div>
     </div>
+    <div class="card ps-card">
+      <h3 class="eq-h">Problem Set</h3>
+      <p class="ps-how">Type each answer as a number only, with no units or labels. Write a fraction with a slash, like 3/4, and a mixed number with a space, like 1 1/2.</p>
+      <div data-obl-pset>
+        <div data-obl-q="p1" data-obl-hint="A kilometer is a larger unit than a meter. Will there be more meters or fewer?" data-obl-ans="4000" data-obl-work="0">
+          <p class="obl-stem">1. How many meters are in 4 kilometers?</p>
+        </div>
+        <div data-obl-q="p2" data-obl-hint="Find the conversion factor for centimeters and meters, then decide whether to multiply or divide." data-obl-ans="650">
+          <p class="obl-stem">2. How many centimeters are in 6.5 meters?</p>
+        </div>
+        <div data-obl-q="p3" data-obl-hint="A milligram is a smaller unit than a gram, so there will be fewer grams than milligrams." data-obl-ans="2.3">
+          <p class="obl-stem">3. How many grams are in 2,300 milligrams?</p>
+        </div>
+        <div data-obl-q="p4" data-obl-hint="Pick the conversion factor for millimeters and centimeters, then decide whether the number should get larger or smaller.">
+          <p class="obl-stem">4. Which step correctly converts 85 millimeters to centimeters?</p>
+          <button class="obl-opt">Multiply 85 by 10, because a millimeter is a smaller unit than a centimeter.</button>
+          <button class="obl-opt" data-ok="1">Divide 85 by 10, because a millimeter is a smaller unit than a centimeter.</button>
+          <button class="obl-opt">Divide 85 by 100, because there are 100 centimeters in 1 meter.</button>
+          <button class="obl-opt">Multiply 85 by 1,000, because there are 1,000 millimeters in 1 meter.</button>
+        </div>
+        <div data-obl-q="p5" data-obl-hint="A liter is a larger unit than a milliliter, so there will be fewer liters than milliliters." data-obl-ans="0.75">
+          <p class="obl-stem">5. A water bottle holds 750 milliliters. How many liters does the bottle hold?</p>
+        </div>
+        <div data-obl-q="p6" data-obl-hint="A gram is a smaller unit than a kilogram, so there will be more grams than kilograms." data-obl-ans="3400">
+          <p class="obl-stem">6. A newborn baby has a mass of 3.4 kilograms. How many grams is that?</p>
+        </div>
+        <div data-obl-q="p7" data-obl-hint="Meters are smaller than kilometers. Should there be more of them or fewer?">
+          <p class="obl-stem">7. A student converts 4.8 kilometers to meters and gets 0.0048 meters. Which statement explains the error?</p>
+          <button class="obl-opt">The student used 100 as the conversion factor in place of 1,000.</button>
+          <button class="obl-opt">The student multiplied by 1,000 but should have divided by 1,000.</button>
+          <button class="obl-opt" data-ok="1">The student divided by 1,000 but should have multiplied, because a meter is a smaller unit than a kilometer.</button>
+          <button class="obl-opt">The student should have multiplied by 10, because 1 centimeter = 10 millimeters.</button>
+        </div>
+        <div data-obl-q="p8" data-obl-hint="Divide by the number of centimeters in one meter, and keep every digit in its place." data-obl-ans="2.05">
+          <p class="obl-stem">8. A doorway is 205 centimeters tall. How many meters tall is the doorway?</p>
+        </div>
+      </div>
+    </div>
     <div class="card">
       <h3 class="eq-h">Essential Questions</h3>
       <div class="field"><p class="q">How can ratios be used to compare lengths?</p>
@@ -1644,7 +1683,7 @@ function openPrint(){
     'table.ps{border-collapse:collapse;width:100%;font-size:13.5px}table.ps th{font:700 10.5px/1.3 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-align:left;color:#65707C;border-bottom:1px solid #C3CED9;padding:4px 8px 4px 0}' +
     'table.ps td{vertical-align:top;border-bottom:1px solid #E2EAF3;padding:6px 8px 6px 0}table.ps td:last-child{white-space:nowrap;font:12px Arial,sans-serif}' +
     '.q{font:700 13px/1.45 Arial,sans-serif;margin-top:10px}.a{white-space:pre-wrap;margin:3px 0 0}.missing{color:#C43D27;font-style:italic}img{max-width:100%}.m{white-space:nowrap}sup{font-size:.7em}.fr{display:inline-block;text-align:center;vertical-align:middle}.fr>span{display:block}.fr>span:first-child{border-bottom:1px solid}';
-  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + (window.OBL && OBL.pdf ? OBL.pdf.sections({ parts: ['points'] }) : '') + pdfHtml() + '<\/body><\/html>';
+  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + (window.OBL && OBL.pdf ? OBL.pdf.sections({ parts: ['points', 'pset'] }) : '') + pdfHtml() + '<\/body><\/html>';
   var win = window.open('', '_blank');
   if (!win) { $$('.print-note').forEach(function(n){ n.textContent = 'The PDF window was blocked. Allow pop-ups for this page and try again.'; n.classList.add('show'); }); return; }
   win.document.write(html); win.document.close();
@@ -2372,13 +2411,13 @@ document.addEventListener('tabchange', function(){
 setTimeout(function(){ window.__tabReady = true; psetScore(); }, 0);
 
 </script>
-<script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1205010","tagged":"2026-12-23","frameworks":[{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson Math Standards"},{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"tx","state":"TX","label":"TEKS"}],"item":[{"fw":"fl","code":"MA.6.AR.3.5","role":"assess"},{"fw":"al","code":"3","role":"assess"},{"fw":"ar","code":"6.GM.7","role":"assess"},{"fw":"mde","code":"6.RP.3","role":"assess"},{"fw":"mo","code":"6.RP.A.3d","role":"assess"},{"fw":"tx","code":"111.26(b)(4)(H)","role":"assess"}],"blocks":{"example-1":{"hash":"6551ed999524","tags":[{"fw":"fl","code":"MA.6.AR.3.5","role":"teach"},{"fw":"al","code":"3","role":"teach"},{"fw":"ar","code":"6.GM.7","role":"teach"},{"fw":"mde","code":"6.RP.3","role":"teach"},{"fw":"mo","code":"6.RP.A.3d","role":"teach"},{"fw":"tx","code":"111.26(b)(4)(H)","role":"teach"}]},"example-2":{"hash":"3f581d2c8d9d","tags":[{"fw":"fl","code":"MA.6.AR.3.5","role":"practice"},{"fw":"al","code":"3","role":"practice"},{"fw":"ar","code":"6.GM.7","role":"practice"},{"fw":"mde","code":"6.RP.3","role":"practice"},{"fw":"mo","code":"6.RP.A.3d","role":"practice"},{"fw":"tx","code":"111.26(b)(4)(H)","role":"practice"}]},"example-3":{"hash":"ffbd2bbfe955","tags":[{"fw":"fl","code":"MA.6.AR.3.5","role":"practice"},{"fw":"al","code":"3","role":"practice"},{"fw":"ar","code":"6.GM.7","role":"practice"},{"fw":"mde","code":"6.RP.3","role":"practice"},{"fw":"mo","code":"6.RP.A.3d","role":"practice"},{"fw":"tx","code":"111.26(b)(4)(H)","role":"practice"}]},"example-4":{"hash":"73dadc7f2cf4","tags":[{"fw":"fl","code":"MA.6.AR.3.5","role":"practice"},{"fw":"al","code":"3","role":"practice"},{"fw":"ar","code":"6.GM.7","role":"practice"},{"fw":"mde","code":"6.RP.3","role":"practice"},{"fw":"mo","code":"6.RP.A.3d","role":"practice"},{"fw":"tx","code":"111.26(b)(4)(H)","role":"practice"}]},"essential-questions":{"hash":"983bc69fb7a1","tags":[{"fw":"fl","code":"MA.6.AR.3.5","role":"assess"},{"fw":"al","code":"3","role":"assess"},{"fw":"ar","code":"6.GM.7","role":"assess"},{"fw":"mde","code":"6.RP.3","role":"assess"},{"fw":"mo","code":"6.RP.A.3d","role":"assess"},{"fw":"tx","code":"111.26(b)(4)(H)","role":"assess"}]}}}</script>
 <script>/* answer boxes that are not lesson work (the Ask drawer) stay out of the progress count */document.querySelectorAll('textarea:not(.jbox)').forEach(function(t){ t.setAttribute('data-obl-skip', ''); });</script>
-<script type="application/json" id="obl-config">{"subject": "math", "lesson": "1205010-4-05c-metric-conversions", "title": "Lesson 4.05c Metric Conversions", "grading": {"points": 10}, "pad": {"paper": "lined", "save": false, "selector": "textarea.jbox", "required": true}}</script>
+<script type="application/json" id="obl-config">{"subject": "math", "lesson": "1205010-4-05c-metric-conversions", "title": "Lesson 4.05c Metric Conversions", "grading": {"completion": 2, "correct": 8, "attempts": 3}, "pad": {"paper": "lined", "save": false, "selector": "textarea.jbox", "required": true}}</script>
 <!-- OBL:start -->
 <link rel="stylesheet" href="obl/obl.css">
 <script src="obl/obl.js"></script>
 <script src="obl/obl-pad.js"></script>
 <!-- OBL:end -->
+<script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1205010","tagged":"2026-12-24","frameworks":[{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson Math Standards"},{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"tx","state":"TX","label":"TEKS"}],"item":[{"fw":"fl","code":"MA.6.AR.3.5","role":"assess"},{"fw":"al","code":"3","role":"assess"},{"fw":"ar","code":"6.GM.7","role":"assess"},{"fw":"mde","code":"6.RP.3","role":"assess"},{"fw":"mo","code":"6.RP.A.3d","role":"assess"},{"fw":"tx","code":"111.26(b)(4)(H)","role":"assess"}],"blocks":{"example-1":{"hash":"6551ed999524","tags":[{"fw":"fl","code":"MA.6.AR.3.5","role":"teach"},{"fw":"al","code":"3","role":"teach"},{"fw":"ar","code":"6.GM.7","role":"teach"},{"fw":"mde","code":"6.RP.3","role":"teach"},{"fw":"mo","code":"6.RP.A.3d","role":"teach"},{"fw":"tx","code":"111.26(b)(4)(H)","role":"teach"}]},"example-2":{"hash":"3f581d2c8d9d","tags":[{"fw":"fl","code":"MA.6.AR.3.5","role":"practice"},{"fw":"al","code":"3","role":"practice"},{"fw":"ar","code":"6.GM.7","role":"practice"},{"fw":"mde","code":"6.RP.3","role":"practice"},{"fw":"mo","code":"6.RP.A.3d","role":"practice"},{"fw":"tx","code":"111.26(b)(4)(H)","role":"practice"}]},"example-3":{"hash":"ffbd2bbfe955","tags":[{"fw":"fl","code":"MA.6.AR.3.5","role":"practice"},{"fw":"al","code":"3","role":"practice"},{"fw":"ar","code":"6.GM.7","role":"practice"},{"fw":"mde","code":"6.RP.3","role":"practice"},{"fw":"mo","code":"6.RP.A.3d","role":"practice"},{"fw":"tx","code":"111.26(b)(4)(H)","role":"practice"}]},"example-4":{"hash":"73dadc7f2cf4","tags":[{"fw":"fl","code":"MA.6.AR.3.5","role":"practice"},{"fw":"al","code":"3","role":"practice"},{"fw":"ar","code":"6.GM.7","role":"practice"},{"fw":"mde","code":"6.RP.3","role":"practice"},{"fw":"mo","code":"6.RP.A.3d","role":"practice"},{"fw":"tx","code":"111.26(b)(4)(H)","role":"practice"}]},"problem-set":{"hash":"93545079202d","tags":[{"fw":"fl","code":"MA.6.AR.3.5","role":"assess"},{"fw":"al","code":"3","role":"assess"},{"fw":"ar","code":"6.GM.7","role":"assess"},{"fw":"mde","code":"6.RP.3","role":"assess"},{"fw":"mo","code":"6.RP.A.3d","role":"assess"},{"fw":"tx","code":"111.26(b)(4)(H)","role":"assess"}]},"essential-questions":{"hash":"983bc69fb7a1","tags":[{"fw":"fl","code":"MA.6.AR.3.5","role":"assess"},{"fw":"al","code":"3","role":"assess"},{"fw":"ar","code":"6.GM.7","role":"assess"},{"fw":"mde","code":"6.RP.3","role":"assess"},{"fw":"mo","code":"6.RP.A.3d","role":"assess"},{"fw":"tx","code":"111.26(b)(4)(H)","role":"assess"}]}}}</script>
 </body>
 </html>

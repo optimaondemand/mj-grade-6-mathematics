@@ -744,6 +744,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
 .ex-try .fb.try{background:#fff}
 .ex-try .wsq .wsl{font:600 14px/1.4 var(--ui);color:var(--ink2);margin:0 0 6px}
 </style>
+<style>.px{display:none}.ps-card .obl-stem{margin:0 0 10px;font-weight:600}.ps-card .obl-opt .fr{font-size:.9em}.ps-how{margin:6px 0 0;color:var(--muted,#55606E);font-size:.95em}</style>
 
 </head>
 <body>
@@ -1265,6 +1266,48 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
       <label class="field" style="margin:0"><span class="label">Your name</span><br><input class="name" type="text" autocomplete="name" placeholder="First and last name"></label>
       <div class="score"><div><b data-score="done">0</b>solved</div><div><b data-score="first">0</b>first try</div></div>
     </div>
+    <div class="card ps-card">
+      <h3 class="eq-h">Problem Set</h3>
+      <p class="ps-how">Type each answer as a number only, with no units or labels. Write a fraction with a slash, like 3/4, and a mixed number with a space, like 1 1/2.</p>
+      <div data-obl-pset>
+        <div data-obl-q="p1" data-obl-hint="A rate compares two quantities that have different units.">
+          <p class="obl-stem">1. Which comparison is a rate?</p>
+          <button class="obl-opt">4 cups of flour to 2 cups of sugar</button>
+          <button class="obl-opt" data-ok="1">150 miles in 3 hours</button>
+          <button class="obl-opt">6 inches to 9 inches</button>
+          <button class="obl-opt">10 minutes to 25 minutes</button>
+        </div>
+        <div data-obl-q="p2" data-obl-hint="The quantity named first in the rate goes in the numerator." data-obl-ans="36/4">
+          <p class="obl-stem">2. A cyclist rides 36 miles in 4 hours. Write the rate of miles per hour as a fraction.</p>
+        </div>
+        <div data-obl-q="p3" data-obl-hint="The quantity that comes after the word &quot;per&quot; goes in the denominator." data-obl-ans="6" data-obl-work="0">
+          <p class="obl-stem">3. A printer prints 90 pages in 6 minutes. Write the rate of pages per minute as a fraction, using the numbers given. What number is the denominator?</p>
+        </div>
+        <div data-obl-q="p4" data-obl-hint="The rate is not always the first number over the second. Check which quantity the rate names first, and check the label.">
+          <p class="obl-stem">4. 5 pounds of rice cost $8. Which fraction represents the rate of dollars per pound?</p>
+          <button class="obl-opt"><span class="m"><span class="fr"><span>5</span><span class="px">/</span><span>8</span></span></span> dollars per pound</button>
+          <button class="obl-opt"><span class="m"><span class="fr"><span>8</span><span class="px">/</span><span>5</span></span></span> pounds per dollar</button>
+          <button class="obl-opt" data-ok="1"><span class="m"><span class="fr"><span>8</span><span class="px">/</span><span>5</span></span></span> dollars per pound</button>
+          <button class="obl-opt"><span class="m"><span class="fr"><span>5</span><span class="px">/</span><span>8</span></span></span> pounds per dollar</button>
+        </div>
+        <div data-obl-q="p5" data-obl-hint="The order of the numbers in the sentence does not decide the fraction. The rate you are looking for does." data-obl-ans="48/3">
+          <p class="obl-stem">5. In 3 hours, a bakery uses 48 pounds of flour. Write the rate of pounds of flour per hour as a fraction.</p>
+        </div>
+        <div data-obl-q="p6" data-obl-hint="Read the rate you are asked for. Which quantity does it name first?">
+          <p class="obl-stem">6. 2 pounds of grapes cost $5. A student writes the rate of dollars per pound as <span class="m"><span class="fr"><span>2</span><span class="px">/</span><span>5</span></span></span>. Which statement explains the error?</p>
+          <button class="obl-opt" data-ok="1">The rate is dollars per pound, so the dollars belong in the numerator.</button>
+          <button class="obl-opt">A rate cannot be written as a fraction.</button>
+          <button class="obl-opt">The two quantities in a rate must have the same units.</button>
+          <button class="obl-opt">The fraction must be simplified before it is a rate.</button>
+        </div>
+        <div data-obl-q="p7" data-obl-hint="Match each number in the fraction to its unit. The numerator goes with the first unit in the label." data-obl-ans="8" data-obl-work="0">
+          <p class="obl-stem">7. A car trip is written as the rate <span class="m"><span class="fr"><span>240</span><span class="px">/</span><span>8</span></span></span> miles per gallon, using the totals for the whole trip. How many gallons of fuel did the car use on the trip?</p>
+        </div>
+        <div data-obl-q="p8" data-obl-hint="Choose only the two quantities the rate names. The quantity named first goes in the numerator." data-obl-ans="260/10">
+          <p class="obl-stem">8. A family drives 260 miles in 5 hours and uses 10 gallons of fuel. Write the rate of miles per gallon as a fraction.</p>
+        </div>
+      </div>
+    </div>
     <div class="card">
       <h3 class="eq-h">Essential Questions</h3>
       <div class="field"><p class="q">What is a rate and how is it different from a ratio?</p>
@@ -1619,7 +1662,7 @@ function openPrint(){
     'table.ps{border-collapse:collapse;width:100%;font-size:13.5px}table.ps th{font:700 10.5px/1.3 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-align:left;color:#65707C;border-bottom:1px solid #C3CED9;padding:4px 8px 4px 0}' +
     'table.ps td{vertical-align:top;border-bottom:1px solid #E2EAF3;padding:6px 8px 6px 0}table.ps td:last-child{white-space:nowrap;font:12px Arial,sans-serif}' +
     '.q{font:700 13px/1.45 Arial,sans-serif;margin-top:10px}.a{white-space:pre-wrap;margin:3px 0 0}.missing{color:#C43D27;font-style:italic}img{max-width:100%}.m{white-space:nowrap}sup{font-size:.7em}.fr{display:inline-block;text-align:center;vertical-align:middle}.fr>span{display:block}.fr>span:first-child{border-bottom:1px solid}';
-  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + (window.OBL && OBL.pdf ? OBL.pdf.sections({ parts: ['points'] }) : '') + pdfHtml() + '<\/body><\/html>';
+  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + (window.OBL && OBL.pdf ? OBL.pdf.sections({ parts: ['points', 'pset'] }) : '') + pdfHtml() + '<\/body><\/html>';
   var win = window.open('', '_blank');
   if (!win) { $$('.print-note').forEach(function(n){ n.textContent = 'The PDF window was blocked. Allow pop-ups for this page and try again.'; n.classList.add('show'); }); return; }
   win.document.write(html); win.document.close();
@@ -2347,13 +2390,13 @@ document.addEventListener('tabchange', function(){
 setTimeout(function(){ window.__tabReady = true; psetScore(); }, 0);
 
 </script>
-<script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1205010","tagged":"2026-12-23","frameworks":[{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson Math Standards"},{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"tx","state":"TX","label":"TEKS"}],"item":[{"fw":"fl","code":"MA.6.AR.3.2","role":"assess"},{"fw":"al","code":"1","role":"assess"},{"fw":"ar","code":"6.PR.1","role":"assess"},{"fw":"mo","code":"6.RP.A.1","role":"assess"},{"fw":"mde","code":"6.RP.2","role":"assess"},{"fw":"tx","code":"111.26(b)(4)(D)","role":"assess"}],"blocks":{"example-1":{"hash":"10803270f326","tags":[{"fw":"tx","code":"111.26(b)(2)(E)","role":"teach"}]},"conclusion":{"hash":"d0c32ed02dda","tags":[{"fw":"tx","code":"111.26(b)(2)(E)","role":"teach"}]},"what-is-a-rate-2":{"hash":"2413ba5e0022","tags":[{"fw":"fl","code":"MA.6.AR.3.2","role":"teach"},{"fw":"tx","code":"111.26(b)(4)(D)","role":"teach"},{"fw":"mde","code":"6.RP.2","role":"teach"}]},"writing-rates":{"hash":"ea8c2903c221","tags":[{"fw":"fl","code":"MA.6.AR.3.2","role":"teach"},{"fw":"tx","code":"111.26(b)(4)(D)","role":"teach"},{"fw":"al","code":"1","role":"teach"},{"fw":"ar","code":"6.PR.1","role":"teach"},{"fw":"mo","code":"6.RP.A.1","role":"teach"}]},"interpreting-rates":{"hash":"72e6dd2de93b","tags":[{"fw":"fl","code":"MA.6.AR.3.2","role":"teach"},{"fw":"tx","code":"111.26(b)(4)(D)","role":"teach"},{"fw":"mde","code":"6.RP.2","role":"teach"}]},"example-1-2":{"hash":"9c64c20fb552","tags":[{"fw":"fl","code":"MA.6.AR.3.2","role":"teach"},{"fw":"tx","code":"111.26(b)(4)(D)","role":"teach"}]},"example-2":{"hash":"334fb002e819","tags":[{"fw":"fl","code":"MA.6.AR.3.2","role":"practice"},{"fw":"al","code":"1","role":"practice"},{"fw":"ar","code":"6.PR.1","role":"practice"},{"fw":"mo","code":"6.RP.A.1","role":"practice"}]},"example-3":{"hash":"ed90c695bfc5","tags":[{"fw":"fl","code":"MA.6.AR.3.2","role":"practice"},{"fw":"al","code":"1","role":"practice"},{"fw":"ar","code":"6.PR.1","role":"practice"},{"fw":"mo","code":"6.RP.A.1","role":"practice"}]},"essential-questions":{"hash":"1b3c3e370bf9","tags":[{"fw":"fl","code":"MA.6.AR.3.2","role":"assess"},{"fw":"al","code":"1","role":"assess"},{"fw":"ar","code":"6.PR.1","role":"assess"},{"fw":"mo","code":"6.RP.A.1","role":"assess"},{"fw":"mde","code":"6.RP.2","role":"assess"},{"fw":"tx","code":"111.26(b)(4)(D)","role":"assess"}]}}}</script>
 <script>/* answer boxes that are not lesson work (the Ask drawer) stay out of the progress count */document.querySelectorAll('textarea:not(.jbox)').forEach(function(t){ t.setAttribute('data-obl-skip', ''); });</script>
-<script type="application/json" id="obl-config">{"subject": "math", "lesson": "1205010-4-02b-defining-writing-and-interpreting-rates", "title": "Lesson 4.02b Defining, Writing, and Interpreting Rates", "grading": {"points": 10}, "pad": {"paper": "lined", "save": false, "selector": "textarea.jbox", "required": true}}</script>
+<script type="application/json" id="obl-config">{"subject": "math", "lesson": "1205010-4-02b-defining-writing-and-interpreting-rates", "title": "Lesson 4.02b Defining, Writing, and Interpreting Rates", "grading": {"completion": 2, "correct": 8, "attempts": 3}, "pad": {"paper": "lined", "save": false, "selector": "textarea.jbox", "required": true}}</script>
 <!-- OBL:start -->
 <link rel="stylesheet" href="obl/obl.css">
 <script src="obl/obl.js"></script>
 <script src="obl/obl-pad.js"></script>
 <!-- OBL:end -->
+<script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1205010","tagged":"2026-12-24","frameworks":[{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson Math Standards"},{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"tx","state":"TX","label":"TEKS"}],"item":[{"fw":"fl","code":"MA.6.AR.3.2","role":"assess"},{"fw":"al","code":"1","role":"assess"},{"fw":"ar","code":"6.PR.1","role":"assess"},{"fw":"mo","code":"6.RP.A.1","role":"assess"},{"fw":"mde","code":"6.RP.2","role":"assess"},{"fw":"tx","code":"111.26(b)(4)(D)","role":"assess"}],"blocks":{"example-1":{"hash":"10803270f326","tags":[{"fw":"tx","code":"111.26(b)(2)(E)","role":"teach"}]},"conclusion":{"hash":"d0c32ed02dda","tags":[{"fw":"tx","code":"111.26(b)(2)(E)","role":"teach"}]},"what-is-a-rate-2":{"hash":"2413ba5e0022","tags":[{"fw":"fl","code":"MA.6.AR.3.2","role":"teach"},{"fw":"tx","code":"111.26(b)(4)(D)","role":"teach"},{"fw":"mde","code":"6.RP.2","role":"teach"}]},"writing-rates":{"hash":"ea8c2903c221","tags":[{"fw":"fl","code":"MA.6.AR.3.2","role":"teach"},{"fw":"tx","code":"111.26(b)(4)(D)","role":"teach"},{"fw":"al","code":"1","role":"teach"},{"fw":"ar","code":"6.PR.1","role":"teach"},{"fw":"mo","code":"6.RP.A.1","role":"teach"}]},"interpreting-rates":{"hash":"72e6dd2de93b","tags":[{"fw":"fl","code":"MA.6.AR.3.2","role":"teach"},{"fw":"tx","code":"111.26(b)(4)(D)","role":"teach"},{"fw":"mde","code":"6.RP.2","role":"teach"}]},"example-1-2":{"hash":"9c64c20fb552","tags":[{"fw":"fl","code":"MA.6.AR.3.2","role":"teach"},{"fw":"tx","code":"111.26(b)(4)(D)","role":"teach"}]},"example-2":{"hash":"334fb002e819","tags":[{"fw":"fl","code":"MA.6.AR.3.2","role":"practice"},{"fw":"al","code":"1","role":"practice"},{"fw":"ar","code":"6.PR.1","role":"practice"},{"fw":"mo","code":"6.RP.A.1","role":"practice"}]},"example-3":{"hash":"ed90c695bfc5","tags":[{"fw":"fl","code":"MA.6.AR.3.2","role":"practice"},{"fw":"al","code":"1","role":"practice"},{"fw":"ar","code":"6.PR.1","role":"practice"},{"fw":"mo","code":"6.RP.A.1","role":"practice"}]},"problem-set":{"hash":"ba52a7d0c496","tags":[{"fw":"fl","code":"MA.6.AR.3.2","role":"assess"},{"fw":"al","code":"1","role":"assess"},{"fw":"ar","code":"6.PR.1","role":"assess"},{"fw":"mo","code":"6.RP.A.1","role":"assess"},{"fw":"mde","code":"6.RP.2","role":"assess"},{"fw":"tx","code":"111.26(b)(4)(D)","role":"assess"}]},"essential-questions":{"hash":"1b3c3e370bf9","tags":[{"fw":"fl","code":"MA.6.AR.3.2","role":"assess"},{"fw":"al","code":"1","role":"assess"},{"fw":"ar","code":"6.PR.1","role":"assess"},{"fw":"mo","code":"6.RP.A.1","role":"assess"},{"fw":"mde","code":"6.RP.2","role":"assess"},{"fw":"tx","code":"111.26(b)(4)(D)","role":"assess"}]}}}</script>
 </body>
 </html>

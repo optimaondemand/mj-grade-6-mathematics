@@ -755,6 +755,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
 .ex-try .fb.try{background:#fff}
 .ex-try .wsq .wsl{font:600 14px/1.4 var(--ui);color:var(--ink2);margin:0 0 6px}
 </style>
+<style>.px{display:none}.ps-card .obl-stem{margin:0 0 10px;font-weight:600}.ps-card .obl-opt .fr{font-size:.9em}.ps-how{margin:6px 0 0;color:var(--muted,#55606E);font-size:.95em}</style>
 
 </head>
 <body>
@@ -1348,6 +1349,44 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
       <label class="field" style="margin:0"><span class="label">Your name</span><br><input class="name" type="text" autocomplete="name" placeholder="First and last name"></label>
       <div class="score"><div><b data-score="done">0</b>solved</div><div><b data-score="first">0</b>first try</div></div>
     </div>
+    <div class="card ps-card">
+      <h3 class="eq-h">Problem Set</h3>
+      <p class="ps-how">Type each answer as a number only, with no units or labels. Write a fraction with a slash, like 3/4, and a mixed number with a space, like 1 1/2.</p>
+      <div data-obl-pset>
+        <div data-obl-q="p1" data-obl-hint="The number outside the parentheses multiplies each number inside.">
+          <p class="obl-stem">1. Which expression is equal to 12(30 + 14)?</p>
+          <button class="obl-opt">12 × 30 + 14</button>
+          <button class="obl-opt">12 + 30 × 12 + 14</button>
+          <button class="obl-opt" data-ok="1">12 × 30 + 12 × 14</button>
+          <button class="obl-opt">12 × 30 × 14</button>
+        </div>
+        <div data-obl-q="p2" data-obl-hint="Find the area of each box, then add the two areas." data-obl-ans="348">
+          <p class="obl-stem">2. An area model for 58 × 6 has two boxes. The first box shows 50 × 6 and the second box shows 8 × 6. What is the product 58 × 6?</p>
+        </div>
+        <div data-obl-q="p3" data-obl-hint="Multiply the number outside by each number inside, then add the two products." data-obl-ans="322">
+          <p class="obl-stem">3. Use the distributive property to evaluate 7(40 + 6).</p>
+        </div>
+        <div data-obl-q="p4" data-obl-hint="Multiply the number outside by each number inside, then add the two products." data-obl-ans="385">
+          <p class="obl-stem">4. Use the distributive property to evaluate 11(20 + 15).</p>
+        </div>
+        <div data-obl-q="p5" data-obl-hint="Multiply the number outside by each number inside, then add the two products." data-obl-ans="1300|1,300">
+          <p class="obl-stem">5. Use the distributive property to evaluate 25(12 + 40).</p>
+        </div>
+        <div data-obl-q="p6" data-obl-hint="Check what the number outside the parentheses was multiplied by.">
+          <p class="obl-stem">6. A student evaluates 14(20 + 30) by writing 14 × 20 + 30 = 310. Which statement describes the error?</p>
+          <button class="obl-opt" data-ok="1">The student multiplied 14 by only one of the numbers inside the parentheses.</button>
+          <button class="obl-opt">The student should have multiplied 20 by 30.</button>
+          <button class="obl-opt">The product 14 × 20 is not equal to 280.</button>
+          <button class="obl-opt">The student should have added 14 and 20 first.</button>
+        </div>
+        <div data-obl-q="p7" data-obl-hint="Multiply the number of rows by each part of a row, then add the two products." data-obl-ans="480">
+          <p class="obl-stem">7. A theater has 12 rows. Each row has 15 seats on the left side and 25 seats on the right side. The total number of seats is 12(15 + 25). Use the distributive property to find the total number of seats.</p>
+        </div>
+        <div data-obl-q="p8" data-obl-hint="Multiply the number of kits by each cost, then add the two products." data-obl-ans="800">
+          <p class="obl-stem">8. A school buys 32 supply kits. Each kit holds a calculator that costs $14 and a notebook set that costs $11. The total cost in dollars is 32(14 + 11). Use the distributive property to find the total cost in dollars.</p>
+        </div>
+      </div>
+    </div>
     <div class="card">
       <h3 class="eq-h">Essential Questions</h3>
       <div class="field"><p class="q">What is the distributive property?</p>
@@ -1704,7 +1743,7 @@ function openPrint(){
     'table.ps{border-collapse:collapse;width:100%;font-size:13.5px}table.ps th{font:700 10.5px/1.3 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-align:left;color:#65707C;border-bottom:1px solid #C3CED9;padding:4px 8px 4px 0}' +
     'table.ps td{vertical-align:top;border-bottom:1px solid #E2EAF3;padding:6px 8px 6px 0}table.ps td:last-child{white-space:nowrap;font:12px Arial,sans-serif}' +
     '.q{font:700 13px/1.45 Arial,sans-serif;margin-top:10px}.a{white-space:pre-wrap;margin:3px 0 0}.missing{color:#C43D27;font-style:italic}img{max-width:100%}.m{white-space:nowrap}sup{font-size:.7em}.fr{display:inline-block;text-align:center;vertical-align:middle}.fr>span{display:block}.fr>span:first-child{border-bottom:1px solid}';
-  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + (window.OBL && OBL.pdf ? OBL.pdf.sections({ parts: ['points'] }) : '') + pdfHtml() + '<\/body><\/html>';
+  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + (window.OBL && OBL.pdf ? OBL.pdf.sections({ parts: ['points', 'pset'] }) : '') + pdfHtml() + '<\/body><\/html>';
   var win = window.open('', '_blank');
   if (!win) { $$('.print-note').forEach(function(n){ n.textContent = 'The PDF window was blocked. Allow pop-ups for this page and try again.'; n.classList.add('show'); }); return; }
   win.document.write(html); win.document.close();
@@ -2432,13 +2471,13 @@ document.addEventListener('tabchange', function(){
 setTimeout(function(){ window.__tabReady = true; psetScore(); }, 0);
 
 </script>
-<script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1205010","tagged":"2026-12-23","frameworks":[{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson Math Standards"},{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"tx","state":"TX","label":"TEKS"}],"item":[{"fw":"tx","code":"111.26(b)(7)(D)","role":"assess"},{"fw":"ar","code":"6.ALG.4","role":"assess"},{"fw":"mde","code":"6.EE.3","role":"assess"},{"fw":"fl","code":"MA.6.NSO.3.2","role":"assess"}],"blocks":{"what-is-the-distributive-property":{"hash":"0ec0f2f6b503","tags":[{"fw":"tx","code":"111.26(b)(7)(D)","role":"teach"},{"fw":"ar","code":"6.ALG.4","role":"teach"},{"fw":"mde","code":"6.EE.3","role":"teach"},{"fw":"fl","code":"MA.6.NSO.3.2","role":"teach"}]},"steps-to-use-the-distributive-property":{"hash":"c47f0933eafc","tags":[{"fw":"tx","code":"111.26(b)(7)(D)","role":"teach"},{"fw":"ar","code":"6.ALG.4","role":"teach"},{"fw":"mde","code":"6.EE.3","role":"teach"}]},"example-2-2":{"hash":"f1409539a8a9","tags":[{"fw":"tx","code":"111.26(b)(7)(D)","role":"practice"},{"fw":"ar","code":"6.ALG.4","role":"practice"},{"fw":"mde","code":"6.EE.3","role":"practice"}]},"essential-questions":{"hash":"12178fca2924","tags":[{"fw":"tx","code":"111.26(b)(7)(D)","role":"assess"},{"fw":"ar","code":"6.ALG.4","role":"assess"},{"fw":"mde","code":"6.EE.3","role":"assess"},{"fw":"fl","code":"MA.6.NSO.3.2","role":"assess"}]}}}</script>
 <script>/* answer boxes that are not lesson work (the Ask drawer) stay out of the progress count */document.querySelectorAll('textarea:not(.jbox)').forEach(function(t){ t.setAttribute('data-obl-skip', ''); });</script>
-<script type="application/json" id="obl-config">{"subject": "math", "lesson": "1205010-3-03a-distributive-property", "title": "Lesson 3.03a Distributive Property", "grading": {"points": 10}, "pad": {"paper": "lined", "save": false, "selector": "textarea.jbox", "required": true}}</script>
+<script type="application/json" id="obl-config">{"subject": "math", "lesson": "1205010-3-03a-distributive-property", "title": "Lesson 3.03a Distributive Property", "grading": {"completion": 2, "correct": 8, "attempts": 3}, "pad": {"paper": "lined", "save": false, "selector": "textarea.jbox", "required": true}}</script>
 <!-- OBL:start -->
 <link rel="stylesheet" href="obl/obl.css">
 <script src="obl/obl.js"></script>
 <script src="obl/obl-pad.js"></script>
 <!-- OBL:end -->
+<script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1205010","tagged":"2026-12-24","frameworks":[{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson Math Standards"},{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"tx","state":"TX","label":"TEKS"}],"item":[{"fw":"tx","code":"111.26(b)(7)(D)","role":"assess"},{"fw":"ar","code":"6.ALG.4","role":"assess"},{"fw":"mde","code":"6.EE.3","role":"assess"},{"fw":"fl","code":"MA.6.NSO.3.2","role":"assess"}],"blocks":{"what-is-the-distributive-property":{"hash":"0ec0f2f6b503","tags":[{"fw":"tx","code":"111.26(b)(7)(D)","role":"teach"},{"fw":"ar","code":"6.ALG.4","role":"teach"},{"fw":"mde","code":"6.EE.3","role":"teach"},{"fw":"fl","code":"MA.6.NSO.3.2","role":"teach"}]},"steps-to-use-the-distributive-property":{"hash":"c47f0933eafc","tags":[{"fw":"tx","code":"111.26(b)(7)(D)","role":"teach"},{"fw":"ar","code":"6.ALG.4","role":"teach"},{"fw":"mde","code":"6.EE.3","role":"teach"}]},"example-2-2":{"hash":"f1409539a8a9","tags":[{"fw":"tx","code":"111.26(b)(7)(D)","role":"practice"},{"fw":"ar","code":"6.ALG.4","role":"practice"},{"fw":"mde","code":"6.EE.3","role":"practice"}]},"problem-set":{"hash":"7dd560dabefb","tags":[{"fw":"tx","code":"111.26(b)(7)(D)","role":"assess"},{"fw":"ar","code":"6.ALG.4","role":"assess"},{"fw":"mde","code":"6.EE.3","role":"assess"},{"fw":"fl","code":"MA.6.NSO.3.2","role":"assess"}]},"essential-questions":{"hash":"12178fca2924","tags":[{"fw":"tx","code":"111.26(b)(7)(D)","role":"assess"},{"fw":"ar","code":"6.ALG.4","role":"assess"},{"fw":"mde","code":"6.EE.3","role":"assess"},{"fw":"fl","code":"MA.6.NSO.3.2","role":"assess"}]}}}</script>
 </body>
 </html>

@@ -755,6 +755,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
 .ex-try .fb.try{background:#fff}
 .ex-try .wsq .wsl{font:600 14px/1.4 var(--ui);color:var(--ink2);margin:0 0 6px}
 </style>
+<style>.px{display:none}.ps-card .obl-stem{margin:0 0 10px;font-weight:600}.ps-card .obl-opt .fr{font-size:.9em}.ps-how{margin:6px 0 0;color:var(--muted,#55606E);font-size:.95em}</style>
 
 </head>
 <body>
@@ -1305,6 +1306,44 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
       <label class="field" style="margin:0"><span class="label">Your name</span><br><input class="name" type="text" autocomplete="name" placeholder="First and last name"></label>
       <div class="score"><div><b data-score="done">0</b>solved</div><div><b data-score="first">0</b>first try</div></div>
     </div>
+    <div class="card ps-card">
+      <h3 class="eq-h">Problem Set</h3>
+      <p class="ps-how">Type each answer as a number only, with no units or labels. Write a fraction with a slash, like 3/4, and a mixed number with a space, like 1 1/2.</p>
+      <div data-obl-pset>
+        <div data-obl-q="p1" data-obl-hint="Skip count by the number, or multiply it by the whole number that matches the position." data-obl-ans="42" data-obl-work="0">
+          <p class="obl-stem">1. What is the sixth multiple of 7?</p>
+        </div>
+        <div data-obl-q="p2" data-obl-hint="A common multiple is a number that both numbers divide into evenly.">
+          <p class="obl-stem">2. Which number is a common multiple of 6 and 8?</p>
+          <button class="obl-opt">2</button>
+          <button class="obl-opt">14</button>
+          <button class="obl-opt">36</button>
+          <button class="obl-opt" data-ok="1">48</button>
+        </div>
+        <div data-obl-q="p3" data-obl-hint="List the first few multiples of each number and look for the smallest one on both lists." data-obl-ans="18">
+          <p class="obl-stem">3. Find the least common multiple (LCM) of 6 and 9.</p>
+        </div>
+        <div data-obl-q="p4" data-obl-hint="List the first few multiples of each number and look for the smallest one on both lists." data-obl-ans="24">
+          <p class="obl-stem">4. Find the least common multiple (LCM) of 8 and 12.</p>
+        </div>
+        <div data-obl-q="p5" data-obl-hint="Take the highest power of each prime, and do not repeat a prime the numbers have in common." data-obl-ans="180">
+          <p class="obl-stem">5. The prime factorization of 18 is 2 × 3 × 3. The prime factorization of 20 is 2 × 2 × 5. Use the prime factors to find the LCM of 18 and 20.</p>
+        </div>
+        <div data-obl-q="p6" data-obl-hint="For each prime, use only the highest power that appears in either factorization.">
+          <p class="obl-stem">6. A student wants the LCM of 12 and 18. The student writes 12 = 2 × 2 × 3 and 18 = 2 × 3 × 3, then multiplies 2 × 2 × 3 × 2 × 3 × 3 to get 216. Which statement describes the error?</p>
+          <button class="obl-opt">The student should multiply only the primes the two numbers share.</button>
+          <button class="obl-opt">The prime factorization of 18 is wrong.</button>
+          <button class="obl-opt" data-ok="1">The student repeated primes that the two numbers have in common.</button>
+          <button class="obl-opt">The student should have added 12 and 18.</button>
+        </div>
+        <div data-obl-q="p7" data-obl-hint="The total must be a multiple of both pack sizes." data-obl-ans="40">
+          <p class="obl-stem">7. Hot dogs are sold in packs of 10. Buns are sold in packs of 8. A cook wants exactly the same number of hot dogs and buns, with none left over. What is the least number of hot dogs the cook can buy?</p>
+        </div>
+        <div data-obl-q="p8" data-obl-hint="Write the prime factorization of each number, then take the highest power of each prime." data-obl-ans="72">
+          <p class="obl-stem">8. One bus leaves a station every 18 minutes. Another bus leaves the same station every 24 minutes. Both buses leave together at 8:00. After how many minutes will both buses next leave at the same time?</p>
+        </div>
+      </div>
+    </div>
     <div class="card">
       <h3 class="eq-h">Essential Questions</h3>
       <div class="field"><p class="q">What is a multiple, and how do you determine the multiples of a number?</p>
@@ -1659,7 +1698,7 @@ function openPrint(){
     'table.ps{border-collapse:collapse;width:100%;font-size:13.5px}table.ps th{font:700 10.5px/1.3 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-align:left;color:#65707C;border-bottom:1px solid #C3CED9;padding:4px 8px 4px 0}' +
     'table.ps td{vertical-align:top;border-bottom:1px solid #E2EAF3;padding:6px 8px 6px 0}table.ps td:last-child{white-space:nowrap;font:12px Arial,sans-serif}' +
     '.q{font:700 13px/1.45 Arial,sans-serif;margin-top:10px}.a{white-space:pre-wrap;margin:3px 0 0}.missing{color:#C43D27;font-style:italic}img{max-width:100%}.m{white-space:nowrap}sup{font-size:.7em}.fr{display:inline-block;text-align:center;vertical-align:middle}.fr>span{display:block}.fr>span:first-child{border-bottom:1px solid}';
-  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + (window.OBL && OBL.pdf ? OBL.pdf.sections({ parts: ['points'] }) : '') + pdfHtml() + '<\/body><\/html>';
+  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + (window.OBL && OBL.pdf ? OBL.pdf.sections({ parts: ['points', 'pset'] }) : '') + pdfHtml() + '<\/body><\/html>';
   var win = window.open('', '_blank');
   if (!win) { $$('.print-note').forEach(function(n){ n.textContent = 'The PDF window was blocked. Allow pop-ups for this page and try again.'; n.classList.add('show'); }); return; }
   win.document.write(html); win.document.close();
@@ -2387,13 +2426,13 @@ document.addEventListener('tabchange', function(){
 setTimeout(function(){ window.__tabReady = true; psetScore(); }, 0);
 
 </script>
-<script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1205010","tagged":"2026-12-23","frameworks":[{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson Math Standards"},{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"tx","state":"TX","label":"TEKS"}],"item":[{"fw":"fl","code":"MA.6.NSO.3.1","role":"assess"},{"fw":"al","code":"8","role":"assess"},{"fw":"ar","code":"6.NCC.12","role":"assess"},{"fw":"mde","code":"6.NS.4","role":"assess"},{"fw":"mo","code":"6.NS.B.4a","role":"assess"}],"blocks":{"what-is-the-least-common-multiple-lcm":{"hash":"500e4cddc2b5","tags":[{"fw":"fl","code":"MA.6.NSO.3.1","role":"teach"},{"fw":"al","code":"8","role":"teach"},{"fw":"mo","code":"6.NS.B.4a","role":"teach"}]},"method-1-common-multiples":{"hash":"4149a6fe8588","tags":[{"fw":"fl","code":"MA.6.NSO.3.1","role":"teach"},{"fw":"al","code":"8","role":"teach"},{"fw":"ar","code":"6.NCC.12","role":"teach"},{"fw":"mde","code":"6.NS.4","role":"teach"},{"fw":"mo","code":"6.NS.B.4a","role":"teach"}]},"example-1-2":{"hash":"2e042610bdb5","tags":[{"fw":"fl","code":"MA.6.NSO.3.1","role":"teach"},{"fw":"al","code":"8","role":"teach"},{"fw":"ar","code":"6.NCC.12","role":"teach"},{"fw":"mde","code":"6.NS.4","role":"teach"},{"fw":"mo","code":"6.NS.B.4a","role":"teach"}]},"method-2-prime-factorization":{"hash":"5542e7383915","tags":[{"fw":"fl","code":"MA.6.NSO.3.1","role":"teach"},{"fw":"al","code":"8","role":"teach"},{"fw":"mo","code":"6.NS.B.4a","role":"teach"}]},"example-2":{"hash":"81c30996b8b3","tags":[{"fw":"fl","code":"MA.6.NSO.3.1","role":"practice"},{"fw":"al","code":"8","role":"practice"},{"fw":"mo","code":"6.NS.B.4a","role":"practice"}]},"essential-questions":{"hash":"7e2df34ee133","tags":[{"fw":"fl","code":"MA.6.NSO.3.1","role":"assess"},{"fw":"al","code":"8","role":"assess"},{"fw":"ar","code":"6.NCC.12","role":"assess"},{"fw":"mde","code":"6.NS.4","role":"assess"},{"fw":"mo","code":"6.NS.B.4a","role":"assess"}]}}}</script>
 <script>/* answer boxes that are not lesson work (the Ask drawer) stay out of the progress count */document.querySelectorAll('textarea:not(.jbox)').forEach(function(t){ t.setAttribute('data-obl-skip', ''); });</script>
-<script type="application/json" id="obl-config">{"subject": "math", "lesson": "1205010-3-02b-least-common-multiple", "title": "Lesson 3.02b Least Common Multiple", "grading": {"points": 10}, "pad": {"paper": "lined", "save": false, "selector": "textarea.jbox", "required": true}}</script>
+<script type="application/json" id="obl-config">{"subject": "math", "lesson": "1205010-3-02b-least-common-multiple", "title": "Lesson 3.02b Least Common Multiple", "grading": {"completion": 2, "correct": 8, "attempts": 3}, "pad": {"paper": "lined", "save": false, "selector": "textarea.jbox", "required": true}}</script>
 <!-- OBL:start -->
 <link rel="stylesheet" href="obl/obl.css">
 <script src="obl/obl.js"></script>
 <script src="obl/obl-pad.js"></script>
 <!-- OBL:end -->
+<script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1205010","tagged":"2026-12-24","frameworks":[{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson Math Standards"},{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"tx","state":"TX","label":"TEKS"}],"item":[{"fw":"fl","code":"MA.6.NSO.3.1","role":"assess"},{"fw":"al","code":"8","role":"assess"},{"fw":"ar","code":"6.NCC.12","role":"assess"},{"fw":"mde","code":"6.NS.4","role":"assess"},{"fw":"mo","code":"6.NS.B.4a","role":"assess"}],"blocks":{"what-is-the-least-common-multiple-lcm":{"hash":"500e4cddc2b5","tags":[{"fw":"fl","code":"MA.6.NSO.3.1","role":"teach"},{"fw":"al","code":"8","role":"teach"},{"fw":"mo","code":"6.NS.B.4a","role":"teach"}]},"method-1-common-multiples":{"hash":"4149a6fe8588","tags":[{"fw":"fl","code":"MA.6.NSO.3.1","role":"teach"},{"fw":"al","code":"8","role":"teach"},{"fw":"ar","code":"6.NCC.12","role":"teach"},{"fw":"mde","code":"6.NS.4","role":"teach"},{"fw":"mo","code":"6.NS.B.4a","role":"teach"}]},"example-1-2":{"hash":"2e042610bdb5","tags":[{"fw":"fl","code":"MA.6.NSO.3.1","role":"teach"},{"fw":"al","code":"8","role":"teach"},{"fw":"ar","code":"6.NCC.12","role":"teach"},{"fw":"mde","code":"6.NS.4","role":"teach"},{"fw":"mo","code":"6.NS.B.4a","role":"teach"}]},"method-2-prime-factorization":{"hash":"5542e7383915","tags":[{"fw":"fl","code":"MA.6.NSO.3.1","role":"teach"},{"fw":"al","code":"8","role":"teach"},{"fw":"mo","code":"6.NS.B.4a","role":"teach"}]},"example-2":{"hash":"81c30996b8b3","tags":[{"fw":"fl","code":"MA.6.NSO.3.1","role":"practice"},{"fw":"al","code":"8","role":"practice"},{"fw":"mo","code":"6.NS.B.4a","role":"practice"}]},"problem-set":{"hash":"c5e1942e6d1e","tags":[{"fw":"fl","code":"MA.6.NSO.3.1","role":"assess"},{"fw":"al","code":"8","role":"assess"},{"fw":"ar","code":"6.NCC.12","role":"assess"},{"fw":"mde","code":"6.NS.4","role":"assess"},{"fw":"mo","code":"6.NS.B.4a","role":"assess"}]},"essential-questions":{"hash":"7e2df34ee133","tags":[{"fw":"fl","code":"MA.6.NSO.3.1","role":"assess"},{"fw":"al","code":"8","role":"assess"},{"fw":"ar","code":"6.NCC.12","role":"assess"},{"fw":"mde","code":"6.NS.4","role":"assess"},{"fw":"mo","code":"6.NS.B.4a","role":"assess"}]}}}</script>
 </body>
 </html>

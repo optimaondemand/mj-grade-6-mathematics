@@ -762,6 +762,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
 .ex-try .fb.try{background:#fff}
 .ex-try .wsq .wsl{font:600 14px/1.4 var(--ui);color:var(--ink2);margin:0 0 6px}
 </style>
+<style>.px{display:none}.ps-card .obl-stem{margin:0 0 10px;font-weight:600}.ps-card .obl-opt .fr{font-size:.9em}.ps-how{margin:6px 0 0;color:var(--muted,#55606E);font-size:.95em}</style>
 
 </head>
 <body>
@@ -1351,6 +1352,48 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
       <label class="field" style="margin:0"><span class="label">Your name</span><br><input class="name" type="text" autocomplete="name" placeholder="First and last name"></label>
       <div class="score"><div><b data-score="done">0</b>solved</div><div><b data-score="first">0</b>first try</div></div>
     </div>
+    <div class="card ps-card">
+      <h3 class="eq-h">Problem Set</h3>
+      <p class="ps-how">Type each answer as a number only, with no units or labels. Write a fraction with a slash, like 3/4, and a mixed number with a space, like 1 1/2.</p>
+      <div data-obl-pset>
+        <div data-obl-q="p1" data-obl-hint="The word decrease already shows the direction. Use the absolute value for the amount." data-obl-ans="9" data-obl-work="0">
+          <p class="obl-stem">1. The temperature changes by −9°F. By how many degrees did the temperature decrease?</p>
+        </div>
+        <div data-obl-q="p2" data-obl-hint="The sign tells the direction of the change, and the absolute value tells how much.">
+          <p class="obl-stem">2. The price of a stock changes by −3.25 dollars. Which statement describes the change?</p>
+          <button class="obl-opt">The price rose by 3.25 dollars.</button>
+          <button class="obl-opt">The price is now 3.25 dollars.</button>
+          <button class="obl-opt">The price fell by 32.5 dollars.</button>
+          <button class="obl-opt" data-ok="1">The price fell by 3.25 dollars.</button>
+        </div>
+        <div data-obl-q="p3" data-obl-hint="A drop is a change too. Compare the absolute values of all four changes." data-obl-ans="7">
+          <p class="obl-stem">3. The water level of a lake was measured four times. It changed by −4 inches, then 6 inches, then −7 inches, then 3 inches. What was the size of the greatest change, in inches?</p>
+        </div>
+        <div data-obl-q="p4" data-obl-hint="The deeper animal is the one farther from sea level. Compare the absolute values." data-obl-ans="42.5">
+          <p class="obl-stem">4. A sea turtle swims at −42.5 feet and a dolphin swims at −36 feet, compared with sea level. How many feet below sea level is the animal that is deeper?</p>
+        </div>
+        <div data-obl-q="p5" data-obl-hint="Find the absolute value of each change, then look for the one closest to zero." data-obl-work="1">
+          <p class="obl-stem">5. A bank account balance changed each day: −25 dollars on Monday, +20 dollars on Tuesday, −12.50 dollars on Wednesday, and +30 dollars on Thursday. Which day had the smallest change?</p>
+          <button class="obl-opt">Monday</button>
+          <button class="obl-opt">Tuesday</button>
+          <button class="obl-opt" data-ok="1">Wednesday</button>
+          <button class="obl-opt">Thursday</button>
+        </div>
+        <div data-obl-q="p6" data-obl-hint="Compare how big each change is, not whether it is up or down." data-obl-ans="410">
+          <p class="obl-stem">6. A hiker's elevation changes by +320 feet in the morning and by −410 feet in the afternoon. What was the size of the greater change, in feet?</p>
+        </div>
+        <div data-obl-q="p7" data-obl-hint="Compare the absolute values of the two changes to see which direction wins." data-obl-work="1">
+          <p class="obl-stem">7. A bank account has a balance of 0 dollars. Then 60 dollars is deposited and 75 dollars is spent. Which statement about the new balance is true?</p>
+          <button class="obl-opt" data-ok="1">It is below 0, because the amount spent has the greater absolute value.</button>
+          <button class="obl-opt">It is above 0, because the deposit has the greater absolute value.</button>
+          <button class="obl-opt">It is exactly 0, because the two changes have the same absolute value.</button>
+          <button class="obl-opt">It is above 0, because a deposit is always greater than an amount spent.</button>
+        </div>
+        <div data-obl-q="p8" data-obl-hint="Find the absolute value of each change, then compare the decimals with the same number of places." data-obl-ans="1.75">
+          <p class="obl-stem">8. The price of a stock changed by these amounts, in dollars, on four days: −1.75, 1.5, −0.8, and 1.7. What was the size of the greatest change, in dollars?</p>
+        </div>
+      </div>
+    </div>
     <div class="card">
       <h3 class="eq-h">Essential Questions</h3>
       <div class="field"><p class="q">How does the concept of absolute value relate to the distance from zero on a number line?</p>
@@ -1715,7 +1758,7 @@ function openPrint(){
     'table.ps{border-collapse:collapse;width:100%;font-size:13.5px}table.ps th{font:700 10.5px/1.3 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-align:left;color:#65707C;border-bottom:1px solid #C3CED9;padding:4px 8px 4px 0}' +
     'table.ps td{vertical-align:top;border-bottom:1px solid #E2EAF3;padding:6px 8px 6px 0}table.ps td:last-child{white-space:nowrap;font:12px Arial,sans-serif}' +
     '.q{font:700 13px/1.45 Arial,sans-serif;margin-top:10px}.a{white-space:pre-wrap;margin:3px 0 0}.missing{color:#C43D27;font-style:italic}img{max-width:100%}.m{white-space:nowrap}sup{font-size:.7em}.fr{display:inline-block;text-align:center;vertical-align:middle}.fr>span{display:block}.fr>span:first-child{border-bottom:1px solid}';
-  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + (window.OBL && OBL.pdf ? OBL.pdf.sections({ parts: ['points'] }) : '') + pdfHtml() + '<\/body><\/html>';
+  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + (window.OBL && OBL.pdf ? OBL.pdf.sections({ parts: ['points', 'pset'] }) : '') + pdfHtml() + '<\/body><\/html>';
   var win = window.open('', '_blank');
   if (!win) { $$('.print-note').forEach(function(n){ n.textContent = 'The PDF window was blocked. Allow pop-ups for this page and try again.'; n.classList.add('show'); }); return; }
   win.document.write(html); win.document.close();
@@ -2443,13 +2486,13 @@ document.addEventListener('tabchange', function(){
 setTimeout(function(){ window.__tabReady = true; psetScore(); }, 0);
 
 </script>
-<script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1205010","tagged":"2026-12-23","frameworks":[{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson Math Standards"},{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"tx","state":"TX","label":"TEKS"}],"item":[{"fw":"fl","code":"MA.6.NSO.1.4","role":"assess"},{"fw":"al","code":"13","role":"assess"},{"fw":"ar","code":"6.NCC.4","role":"assess"},{"fw":"mde","code":"6.NS.7","role":"assess"},{"fw":"mo","code":"6.NS.C.7","role":"assess"}],"blocks":{"example-1":{"hash":"abe203223165","tags":[{"fw":"fl","code":"MA.6.NSO.1.3","role":"teach"},{"fw":"al","code":"12","role":"teach"},{"fw":"ar","code":"6.NCC.4","role":"teach"},{"fw":"mde","code":"6.NS.7","role":"teach"}]},"example-2":{"hash":"16ab63da4ce2","tags":[{"fw":"fl","code":"MA.6.NSO.1.3","role":"teach"},{"fw":"al","code":"12","role":"teach"},{"fw":"ar","code":"6.NCC.4","role":"teach"},{"fw":"mde","code":"6.NS.7","role":"teach"}]},"how-big-is-the-change":{"hash":"734eeff31a58","tags":[{"fw":"fl","code":"MA.6.NSO.1.4","role":"teach"},{"fw":"al","code":"13","role":"teach"},{"fw":"mo","code":"6.NS.C.7","role":"teach"}]},"example-1-2":{"hash":"6ac8d1fae4ca","tags":[{"fw":"fl","code":"MA.6.NSO.1.4","role":"practice"},{"fw":"al","code":"13","role":"practice"},{"fw":"ar","code":"6.NCC.4","role":"practice"},{"fw":"mde","code":"6.NS.7","role":"practice"}]},"watch-the-lesson-video-finding-the-great":{"hash":"2ccdea924922","tags":[{"fw":"fl","code":"MA.6.NSO.1.4","role":"teach"},{"fw":"al","code":"13","role":"teach"},{"fw":"ar","code":"6.NCC.4","role":"teach"},{"fw":"mde","code":"6.NS.7","role":"teach"}]},"example-3":{"hash":"713a093e5e5c","tags":[{"fw":"fl","code":"MA.6.NSO.1.4","role":"practice"}]},"essential-questions":{"hash":"337130cd949e","tags":[{"fw":"fl","code":"MA.6.NSO.1.4","role":"assess"},{"fw":"al","code":"13","role":"assess"},{"fw":"ar","code":"6.NCC.4","role":"assess"},{"fw":"mde","code":"6.NS.7","role":"assess"},{"fw":"mo","code":"6.NS.C.7","role":"assess"}]}}}</script>
 <script>/* answer boxes that are not lesson work (the Ask drawer) stay out of the progress count */document.querySelectorAll('textarea:not(.jbox)').forEach(function(t){ t.setAttribute('data-obl-skip', ''); });</script>
-<script type="application/json" id="obl-config">{"subject": "math", "lesson": "1205010-1-03c-solve-problems-with-absolute-values", "title": "Lesson 1.03c Solve Problems with Absolute Values", "grading": {"points": 10}, "pad": {"paper": "lined", "save": false, "selector": "textarea.jbox", "required": true}}</script>
+<script type="application/json" id="obl-config">{"subject": "math", "lesson": "1205010-1-03c-solve-problems-with-absolute-values", "title": "Lesson 1.03c Solve Problems with Absolute Values", "grading": {"completion": 2, "correct": 8, "attempts": 3}, "pad": {"paper": "lined", "save": false, "selector": "textarea.jbox", "required": true}}</script>
 <!-- OBL:start -->
 <link rel="stylesheet" href="obl/obl.css">
 <script src="obl/obl.js"></script>
 <script src="obl/obl-pad.js"></script>
 <!-- OBL:end -->
+<script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1205010","tagged":"2026-12-24","frameworks":[{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson Math Standards"},{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"tx","state":"TX","label":"TEKS"}],"item":[{"fw":"fl","code":"MA.6.NSO.1.4","role":"assess"},{"fw":"al","code":"13","role":"assess"},{"fw":"ar","code":"6.NCC.4","role":"assess"},{"fw":"mde","code":"6.NS.7","role":"assess"},{"fw":"mo","code":"6.NS.C.7","role":"assess"}],"blocks":{"example-1":{"hash":"abe203223165","tags":[{"fw":"fl","code":"MA.6.NSO.1.3","role":"teach"},{"fw":"al","code":"12","role":"teach"},{"fw":"ar","code":"6.NCC.4","role":"teach"},{"fw":"mde","code":"6.NS.7","role":"teach"}]},"example-2":{"hash":"16ab63da4ce2","tags":[{"fw":"fl","code":"MA.6.NSO.1.3","role":"teach"},{"fw":"al","code":"12","role":"teach"},{"fw":"ar","code":"6.NCC.4","role":"teach"},{"fw":"mde","code":"6.NS.7","role":"teach"}]},"how-big-is-the-change":{"hash":"734eeff31a58","tags":[{"fw":"fl","code":"MA.6.NSO.1.4","role":"teach"},{"fw":"al","code":"13","role":"teach"},{"fw":"mo","code":"6.NS.C.7","role":"teach"}]},"example-1-2":{"hash":"6ac8d1fae4ca","tags":[{"fw":"fl","code":"MA.6.NSO.1.4","role":"practice"},{"fw":"al","code":"13","role":"practice"},{"fw":"ar","code":"6.NCC.4","role":"practice"},{"fw":"mde","code":"6.NS.7","role":"practice"}]},"watch-the-lesson-video-finding-the-great":{"hash":"2ccdea924922","tags":[{"fw":"fl","code":"MA.6.NSO.1.4","role":"teach"},{"fw":"al","code":"13","role":"teach"},{"fw":"ar","code":"6.NCC.4","role":"teach"},{"fw":"mde","code":"6.NS.7","role":"teach"}]},"example-3":{"hash":"713a093e5e5c","tags":[{"fw":"fl","code":"MA.6.NSO.1.4","role":"practice"}]},"problem-set":{"hash":"a4eadfc7897c","tags":[{"fw":"fl","code":"MA.6.NSO.1.4","role":"assess"},{"fw":"al","code":"13","role":"assess"},{"fw":"ar","code":"6.NCC.4","role":"assess"},{"fw":"mde","code":"6.NS.7","role":"assess"},{"fw":"mo","code":"6.NS.C.7","role":"assess"}]},"essential-questions":{"hash":"337130cd949e","tags":[{"fw":"fl","code":"MA.6.NSO.1.4","role":"assess"},{"fw":"al","code":"13","role":"assess"},{"fw":"ar","code":"6.NCC.4","role":"assess"},{"fw":"mde","code":"6.NS.7","role":"assess"},{"fw":"mo","code":"6.NS.C.7","role":"assess"}]}}}</script>
 </body>
 </html>

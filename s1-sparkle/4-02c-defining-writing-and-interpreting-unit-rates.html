@@ -749,6 +749,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
 .ex-try .fb.try{background:#fff}
 .ex-try .wsq .wsl{font:600 14px/1.4 var(--ui);color:var(--ink2);margin:0 0 6px}
 </style>
+<style>.px{display:none}.ps-card .obl-stem{margin:0 0 10px;font-weight:600}.ps-card .obl-opt .fr{font-size:.9em}.ps-how{margin:6px 0 0;color:var(--muted,#55606E);font-size:.95em}</style>
 
 </head>
 <body>
@@ -1333,6 +1334,48 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
       <label class="field" style="margin:0"><span class="label">Your name</span><br><input class="name" type="text" autocomplete="name" placeholder="First and last name"></label>
       <div class="score"><div><b data-score="done">0</b>solved</div><div><b data-score="first">0</b>first try</div></div>
     </div>
+    <div class="card ps-card">
+      <h3 class="eq-h">Problem Set</h3>
+      <p class="ps-how">Type each answer as a number only, with no units or labels. Write a fraction with a slash, like 3/4, and a mixed number with a space, like 1 1/2.</p>
+      <div data-obl-pset>
+        <div data-obl-q="p1" data-obl-hint="Divide the first quantity by the second quantity." data-obl-ans="65" data-obl-work="0">
+          <p class="obl-stem">1. A train travels 260 miles in 4 hours. What is the unit rate in miles per hour?</p>
+        </div>
+        <div data-obl-q="p2" data-obl-hint="Cost per notebook means the cost is divided by the number of notebooks." data-obl-ans="1.50">
+          <p class="obl-stem">2. A pack of 6 notebooks costs $9. What is the unit rate in dollars per notebook?</p>
+        </div>
+        <div data-obl-q="p3" data-obl-hint="In a unit rate, the second quantity is one unit.">
+          <p class="obl-stem">3. Which rate is a unit rate?</p>
+          <button class="obl-opt">$12 for 4 tickets</button>
+          <button class="obl-opt">150 miles in 3 hours</button>
+          <button class="obl-opt" data-ok="1">45 words per minute</button>
+          <button class="obl-opt">8 laps in 2 days</button>
+        </div>
+        <div data-obl-q="p4" data-obl-hint="Write the rate as miles over gallons, then use long division." data-obl-ans="23">
+          <p class="obl-stem">4. A car travels 322 miles on 14 gallons of fuel. What is the unit rate in miles per gallon?</p>
+        </div>
+        <div data-obl-q="p5" data-obl-hint="Divide the cost by the pounds. Move the decimal point in both numbers the same way so that the divisor is a whole number." data-obl-ans="3.80">
+          <p class="obl-stem">5. 3.5 pounds of chicken cost $13.30. What is the unit price in dollars per pound?</p>
+        </div>
+        <div data-obl-q="p6" data-obl-hint="Decide which quantity comes first in the rate you are asked for. That quantity is the one being divided.">
+          <p class="obl-stem">6. 5 pounds of potatoes cost $4. A student divides 5 ÷ 4 and says the unit price is $1.25 per pound. Which statement explains the error?</p>
+          <button class="obl-opt">The student should have multiplied 5 × 4 to find the unit price.</button>
+          <button class="obl-opt">A unit price can never be greater than $1.</button>
+          <button class="obl-opt">The student should have subtracted 4 from 5 to find the unit price.</button>
+          <button class="obl-opt" data-ok="1">Price per pound means the cost is divided by the pounds, so the unit price is $0.80 per pound.</button>
+        </div>
+        <div data-obl-q="p7" data-obl-hint="Find the unit rate in pages per minute first. Then use it to find the pages for the new number of minutes." data-obl-ans="180">
+          <p class="obl-stem">7. A printer prints 96 pages in 8 minutes. At the same rate, how many pages does it print in 15 minutes?</p>
+        </div>
+        <div data-obl-q="p8" data-obl-hint="Find the unit rate for each box by dividing its cost by its ounces, then compare the unit rates." data-obl-work="1">
+          <p class="obl-stem">8. A store sells the same cereal in four boxes. Which box has the lowest cost per ounce?</p>
+          <button class="obl-opt">Box A: $7.20 for 12 ounces</button>
+          <button class="obl-opt" data-ok="1">Box B: $8.96 for 16 ounces</button>
+          <button class="obl-opt">Box C: $11.40 for 20 ounces</button>
+          <button class="obl-opt">Box D: $4.96 for 8 ounces</button>
+        </div>
+      </div>
+    </div>
     <div class="card">
       <h3 class="eq-h">Essential Questions</h3>
       <div class="field"><p class="q">What is a unit rate and how is it different from a regular rate?</p>
@@ -1687,7 +1730,7 @@ function openPrint(){
     'table.ps{border-collapse:collapse;width:100%;font-size:13.5px}table.ps th{font:700 10.5px/1.3 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-align:left;color:#65707C;border-bottom:1px solid #C3CED9;padding:4px 8px 4px 0}' +
     'table.ps td{vertical-align:top;border-bottom:1px solid #E2EAF3;padding:6px 8px 6px 0}table.ps td:last-child{white-space:nowrap;font:12px Arial,sans-serif}' +
     '.q{font:700 13px/1.45 Arial,sans-serif;margin-top:10px}.a{white-space:pre-wrap;margin:3px 0 0}.missing{color:#C43D27;font-style:italic}img{max-width:100%}.m{white-space:nowrap}sup{font-size:.7em}.fr{display:inline-block;text-align:center;vertical-align:middle}.fr>span{display:block}.fr>span:first-child{border-bottom:1px solid}';
-  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + (window.OBL && OBL.pdf ? OBL.pdf.sections({ parts: ['points'] }) : '') + pdfHtml() + '<\/body><\/html>';
+  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + (window.OBL && OBL.pdf ? OBL.pdf.sections({ parts: ['points', 'pset'] }) : '') + pdfHtml() + '<\/body><\/html>';
   var win = window.open('', '_blank');
   if (!win) { $$('.print-note').forEach(function(n){ n.textContent = 'The PDF window was blocked. Allow pop-ups for this page and try again.'; n.classList.add('show'); }); return; }
   win.document.write(html); win.document.close();
@@ -2415,13 +2458,13 @@ document.addEventListener('tabchange', function(){
 setTimeout(function(){ window.__tabReady = true; psetScore(); }, 0);
 
 </script>
-<script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1205010","tagged":"2026-12-23","frameworks":[{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson Math Standards"},{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"tx","state":"TX","label":"TEKS"}],"item":[{"fw":"fl","code":"MA.6.AR.3.2","role":"assess"},{"fw":"ar","code":"6.PR.2","role":"assess"},{"fw":"mo","code":"6.RP.A.3b","role":"assess"},{"fw":"al","code":"2","role":"assess"},{"fw":"mde","code":"6.RP.2","role":"assess"},{"fw":"mo","code":"6.RP.A.2","role":"assess"},{"fw":"tx","code":"111.26(b)(4)(D)","role":"assess"}],"blocks":{"dividing-fractions":{"hash":"82d9b8aea056","tags":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"teach"},{"fw":"ar","code":"6.NCC.5","role":"teach"},{"fw":"mo","code":"6.NS.C.8","role":"teach"},{"fw":"tx","code":"111.26(b)(2)(E)","role":"teach"}]},"example-2":{"hash":"d559fdb8d743","tags":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"practice"},{"fw":"ar","code":"6.NCC.5","role":"practice"},{"fw":"mo","code":"6.NS.C.8","role":"practice"},{"fw":"tx","code":"111.26(b)(2)(E)","role":"teach"}]},"what-is-a-unit-rate":{"hash":"452c71a3ef23","tags":[{"fw":"fl","code":"MA.6.AR.3.2","role":"teach"},{"fw":"al","code":"2","role":"teach"},{"fw":"ar","code":"6.PR.3","role":"teach"},{"fw":"mde","code":"6.RP.2","role":"teach"},{"fw":"mo","code":"6.RP.A.2","role":"teach"},{"fw":"tx","code":"111.26(b)(4)(D)","role":"teach"}]},"writing-unit-rates":{"hash":"76271abae9c2","tags":[{"fw":"fl","code":"MA.6.AR.3.2","role":"teach"},{"fw":"ar","code":"6.PR.2","role":"teach"},{"fw":"tx","code":"111.26(b)(4)(D)","role":"teach"}]},"example-1":{"hash":"31545adfaefc","tags":[{"fw":"fl","code":"MA.6.AR.3.2","role":"teach"},{"fw":"al","code":"2","role":"teach"},{"fw":"ar","code":"6.PR.2","role":"teach"},{"fw":"mde","code":"6.RP.3","role":"teach"},{"fw":"mo","code":"6.RP.A.3b","role":"teach"}]},"interpreting-unit-rates":{"hash":"b458a859ae89","tags":[{"fw":"fl","code":"MA.6.AR.3.2","role":"teach"},{"fw":"al","code":"2","role":"teach"},{"fw":"mde","code":"6.RP.2","role":"teach"},{"fw":"mo","code":"6.RP.A.2","role":"teach"}]},"example-2-2":{"hash":"44b3fd8f90b9","tags":[{"fw":"fl","code":"MA.6.AR.3.2","role":"practice"},{"fw":"al","code":"2","role":"practice"},{"fw":"ar","code":"6.PR.2","role":"practice"},{"fw":"mde","code":"6.RP.3","role":"practice"},{"fw":"mo","code":"6.RP.A.3b","role":"practice"}]},"example-3":{"hash":"9e3b57c5f7e4","tags":[{"fw":"fl","code":"MA.6.AR.3.2","role":"practice"},{"fw":"al","code":"2","role":"practice"},{"fw":"ar","code":"6.PR.2","role":"practice"},{"fw":"mde","code":"6.RP.3","role":"practice"},{"fw":"mo","code":"6.RP.A.3b","role":"practice"}]},"example-4":{"hash":"d6c09b5d6c3f","tags":[{"fw":"fl","code":"MA.6.AR.3.5","role":"practice"},{"fw":"al","code":"3","role":"practice"},{"fw":"ar","code":"6.PR.2","role":"practice"},{"fw":"mde","code":"6.RP.3","role":"practice"},{"fw":"mo","code":"6.RP.A.3b","role":"practice"},{"fw":"tx","code":"111.26(b)(4)(B)","role":"practice"}]},"essential-questions":{"hash":"ade8bba18dc6","tags":[{"fw":"fl","code":"MA.6.AR.3.2","role":"assess"},{"fw":"ar","code":"6.PR.2","role":"assess"},{"fw":"mo","code":"6.RP.A.3b","role":"assess"},{"fw":"al","code":"2","role":"assess"},{"fw":"mde","code":"6.RP.2","role":"assess"},{"fw":"mo","code":"6.RP.A.2","role":"assess"},{"fw":"tx","code":"111.26(b)(4)(D)","role":"assess"}]}}}</script>
 <script>/* answer boxes that are not lesson work (the Ask drawer) stay out of the progress count */document.querySelectorAll('textarea:not(.jbox)').forEach(function(t){ t.setAttribute('data-obl-skip', ''); });</script>
-<script type="application/json" id="obl-config">{"subject": "math", "lesson": "1205010-4-02c-defining-writing-and-interpreting-unit-rates", "title": "Lesson 4.02c Defining, Writing, and Interpreting Unit Rates", "grading": {"points": 10}, "pad": {"paper": "lined", "save": false, "selector": "textarea.jbox", "required": true}}</script>
+<script type="application/json" id="obl-config">{"subject": "math", "lesson": "1205010-4-02c-defining-writing-and-interpreting-unit-rates", "title": "Lesson 4.02c Defining, Writing, and Interpreting Unit Rates", "grading": {"completion": 2, "correct": 8, "attempts": 3}, "pad": {"paper": "lined", "save": false, "selector": "textarea.jbox", "required": true}}</script>
 <!-- OBL:start -->
 <link rel="stylesheet" href="obl/obl.css">
 <script src="obl/obl.js"></script>
 <script src="obl/obl-pad.js"></script>
 <!-- OBL:end -->
+<script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1205010","tagged":"2026-12-24","frameworks":[{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson Math Standards"},{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"tx","state":"TX","label":"TEKS"}],"item":[{"fw":"fl","code":"MA.6.AR.3.2","role":"assess"},{"fw":"ar","code":"6.PR.2","role":"assess"},{"fw":"mo","code":"6.RP.A.3b","role":"assess"},{"fw":"al","code":"2","role":"assess"},{"fw":"mde","code":"6.RP.2","role":"assess"},{"fw":"mo","code":"6.RP.A.2","role":"assess"},{"fw":"tx","code":"111.26(b)(4)(D)","role":"assess"}],"blocks":{"dividing-fractions":{"hash":"82d9b8aea056","tags":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"teach"},{"fw":"ar","code":"6.NCC.5","role":"teach"},{"fw":"mo","code":"6.NS.C.8","role":"teach"},{"fw":"tx","code":"111.26(b)(2)(E)","role":"teach"}]},"example-2":{"hash":"d559fdb8d743","tags":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"practice"},{"fw":"ar","code":"6.NCC.5","role":"practice"},{"fw":"mo","code":"6.NS.C.8","role":"practice"},{"fw":"tx","code":"111.26(b)(2)(E)","role":"teach"}]},"what-is-a-unit-rate":{"hash":"452c71a3ef23","tags":[{"fw":"fl","code":"MA.6.AR.3.2","role":"teach"},{"fw":"al","code":"2","role":"teach"},{"fw":"ar","code":"6.PR.3","role":"teach"},{"fw":"mde","code":"6.RP.2","role":"teach"},{"fw":"mo","code":"6.RP.A.2","role":"teach"},{"fw":"tx","code":"111.26(b)(4)(D)","role":"teach"}]},"writing-unit-rates":{"hash":"76271abae9c2","tags":[{"fw":"fl","code":"MA.6.AR.3.2","role":"teach"},{"fw":"ar","code":"6.PR.2","role":"teach"},{"fw":"tx","code":"111.26(b)(4)(D)","role":"teach"}]},"example-1":{"hash":"31545adfaefc","tags":[{"fw":"fl","code":"MA.6.AR.3.2","role":"teach"},{"fw":"al","code":"2","role":"teach"},{"fw":"ar","code":"6.PR.2","role":"teach"},{"fw":"mde","code":"6.RP.3","role":"teach"},{"fw":"mo","code":"6.RP.A.3b","role":"teach"}]},"interpreting-unit-rates":{"hash":"b458a859ae89","tags":[{"fw":"fl","code":"MA.6.AR.3.2","role":"teach"},{"fw":"al","code":"2","role":"teach"},{"fw":"mde","code":"6.RP.2","role":"teach"},{"fw":"mo","code":"6.RP.A.2","role":"teach"}]},"example-2-2":{"hash":"44b3fd8f90b9","tags":[{"fw":"fl","code":"MA.6.AR.3.2","role":"practice"},{"fw":"al","code":"2","role":"practice"},{"fw":"ar","code":"6.PR.2","role":"practice"},{"fw":"mde","code":"6.RP.3","role":"practice"},{"fw":"mo","code":"6.RP.A.3b","role":"practice"}]},"example-3":{"hash":"9e3b57c5f7e4","tags":[{"fw":"fl","code":"MA.6.AR.3.2","role":"practice"},{"fw":"al","code":"2","role":"practice"},{"fw":"ar","code":"6.PR.2","role":"practice"},{"fw":"mde","code":"6.RP.3","role":"practice"},{"fw":"mo","code":"6.RP.A.3b","role":"practice"}]},"example-4":{"hash":"d6c09b5d6c3f","tags":[{"fw":"fl","code":"MA.6.AR.3.5","role":"practice"},{"fw":"al","code":"3","role":"practice"},{"fw":"ar","code":"6.PR.2","role":"practice"},{"fw":"mde","code":"6.RP.3","role":"practice"},{"fw":"mo","code":"6.RP.A.3b","role":"practice"},{"fw":"tx","code":"111.26(b)(4)(B)","role":"practice"}]},"problem-set":{"hash":"17d109b28bd8","tags":[{"fw":"fl","code":"MA.6.AR.3.2","role":"assess"},{"fw":"ar","code":"6.PR.2","role":"assess"},{"fw":"mo","code":"6.RP.A.3b","role":"assess"},{"fw":"al","code":"2","role":"assess"},{"fw":"mde","code":"6.RP.2","role":"assess"},{"fw":"tx","code":"111.26(b)(4)(D)","role":"assess"}]},"essential-questions":{"hash":"ade8bba18dc6","tags":[{"fw":"fl","code":"MA.6.AR.3.2","role":"assess"},{"fw":"ar","code":"6.PR.2","role":"assess"},{"fw":"mo","code":"6.RP.A.3b","role":"assess"},{"fw":"al","code":"2","role":"assess"},{"fw":"mde","code":"6.RP.2","role":"assess"},{"fw":"mo","code":"6.RP.A.2","role":"assess"},{"fw":"tx","code":"111.26(b)(4)(D)","role":"assess"}]}}}</script>
 </body>
 </html>

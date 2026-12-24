@@ -752,6 +752,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
 .ex-try .fb.try{background:#fff}
 .ex-try .wsq .wsl{font:600 14px/1.4 var(--ui);color:var(--ink2);margin:0 0 6px}
 </style>
+<style>.px{display:none}.ps-card .obl-stem{margin:0 0 10px;font-weight:600}.ps-card .obl-opt .fr{font-size:.9em}.ps-how{margin:6px 0 0;color:var(--muted,#55606E);font-size:.95em}</style>
 
 </head>
 <body>
@@ -1347,6 +1348,48 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
       <label class="field" style="margin:0"><span class="label">Your name</span><br><input class="name" type="text" autocomplete="name" placeholder="First and last name"></label>
       <div class="score"><div><b data-score="done">0</b>solved</div><div><b data-score="first">0</b>first try</div></div>
     </div>
+    <div class="card ps-card">
+      <h3 class="eq-h">Problem Set</h3>
+      <p class="ps-how">Type each answer as a number only, with no units or labels. Write a fraction with a slash, like 3/4, and a mixed number with a space, like 1 1/2.</p>
+      <div data-obl-pset>
+        <div data-obl-q="p1" data-obl-hint="The first number in a ratio goes with the first item named." data-obl-ans="9:4|9 to 4|9/4|2 1/4" data-obl-work="0">
+          <p class="obl-stem">1. A parking lot has 9 cars and 4 trucks. Write the ratio of cars to trucks.</p>
+        </div>
+        <div data-obl-q="p2" data-obl-hint="Order matters. Match the order of the numbers to the order of the items in the question.">
+          <p class="obl-stem">2. A band has 7 trumpets and 12 flutes. Which ratio shows flutes to trumpets?</p>
+          <button class="obl-opt">7:12</button>
+          <button class="obl-opt" data-ok="1">12:7</button>
+          <button class="obl-opt">12:19</button>
+          <button class="obl-opt">7:19</button>
+        </div>
+        <div data-obl-q="p3" data-obl-hint="The two parts together make the whole group. Use the whole and the part you know to find the other part." data-obl-ans="17">
+          <p class="obl-stem">3. A choir has 30 singers. 13 of them sing alto and the rest sing soprano. The ratio of altos to sopranos is 13 to what number?</p>
+        </div>
+        <div data-obl-q="p4" data-obl-hint="Find the total first. A part-to-whole ratio compares one part to the entire group." data-obl-ans="16:25|16 to 25|16/25">
+          <p class="obl-stem">4. A bag holds 9 green tiles and 16 white tiles, and no other tiles. Write the ratio of white tiles to all the tiles in the bag.</p>
+        </div>
+        <div data-obl-q="p5" data-obl-hint="Find the factor the blue paint was multiplied by, then multiply the white paint by the same factor." data-obl-ans="4">
+          <p class="obl-stem">5. A paint mix uses 3 cups of blue paint to 1 cup of white paint. A painter makes a larger batch with 12 cups of blue paint. How many cups of white paint keep the ratio equivalent?</p>
+        </div>
+        <div data-obl-q="p6" data-obl-hint="The first number refers to the first item named, and the second number refers to the second item.">
+          <p class="obl-stem">6. The ratio of dogs to cats at an animal shelter is 5:9. Which statement is true?</p>
+          <button class="obl-opt">For every 9 dogs, there are 5 cats.</button>
+          <button class="obl-opt">For every 5 dogs, there are 9 animals in all.</button>
+          <button class="obl-opt" data-ok="1">For every 5 dogs, there are 9 cats.</button>
+          <button class="obl-opt">There are 9 more dogs than cats.</button>
+        </div>
+        <div data-obl-q="p7" data-obl-hint="A part-to-whole ratio compares one part to the entire group, so add the parts to find the whole.">
+          <p class="obl-stem">7. A fruit stand has 10 lemons and 15 limes, and no other fruit. Which choice correctly shows a part-to-whole ratio?</p>
+          <button class="obl-opt" data-ok="1">limes to all the fruit, 15:25</button>
+          <button class="obl-opt">lemons to limes, 10:15</button>
+          <button class="obl-opt">limes to lemons, 15:10</button>
+          <button class="obl-opt">lemons to all the fruit, 10:15</button>
+        </div>
+        <div data-obl-q="p8" data-obl-hint="Multiply both parts of the ratio by the same factor first. Then add the two parts to find the whole." data-obl-ans="21">
+          <p class="obl-stem">8. A smoothie recipe uses 4 cups of berries to 3 cups of yogurt. A larger batch in the same ratio uses 12 cups of berries. How many cups of berries and yogurt together are in the larger batch?</p>
+        </div>
+      </div>
+    </div>
     <div class="card">
       <h3 class="eq-h">Essential Questions</h3>
       <div class="field"><p class="q">What is a ratio and how is it different from a regular number?</p>
@@ -1703,7 +1746,7 @@ function openPrint(){
     'table.ps{border-collapse:collapse;width:100%;font-size:13.5px}table.ps th{font:700 10.5px/1.3 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-align:left;color:#65707C;border-bottom:1px solid #C3CED9;padding:4px 8px 4px 0}' +
     'table.ps td{vertical-align:top;border-bottom:1px solid #E2EAF3;padding:6px 8px 6px 0}table.ps td:last-child{white-space:nowrap;font:12px Arial,sans-serif}' +
     '.q{font:700 13px/1.45 Arial,sans-serif;margin-top:10px}.a{white-space:pre-wrap;margin:3px 0 0}.missing{color:#C43D27;font-style:italic}img{max-width:100%}.m{white-space:nowrap}sup{font-size:.7em}.fr{display:inline-block;text-align:center;vertical-align:middle}.fr>span{display:block}.fr>span:first-child{border-bottom:1px solid}';
-  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + (window.OBL && OBL.pdf ? OBL.pdf.sections({ parts: ['points'] }) : '') + pdfHtml() + '<\/body><\/html>';
+  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + (window.OBL && OBL.pdf ? OBL.pdf.sections({ parts: ['points', 'pset'] }) : '') + pdfHtml() + '<\/body><\/html>';
   var win = window.open('', '_blank');
   if (!win) { $$('.print-note').forEach(function(n){ n.textContent = 'The PDF window was blocked. Allow pop-ups for this page and try again.'; n.classList.add('show'); }); return; }
   win.document.write(html); win.document.close();
@@ -2431,13 +2474,13 @@ document.addEventListener('tabchange', function(){
 setTimeout(function(){ window.__tabReady = true; psetScore(); }, 0);
 
 </script>
-<script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1205010","tagged":"2026-12-23","frameworks":[{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson Math Standards"},{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"tx","state":"TX","label":"TEKS"}],"item":[{"fw":"fl","code":"MA.6.AR.3.1","role":"assess"},{"fw":"mde","code":"6.RP.1","role":"assess"},{"fw":"al","code":"1","role":"assess"},{"fw":"ar","code":"6.PR.1","role":"assess"},{"fw":"mo","code":"6.RP.A.1","role":"assess"},{"fw":"tx","code":"111.26(b)(4)(C)","role":"assess"}],"blocks":{"what-is-a-ratio-2":{"hash":"1a00b865e19b","tags":[{"fw":"fl","code":"MA.6.AR.3.1","role":"teach"},{"fw":"al","code":"1","role":"teach"},{"fw":"ar","code":"6.PR.1","role":"teach"},{"fw":"mde","code":"6.RP.1","role":"teach"},{"fw":"mo","code":"6.RP.A.1","role":"teach"},{"fw":"tx","code":"111.26(b)(4)(C)","role":"teach"}]},"ways-to-write-ratios":{"hash":"3ec7a4919c23","tags":[{"fw":"fl","code":"MA.6.AR.3.1","role":"teach"},{"fw":"al","code":"1","role":"teach"},{"fw":"ar","code":"6.PR.1","role":"teach"},{"fw":"mde","code":"6.RP.1","role":"teach"},{"fw":"mo","code":"6.RP.A.1","role":"teach"}]},"writing-ratios":{"hash":"d353265a4756","tags":[{"fw":"fl","code":"MA.6.AR.3.1","role":"teach"},{"fw":"al","code":"1","role":"teach"},{"fw":"ar","code":"6.PR.1","role":"teach"},{"fw":"mo","code":"6.RP.A.1","role":"teach"}]},"example-1":{"hash":"49828abcb876","tags":[{"fw":"fl","code":"MA.6.AR.3.1","role":"teach"},{"fw":"al","code":"1","role":"teach"},{"fw":"ar","code":"6.PR.1","role":"teach"},{"fw":"mde","code":"6.RP.1","role":"teach"},{"fw":"mo","code":"6.RP.A.1","role":"teach"},{"fw":"fl","code":"MA.6.AR.3.5","role":"teach"},{"fw":"al","code":"3","role":"teach"},{"fw":"mde","code":"6.RP.3","role":"teach"},{"fw":"mo","code":"6.RP.A.3","role":"teach"}]},"interpreting-ratios":{"hash":"c37032f6dd47","tags":[{"fw":"fl","code":"MA.6.AR.3.1","role":"teach"},{"fw":"al","code":"1","role":"teach"},{"fw":"ar","code":"6.PR.1","role":"teach"},{"fw":"mde","code":"6.RP.1","role":"teach"},{"fw":"mo","code":"6.RP.A.1","role":"teach"}]},"example-2":{"hash":"812a61de3398","tags":[{"fw":"fl","code":"MA.6.AR.3.1","role":"practice"},{"fw":"al","code":"1","role":"practice"},{"fw":"ar","code":"6.PR.1","role":"practice"},{"fw":"mde","code":"6.RP.1","role":"practice"},{"fw":"mo","code":"6.RP.A.1","role":"practice"}]},"example-3":{"hash":"c99be2c5065f","tags":[{"fw":"fl","code":"MA.6.AR.3.1","role":"practice"},{"fw":"al","code":"1","role":"practice"},{"fw":"ar","code":"6.PR.1","role":"practice"},{"fw":"mde","code":"6.RP.1","role":"practice"},{"fw":"mo","code":"6.RP.A.1","role":"practice"}]},"example-4":{"hash":"22d4932cd2b6","tags":[{"fw":"fl","code":"MA.6.AR.3.1","role":"practice"},{"fw":"al","code":"1","role":"practice"},{"fw":"ar","code":"6.PR.1","role":"practice"},{"fw":"mde","code":"6.RP.1","role":"practice"},{"fw":"mo","code":"6.RP.A.1","role":"practice"}]},"essential-questions":{"hash":"97aee2e1155e","tags":[{"fw":"fl","code":"MA.6.AR.3.1","role":"assess"},{"fw":"mde","code":"6.RP.1","role":"assess"},{"fw":"al","code":"1","role":"assess"},{"fw":"ar","code":"6.PR.1","role":"assess"},{"fw":"mo","code":"6.RP.A.1","role":"assess"},{"fw":"tx","code":"111.26(b)(4)(C)","role":"assess"}]}}}</script>
 <script>/* answer boxes that are not lesson work (the Ask drawer) stay out of the progress count */document.querySelectorAll('textarea:not(.jbox)').forEach(function(t){ t.setAttribute('data-obl-skip', ''); });</script>
-<script type="application/json" id="obl-config">{"subject": "math", "lesson": "1205010-4-02a-defining-writing-and-interpreting-ratios", "title": "Lesson 4.02a Defining, Writing, and Interpreting Ratios", "grading": {"points": 10}, "pad": {"paper": "lined", "save": false, "selector": "textarea.jbox", "required": true}}</script>
+<script type="application/json" id="obl-config">{"subject": "math", "lesson": "1205010-4-02a-defining-writing-and-interpreting-ratios", "title": "Lesson 4.02a Defining, Writing, and Interpreting Ratios", "grading": {"completion": 2, "correct": 8, "attempts": 3}, "pad": {"paper": "lined", "save": false, "selector": "textarea.jbox", "required": true}}</script>
 <!-- OBL:start -->
 <link rel="stylesheet" href="obl/obl.css">
 <script src="obl/obl.js"></script>
 <script src="obl/obl-pad.js"></script>
 <!-- OBL:end -->
+<script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1205010","tagged":"2026-12-24","frameworks":[{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson Math Standards"},{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"tx","state":"TX","label":"TEKS"}],"item":[{"fw":"fl","code":"MA.6.AR.3.1","role":"assess"},{"fw":"mde","code":"6.RP.1","role":"assess"},{"fw":"al","code":"1","role":"assess"},{"fw":"ar","code":"6.PR.1","role":"assess"},{"fw":"mo","code":"6.RP.A.1","role":"assess"},{"fw":"tx","code":"111.26(b)(4)(C)","role":"assess"}],"blocks":{"what-is-a-ratio-2":{"hash":"1a00b865e19b","tags":[{"fw":"fl","code":"MA.6.AR.3.1","role":"teach"},{"fw":"al","code":"1","role":"teach"},{"fw":"ar","code":"6.PR.1","role":"teach"},{"fw":"mde","code":"6.RP.1","role":"teach"},{"fw":"mo","code":"6.RP.A.1","role":"teach"},{"fw":"tx","code":"111.26(b)(4)(C)","role":"teach"}]},"ways-to-write-ratios":{"hash":"3ec7a4919c23","tags":[{"fw":"fl","code":"MA.6.AR.3.1","role":"teach"},{"fw":"al","code":"1","role":"teach"},{"fw":"ar","code":"6.PR.1","role":"teach"},{"fw":"mde","code":"6.RP.1","role":"teach"},{"fw":"mo","code":"6.RP.A.1","role":"teach"}]},"writing-ratios":{"hash":"d353265a4756","tags":[{"fw":"fl","code":"MA.6.AR.3.1","role":"teach"},{"fw":"al","code":"1","role":"teach"},{"fw":"ar","code":"6.PR.1","role":"teach"},{"fw":"mo","code":"6.RP.A.1","role":"teach"}]},"example-1":{"hash":"49828abcb876","tags":[{"fw":"fl","code":"MA.6.AR.3.1","role":"teach"},{"fw":"al","code":"1","role":"teach"},{"fw":"ar","code":"6.PR.1","role":"teach"},{"fw":"mde","code":"6.RP.1","role":"teach"},{"fw":"mo","code":"6.RP.A.1","role":"teach"},{"fw":"fl","code":"MA.6.AR.3.5","role":"teach"},{"fw":"al","code":"3","role":"teach"},{"fw":"mde","code":"6.RP.3","role":"teach"},{"fw":"mo","code":"6.RP.A.3","role":"teach"}]},"interpreting-ratios":{"hash":"c37032f6dd47","tags":[{"fw":"fl","code":"MA.6.AR.3.1","role":"teach"},{"fw":"al","code":"1","role":"teach"},{"fw":"ar","code":"6.PR.1","role":"teach"},{"fw":"mde","code":"6.RP.1","role":"teach"},{"fw":"mo","code":"6.RP.A.1","role":"teach"}]},"example-2":{"hash":"812a61de3398","tags":[{"fw":"fl","code":"MA.6.AR.3.1","role":"practice"},{"fw":"al","code":"1","role":"practice"},{"fw":"ar","code":"6.PR.1","role":"practice"},{"fw":"mde","code":"6.RP.1","role":"practice"},{"fw":"mo","code":"6.RP.A.1","role":"practice"}]},"example-3":{"hash":"c99be2c5065f","tags":[{"fw":"fl","code":"MA.6.AR.3.1","role":"practice"},{"fw":"al","code":"1","role":"practice"},{"fw":"ar","code":"6.PR.1","role":"practice"},{"fw":"mde","code":"6.RP.1","role":"practice"},{"fw":"mo","code":"6.RP.A.1","role":"practice"}]},"example-4":{"hash":"22d4932cd2b6","tags":[{"fw":"fl","code":"MA.6.AR.3.1","role":"practice"},{"fw":"al","code":"1","role":"practice"},{"fw":"ar","code":"6.PR.1","role":"practice"},{"fw":"mde","code":"6.RP.1","role":"practice"},{"fw":"mo","code":"6.RP.A.1","role":"practice"}]},"problem-set":{"hash":"b104f6924e54","tags":[{"fw":"fl","code":"MA.6.AR.3.1","role":"assess"},{"fw":"mde","code":"6.RP.1","role":"assess"},{"fw":"al","code":"1","role":"assess"},{"fw":"ar","code":"6.PR.1","role":"assess"},{"fw":"mo","code":"6.RP.A.1","role":"assess"},{"fw":"tx","code":"111.26(b)(4)(C)","role":"assess"}]},"essential-questions":{"hash":"97aee2e1155e","tags":[{"fw":"fl","code":"MA.6.AR.3.1","role":"assess"},{"fw":"mde","code":"6.RP.1","role":"assess"},{"fw":"al","code":"1","role":"assess"},{"fw":"ar","code":"6.PR.1","role":"assess"},{"fw":"mo","code":"6.RP.A.1","role":"assess"},{"fw":"tx","code":"111.26(b)(4)(C)","role":"assess"}]}}}</script>
 </body>
 </html>

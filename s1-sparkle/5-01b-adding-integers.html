@@ -773,6 +773,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
 .ex-try .fb.try{background:#fff}
 .ex-try .wsq .wsl{font:600 14px/1.4 var(--ui);color:var(--ink2);margin:0 0 6px}
 </style>
+<style>.px{display:none}.ps-card .obl-stem{margin:0 0 10px;font-weight:600}.ps-card .obl-opt .fr{font-size:.9em}.ps-how{margin:6px 0 0;color:var(--muted,#55606E);font-size:.95em}</style>
 
 </head>
 <body>
@@ -1349,6 +1350,44 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
       <label class="field" style="margin:0"><span class="label">Your name</span><br><input class="name" type="text" autocomplete="name" placeholder="First and last name"></label>
       <div class="score"><div><b data-score="done">0</b>solved</div><div><b data-score="first">0</b>first try</div></div>
     </div>
+    <div class="card ps-card">
+      <h3 class="eq-h">Problem Set</h3>
+      <p class="ps-how">Type each answer as a number only, with no units or labels. Write a fraction with a slash, like 3/4, and a mixed number with a space, like 1 1/2.</p>
+      <div data-obl-pset>
+        <div data-obl-q="p1" data-obl-hint="Both integers have the same sign. Add the numbers and keep that sign." data-obl-ans="-23|−23" data-obl-work="0">
+          <p class="obl-stem">1. Find the sum: (−9) + (−14)</p>
+        </div>
+        <div data-obl-q="p2" data-obl-hint="The integers have different signs. Subtract the numbers, then use the sign of the number with the larger absolute value." data-obl-ans="9">
+          <p class="obl-stem">2. Find the sum: 15 + (−6)</p>
+        </div>
+        <div data-obl-q="p3" data-obl-hint="The integers have different signs. Subtract the numbers, then use the sign of the number with the larger absolute value." data-obl-ans="-15|−15">
+          <p class="obl-stem">3. Evaluate: −32 + 17</p>
+        </div>
+        <div data-obl-q="p4" data-obl-hint="When the signs are different, compare the absolute values of the two numbers.">
+          <p class="obl-stem">4. Without finding the sum, what is the sign of −48 + 29, and why?</p>
+          <button class="obl-opt">Positive, because 29 is positive and it is being added.</button>
+          <button class="obl-opt" data-ok="1">Negative, because −48 has the larger absolute value.</button>
+          <button class="obl-opt">Negative, because any sum with a negative number is negative.</button>
+          <button class="obl-opt">Positive, because two different signs make a positive.</button>
+        </div>
+        <div data-obl-q="p5" data-obl-hint="Subtract the smaller absolute value from the larger one, then decide the sign." data-obl-ans="-26|−26">
+          <p class="obl-stem">5. Evaluate: 45 + (−71)</p>
+        </div>
+        <div data-obl-q="p6" data-obl-hint="Reread the rule for adding two negative integers and check each step against it.">
+          <p class="obl-stem">6. A student adds (−27) + (−16). Step 1: Both numbers are negative, so add 27 and 16. Step 2: 27 + 16 = 43. Step 3: The sum is 43. Which statement describes the error?</p>
+          <button class="obl-opt">Step 1: the numbers should be subtracted, not added.</button>
+          <button class="obl-opt">Step 2: 27 + 16 is not equal to 43.</button>
+          <button class="obl-opt">Step 3: the sum should be 11.</button>
+          <button class="obl-opt" data-ok="1">Step 3: the sum should keep the negative sign.</button>
+        </div>
+        <div data-obl-q="p7" data-obl-hint="A deposit is adding a positive integer. Write an addition expression first." data-obl-ans="45">
+          <p class="obl-stem">7. A bank account has a balance of −$35. A deposit of $80 is made. What is the new balance in dollars?</p>
+        </div>
+        <div data-obl-q="p8" data-obl-hint="Swimming up is adding a positive integer. Write an addition expression, then use the rule for different signs." data-obl-ans="-34|−34">
+          <p class="obl-stem">8. A diver is at an elevation of −52 feet. The diver swims up 18 feet. What is the diver's new elevation in feet?</p>
+        </div>
+      </div>
+    </div>
     <div class="card">
       <h3 class="eq-h">Essential Questions</h3>
       <div class="field"><p class="q">What are the rules for adding integers?</p>
@@ -1703,7 +1742,7 @@ function openPrint(){
     'table.ps{border-collapse:collapse;width:100%;font-size:13.5px}table.ps th{font:700 10.5px/1.3 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-align:left;color:#65707C;border-bottom:1px solid #C3CED9;padding:4px 8px 4px 0}' +
     'table.ps td{vertical-align:top;border-bottom:1px solid #E2EAF3;padding:6px 8px 6px 0}table.ps td:last-child{white-space:nowrap;font:12px Arial,sans-serif}' +
     '.q{font:700 13px/1.45 Arial,sans-serif;margin-top:10px}.a{white-space:pre-wrap;margin:3px 0 0}.missing{color:#C43D27;font-style:italic}img{max-width:100%}.m{white-space:nowrap}sup{font-size:.7em}.fr{display:inline-block;text-align:center;vertical-align:middle}.fr>span{display:block}.fr>span:first-child{border-bottom:1px solid}';
-  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + (window.OBL && OBL.pdf ? OBL.pdf.sections({ parts: ['points'] }) : '') + pdfHtml() + '<\/body><\/html>';
+  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + (window.OBL && OBL.pdf ? OBL.pdf.sections({ parts: ['points', 'pset'] }) : '') + pdfHtml() + '<\/body><\/html>';
   var win = window.open('', '_blank');
   if (!win) { $$('.print-note').forEach(function(n){ n.textContent = 'The PDF window was blocked. Allow pop-ups for this page and try again.'; n.classList.add('show'); }); return; }
   win.document.write(html); win.document.close();
@@ -2431,13 +2470,13 @@ document.addEventListener('tabchange', function(){
 setTimeout(function(){ window.__tabReady = true; psetScore(); }, 0);
 
 </script>
-<script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1205010","tagged":"2026-12-23","frameworks":[{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson Math Standards"},{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"tx","state":"TX","label":"TEKS"}],"item":[{"fw":"fl","code":"MA.6.NSO.4.1","role":"assess"},{"fw":"mde","code":"6.NS.9","role":"assess"},{"fw":"tx","code":"111.26(b)(3)(D)","role":"assess"}],"blocks":{"learn":{"hash":"bc258be60800","tags":[{"fw":"fl","code":"MA.6.NSO.4.1","role":"teach"},{"fw":"mde","code":"6.NS.9","role":"teach"},{"fw":"tx","code":"111.26(b)(3)(D)","role":"teach"}]},"watch-the-lesson-video-adding-integers":{"hash":"4ef665a201c8","tags":[{"fw":"fl","code":"MA.6.NSO.4.1","role":"teach"},{"fw":"mde","code":"6.NS.9","role":"teach"},{"fw":"tx","code":"111.26(b)(3)(D)","role":"teach"}]},"determining-the-sign-of-the-answer":{"hash":"a904ec0d5c39","tags":[{"fw":"fl","code":"MA.6.NSO.4.1","role":"teach"},{"fw":"mde","code":"6.NS.9","role":"teach"},{"fw":"tx","code":"111.26(b)(3)(D)","role":"teach"}]},"example-1-2":{"hash":"7453b6cf6c9f","tags":[{"fw":"fl","code":"MA.6.NSO.4.1","role":"teach"},{"fw":"mde","code":"6.NS.9","role":"teach"},{"fw":"tx","code":"111.26(b)(3)(D)","role":"teach"}]},"example-2":{"hash":"0cf5afe86647","tags":[{"fw":"fl","code":"MA.6.NSO.4.1","role":"practice"},{"fw":"mde","code":"6.NS.9","role":"practice"},{"fw":"tx","code":"111.26(b)(3)(D)","role":"practice"}]},"example-3":{"hash":"81ebd774f0d9","tags":[{"fw":"fl","code":"MA.6.NSO.4.1","role":"practice"},{"fw":"mde","code":"6.NS.9","role":"practice"},{"fw":"tx","code":"111.26(b)(3)(D)","role":"practice"}]},"example-4":{"hash":"3941a54b7ea5","tags":[{"fw":"fl","code":"MA.6.NSO.4.1","role":"practice"},{"fw":"mde","code":"6.NS.9","role":"practice"},{"fw":"tx","code":"111.26(b)(3)(D)","role":"practice"}]},"essential-questions":{"hash":"9932266b5aca","tags":[{"fw":"fl","code":"MA.6.NSO.4.1","role":"assess"},{"fw":"mde","code":"6.NS.9","role":"assess"},{"fw":"tx","code":"111.26(b)(3)(D)","role":"assess"}]}}}</script>
 <script>/* answer boxes that are not lesson work (the Ask drawer) stay out of the progress count */document.querySelectorAll('textarea:not(.jbox)').forEach(function(t){ t.setAttribute('data-obl-skip', ''); });</script>
-<script type="application/json" id="obl-config">{"subject": "math", "lesson": "1205010-5-01b-adding-integers", "title": "Lesson 5.01b Adding Integers", "grading": {"points": 10}, "pad": {"paper": "lined", "save": false, "selector": "textarea.jbox", "required": true}}</script>
+<script type="application/json" id="obl-config">{"subject": "math", "lesson": "1205010-5-01b-adding-integers", "title": "Lesson 5.01b Adding Integers", "grading": {"completion": 2, "correct": 8, "attempts": 3}, "pad": {"paper": "lined", "save": false, "selector": "textarea.jbox", "required": true}}</script>
 <!-- OBL:start -->
 <link rel="stylesheet" href="obl/obl.css">
 <script src="obl/obl.js"></script>
 <script src="obl/obl-pad.js"></script>
 <!-- OBL:end -->
+<script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1205010","tagged":"2026-12-24","frameworks":[{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson Math Standards"},{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"tx","state":"TX","label":"TEKS"}],"item":[{"fw":"fl","code":"MA.6.NSO.4.1","role":"assess"},{"fw":"mde","code":"6.NS.9","role":"assess"},{"fw":"tx","code":"111.26(b)(3)(D)","role":"assess"}],"blocks":{"learn":{"hash":"bc258be60800","tags":[{"fw":"fl","code":"MA.6.NSO.4.1","role":"teach"},{"fw":"mde","code":"6.NS.9","role":"teach"},{"fw":"tx","code":"111.26(b)(3)(D)","role":"teach"}]},"watch-the-lesson-video-adding-integers":{"hash":"4ef665a201c8","tags":[{"fw":"fl","code":"MA.6.NSO.4.1","role":"teach"},{"fw":"mde","code":"6.NS.9","role":"teach"},{"fw":"tx","code":"111.26(b)(3)(D)","role":"teach"}]},"determining-the-sign-of-the-answer":{"hash":"a904ec0d5c39","tags":[{"fw":"fl","code":"MA.6.NSO.4.1","role":"teach"},{"fw":"mde","code":"6.NS.9","role":"teach"},{"fw":"tx","code":"111.26(b)(3)(D)","role":"teach"}]},"example-1-2":{"hash":"7453b6cf6c9f","tags":[{"fw":"fl","code":"MA.6.NSO.4.1","role":"teach"},{"fw":"mde","code":"6.NS.9","role":"teach"},{"fw":"tx","code":"111.26(b)(3)(D)","role":"teach"}]},"example-2":{"hash":"0cf5afe86647","tags":[{"fw":"fl","code":"MA.6.NSO.4.1","role":"practice"},{"fw":"mde","code":"6.NS.9","role":"practice"},{"fw":"tx","code":"111.26(b)(3)(D)","role":"practice"}]},"example-3":{"hash":"81ebd774f0d9","tags":[{"fw":"fl","code":"MA.6.NSO.4.1","role":"practice"},{"fw":"mde","code":"6.NS.9","role":"practice"},{"fw":"tx","code":"111.26(b)(3)(D)","role":"practice"}]},"example-4":{"hash":"3941a54b7ea5","tags":[{"fw":"fl","code":"MA.6.NSO.4.1","role":"practice"},{"fw":"mde","code":"6.NS.9","role":"practice"},{"fw":"tx","code":"111.26(b)(3)(D)","role":"practice"}]},"problem-set":{"hash":"a1e91c8bd614","tags":[{"fw":"fl","code":"MA.6.NSO.4.1","role":"assess"},{"fw":"mde","code":"6.NS.9","role":"assess"},{"fw":"tx","code":"111.26(b)(3)(D)","role":"assess"}]},"essential-questions":{"hash":"9932266b5aca","tags":[{"fw":"fl","code":"MA.6.NSO.4.1","role":"assess"},{"fw":"mde","code":"6.NS.9","role":"assess"},{"fw":"tx","code":"111.26(b)(3)(D)","role":"assess"}]}}}</script>
 </body>
 </html>

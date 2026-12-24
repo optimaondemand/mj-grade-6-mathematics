@@ -744,6 +744,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
 .ex-try .fb.try{background:#fff}
 .ex-try .wsq .wsl{font:600 14px/1.4 var(--ui);color:var(--ink2);margin:0 0 6px}
 </style>
+<style>.px{display:none}.ps-card .obl-stem{margin:0 0 10px;font-weight:600}.ps-card .obl-opt .fr{font-size:.9em}.ps-how{margin:6px 0 0;color:var(--muted,#55606E);font-size:.95em}</style>
 
 </head>
 <body>
@@ -1324,6 +1325,44 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
       <label class="field" style="margin:0"><span class="label">Your name</span><br><input class="name" type="text" autocomplete="name" placeholder="First and last name"></label>
       <div class="score"><div><b data-score="done">0</b>solved</div><div><b data-score="first">0</b>first try</div></div>
     </div>
+    <div class="card ps-card">
+      <h3 class="eq-h">Problem Set</h3>
+      <p class="ps-how">Type each answer as a number only, with no units or labels. Write a fraction with a slash, like 3/4, and a mixed number with a space, like 1 1/2.</p>
+      <div data-obl-pset>
+        <div data-obl-q="p1" data-obl-hint="Think about what must be added to the tenths to reach the next whole number, or use the opposite operation." data-obl-ans="4.4">
+          <p class="obl-stem">1. Find the value of x in the equation x + 4.6 = 9.</p>
+        </div>
+        <div data-obl-q="p2" data-obl-hint="Addition is the opposite operation of subtraction." data-obl-ans="8.5">
+          <p class="obl-stem">2. Find the value of x in the equation x − 2.7 = 5.8.</p>
+        </div>
+        <div data-obl-q="p3" data-obl-hint="A fact family uses the same three numbers with opposite operations.">
+          <p class="obl-stem">3. Which equation is in the same fact family as x − 3.75 = 6.5?</p>
+          <button class="obl-opt">x = 6.5 − 3.75</button>
+          <button class="obl-opt">x = 3.75 − 6.5</button>
+          <button class="obl-opt" data-ok="1">x = 6.5 + 3.75</button>
+          <button class="obl-opt">x = 6.5 × 3.75</button>
+        </div>
+        <div data-obl-q="p4" data-obl-hint="Use the fact family: subtract the known part from the total, lining up the decimal points." data-obl-ans="4.65">
+          <p class="obl-stem">4. A hiker has walked 7.85 miles of a 12.5-mile trail. The equation 7.85 + x = 12.5 shows the miles left, x. What is the value of x?</p>
+        </div>
+        <div data-obl-q="p5" data-obl-hint="The parentheses mean multiplication, and division is the opposite operation of multiplication." data-obl-ans="2.6">
+          <p class="obl-stem">5. Find the value of x in the equation (3.5)x = 9.1.</p>
+        </div>
+        <div data-obl-q="p6" data-obl-hint="Multiplication is the opposite operation of division." data-obl-ans="2.48">
+          <p class="obl-stem">6. Find the value of x in the equation x ÷ 0.4 = 6.2.</p>
+        </div>
+        <div data-obl-q="p7" data-obl-hint="Think about which operation undoes multiplication.">
+          <p class="obl-stem">7. To find x in the equation (2.4)x = 10.8, a student computes 10.8 ÷ 2.4. Why does this give the value of x?</p>
+          <button class="obl-opt" data-ok="1">Division is the opposite operation of multiplication, so it undoes multiplying by 2.4.</button>
+          <button class="obl-opt">Dividing always gives a number smaller than both of the numbers divided.</button>
+          <button class="obl-opt">Subtraction is the opposite operation of multiplication.</button>
+          <button class="obl-opt">The two numbers in a division problem can be divided in either order.</button>
+        </div>
+        <div data-obl-q="p8" data-obl-hint="Use the opposite operation, and make the divisor a whole number before you divide." data-obl-ans="12.5">
+          <p class="obl-stem">8. Gas costs $3.40 per gallon. A driver pays $42.50 for gas. The equation (3.4)x = 42.5 shows the number of gallons, x. What is the value of x?</p>
+        </div>
+      </div>
+    </div>
     <div class="card">
       <h3 class="eq-h">Essential Questions</h3>
       <div class="field"><p class="q">How can you set up an equation using three decimals to find an unknown value?</p>
@@ -1678,7 +1717,7 @@ function openPrint(){
     'table.ps{border-collapse:collapse;width:100%;font-size:13.5px}table.ps th{font:700 10.5px/1.3 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-align:left;color:#65707C;border-bottom:1px solid #C3CED9;padding:4px 8px 4px 0}' +
     'table.ps td{vertical-align:top;border-bottom:1px solid #E2EAF3;padding:6px 8px 6px 0}table.ps td:last-child{white-space:nowrap;font:12px Arial,sans-serif}' +
     '.q{font:700 13px/1.45 Arial,sans-serif;margin-top:10px}.a{white-space:pre-wrap;margin:3px 0 0}.missing{color:#C43D27;font-style:italic}img{max-width:100%}.m{white-space:nowrap}sup{font-size:.7em}.fr{display:inline-block;text-align:center;vertical-align:middle}.fr>span{display:block}.fr>span:first-child{border-bottom:1px solid}';
-  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + (window.OBL && OBL.pdf ? OBL.pdf.sections({ parts: ['points'] }) : '') + pdfHtml() + '<\/body><\/html>';
+  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + (window.OBL && OBL.pdf ? OBL.pdf.sections({ parts: ['points', 'pset'] }) : '') + pdfHtml() + '<\/body><\/html>';
   var win = window.open('', '_blank');
   if (!win) { $$('.print-note').forEach(function(n){ n.textContent = 'The PDF window was blocked. Allow pop-ups for this page and try again.'; n.classList.add('show'); }); return; }
   win.document.write(html); win.document.close();
@@ -2406,13 +2445,13 @@ document.addEventListener('tabchange', function(){
 setTimeout(function(){ window.__tabReady = true; psetScore(); }, 0);
 
 </script>
-<script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1205010","tagged":"2026-12-23","frameworks":[{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson Math Standards"},{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"tx","state":"TX","label":"TEKS"}],"item":[{"fw":"fl","code":"MA.6.AR.2.4","role":"assess"},{"fw":"al","code":"19","role":"assess"},{"fw":"ar","code":"6.ALG.7","role":"assess"},{"fw":"mde","code":"6.EE.7","role":"assess"},{"fw":"mo","code":"6.EEI.B.7","role":"assess"},{"fw":"tx","code":"111.26(b)(10)(A)","role":"assess"}],"blocks":{"fact-families-and-opposites":{"hash":"98f7928e9505","tags":[{"fw":"fl","code":"MA.6.AR.2.4","role":"teach"},{"fw":"al","code":"19","role":"teach"},{"fw":"ar","code":"6.ALG.7","role":"teach"},{"fw":"mde","code":"6.EE.7","role":"teach"},{"fw":"mo","code":"6.EEI.B.7","role":"teach"},{"fw":"tx","code":"111.26(b)(10)(A)","role":"teach"}]},"example-1-2":{"hash":"ef950b743e44","tags":[{"fw":"fl","code":"MA.6.AR.2.4","role":"teach"},{"fw":"al","code":"19","role":"teach"},{"fw":"ar","code":"6.ALG.7","role":"teach"},{"fw":"mde","code":"6.EE.7","role":"teach"},{"fw":"mo","code":"6.EEI.B.7","role":"teach"},{"fw":"tx","code":"111.26(b)(10)(A)","role":"teach"}]},"example-2-2":{"hash":"626d5dabceea","tags":[{"fw":"fl","code":"MA.6.AR.2.4","role":"practice"},{"fw":"al","code":"19","role":"practice"},{"fw":"ar","code":"6.ALG.7","role":"practice"},{"fw":"mde","code":"6.EE.7","role":"practice"},{"fw":"mo","code":"6.EEI.B.7","role":"practice"},{"fw":"tx","code":"111.26(b)(10)(A)","role":"practice"}]},"essential-questions":{"hash":"0d3ff1fdda09","tags":[{"fw":"fl","code":"MA.6.AR.2.4","role":"assess"},{"fw":"al","code":"19","role":"assess"},{"fw":"ar","code":"6.ALG.7","role":"assess"},{"fw":"mde","code":"6.EE.7","role":"assess"},{"fw":"mo","code":"6.EEI.B.7","role":"assess"},{"fw":"tx","code":"111.26(b)(10)(A)","role":"assess"}]}}}</script>
 <script>/* answer boxes that are not lesson work (the Ask drawer) stay out of the progress count */document.querySelectorAll('textarea:not(.jbox)').forEach(function(t){ t.setAttribute('data-obl-skip', ''); });</script>
-<script type="application/json" id="obl-config">{"subject": "math", "lesson": "1205010-2-04a-relating-three-decimals", "title": "Lesson 2.04a Relating Three Decimals", "grading": {"points": 10}, "pad": {"paper": "lined", "save": false, "selector": "textarea.jbox", "required": true}}</script>
+<script type="application/json" id="obl-config">{"subject": "math", "lesson": "1205010-2-04a-relating-three-decimals", "title": "Lesson 2.04a Relating Three Decimals", "grading": {"completion": 2, "correct": 8, "attempts": 3}, "pad": {"paper": "lined", "save": false, "selector": "textarea.jbox", "required": true}}</script>
 <!-- OBL:start -->
 <link rel="stylesheet" href="obl/obl.css">
 <script src="obl/obl.js"></script>
 <script src="obl/obl-pad.js"></script>
 <!-- OBL:end -->
+<script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1205010","tagged":"2026-12-24","frameworks":[{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson Math Standards"},{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"tx","state":"TX","label":"TEKS"}],"item":[{"fw":"fl","code":"MA.6.AR.2.4","role":"assess"},{"fw":"al","code":"19","role":"assess"},{"fw":"ar","code":"6.ALG.7","role":"assess"},{"fw":"mde","code":"6.EE.7","role":"assess"},{"fw":"mo","code":"6.EEI.B.7","role":"assess"},{"fw":"tx","code":"111.26(b)(10)(A)","role":"assess"}],"blocks":{"fact-families-and-opposites":{"hash":"98f7928e9505","tags":[{"fw":"fl","code":"MA.6.AR.2.4","role":"teach"},{"fw":"al","code":"19","role":"teach"},{"fw":"ar","code":"6.ALG.7","role":"teach"},{"fw":"mde","code":"6.EE.7","role":"teach"},{"fw":"mo","code":"6.EEI.B.7","role":"teach"},{"fw":"tx","code":"111.26(b)(10)(A)","role":"teach"}]},"example-1-2":{"hash":"ef950b743e44","tags":[{"fw":"fl","code":"MA.6.AR.2.4","role":"teach"},{"fw":"al","code":"19","role":"teach"},{"fw":"ar","code":"6.ALG.7","role":"teach"},{"fw":"mde","code":"6.EE.7","role":"teach"},{"fw":"mo","code":"6.EEI.B.7","role":"teach"},{"fw":"tx","code":"111.26(b)(10)(A)","role":"teach"}]},"example-2-2":{"hash":"626d5dabceea","tags":[{"fw":"fl","code":"MA.6.AR.2.4","role":"practice"},{"fw":"al","code":"19","role":"practice"},{"fw":"ar","code":"6.ALG.7","role":"practice"},{"fw":"mde","code":"6.EE.7","role":"practice"},{"fw":"mo","code":"6.EEI.B.7","role":"practice"},{"fw":"tx","code":"111.26(b)(10)(A)","role":"practice"}]},"problem-set":{"hash":"7a2aa6083d99","tags":[{"fw":"fl","code":"MA.6.AR.2.4","role":"assess"},{"fw":"al","code":"19","role":"assess"},{"fw":"ar","code":"6.ALG.7","role":"assess"},{"fw":"mde","code":"6.EE.7","role":"assess"},{"fw":"mo","code":"6.EEI.B.7","role":"assess"},{"fw":"tx","code":"111.26(b)(10)(A)","role":"assess"}]},"essential-questions":{"hash":"0d3ff1fdda09","tags":[{"fw":"fl","code":"MA.6.AR.2.4","role":"assess"},{"fw":"al","code":"19","role":"assess"},{"fw":"ar","code":"6.ALG.7","role":"assess"},{"fw":"mde","code":"6.EE.7","role":"assess"},{"fw":"mo","code":"6.EEI.B.7","role":"assess"},{"fw":"tx","code":"111.26(b)(10)(A)","role":"assess"}]}}}</script>
 </body>
 </html>

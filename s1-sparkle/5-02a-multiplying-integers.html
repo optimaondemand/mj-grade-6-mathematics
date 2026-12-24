@@ -755,6 +755,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
 .ex-try .fb.try{background:#fff}
 .ex-try .wsq .wsl{font:600 14px/1.4 var(--ui);color:var(--ink2);margin:0 0 6px}
 </style>
+<style>.px{display:none}.ps-card .obl-stem{margin:0 0 10px;font-weight:600}.ps-card .obl-opt .fr{font-size:.9em}.ps-how{margin:6px 0 0;color:var(--muted,#55606E);font-size:.95em}</style>
 
 </head>
 <body>
@@ -1341,6 +1342,44 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
       <label class="field" style="margin:0"><span class="label">Your name</span><br><input class="name" type="text" autocomplete="name" placeholder="First and last name"></label>
       <div class="score"><div><b data-score="done">0</b>solved</div><div><b data-score="first">0</b>first try</div></div>
     </div>
+    <div class="card ps-card">
+      <h3 class="eq-h">Problem Set</h3>
+      <p class="ps-how">Type each answer as a number only, with no units or labels. Write a fraction with a slash, like 3/4, and a mixed number with a space, like 1 1/2.</p>
+      <div data-obl-pset>
+        <div data-obl-q="p1" data-obl-hint="Multiply the numbers first. Then use the rule for a negative times a positive." data-obl-ans="-54|−54" data-obl-work="0">
+          <p class="obl-stem">1. Find the product: −6 × 9</p>
+        </div>
+        <div data-obl-q="p2" data-obl-hint="Multiply the numbers first. Then use the rule for two negative integers." data-obl-ans="84">
+          <p class="obl-stem">2. Find the product: (−7)(−12)</p>
+        </div>
+        <div data-obl-q="p3" data-obl-hint="Look only at the signs of the two factors in each product.">
+          <p class="obl-stem">3. Which product is positive?</p>
+          <button class="obl-opt">6(−12)</button>
+          <button class="obl-opt" data-ok="1">(−6)(−11)</button>
+          <button class="obl-opt">−13 × 5</button>
+          <button class="obl-opt">14 × (−2)</button>
+        </div>
+        <div data-obl-q="p4" data-obl-hint="The same change happens each hour, so multiply the change by the number of hours." data-obl-ans="-21|−21">
+          <p class="obl-stem">4. The temperature changes by −3°F each hour. What is the total change in temperature, in °F, after 7 hours?</p>
+        </div>
+        <div data-obl-q="p5" data-obl-hint="Multiply the numbers as whole numbers first. Then determine the sign of the product." data-obl-ans="330">
+          <p class="obl-stem">5. Find the product: (−15)(−22)</p>
+        </div>
+        <div data-obl-q="p6" data-obl-hint="Multiply the numbers as whole numbers first. Then determine the sign of the product." data-obl-ans="-416|−416">
+          <p class="obl-stem">6. Find the product: −32 × 13</p>
+        </div>
+        <div data-obl-q="p7" data-obl-hint="Represent one withdrawal with an integer, then multiply by the number of months." data-obl-ans="-360|−360">
+          <p class="obl-stem">7. A phone plan withdraws $45 from a bank account each month. What integer represents the total change to the account, in dollars, after 8 months?</p>
+        </div>
+        <div data-obl-q="p8" data-obl-hint="The rules for the sign of a product are different from the rules for adding and subtracting.">
+          <p class="obl-stem">8. A student says (−9)(−7) = −63 because "a problem with negative numbers has a negative answer." Which statement corrects the student?</p>
+          <button class="obl-opt">The numbers should be added, so the answer is −16.</button>
+          <button class="obl-opt">The product of two negative integers is negative, and 9 × 7 = 56, so the answer is −56.</button>
+          <button class="obl-opt">The sign comes from the larger digit, 9, so the answer is −63.</button>
+          <button class="obl-opt" data-ok="1">The product of two negative integers is positive, so the product is 63.</button>
+        </div>
+      </div>
+    </div>
     <div class="card">
       <h3 class="eq-h">Essential Questions</h3>
       <div class="field"><p class="q">What happens when you multiply two integers with the same sign? What about different signs?</p>
@@ -1695,7 +1734,7 @@ function openPrint(){
     'table.ps{border-collapse:collapse;width:100%;font-size:13.5px}table.ps th{font:700 10.5px/1.3 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-align:left;color:#65707C;border-bottom:1px solid #C3CED9;padding:4px 8px 4px 0}' +
     'table.ps td{vertical-align:top;border-bottom:1px solid #E2EAF3;padding:6px 8px 6px 0}table.ps td:last-child{white-space:nowrap;font:12px Arial,sans-serif}' +
     '.q{font:700 13px/1.45 Arial,sans-serif;margin-top:10px}.a{white-space:pre-wrap;margin:3px 0 0}.missing{color:#C43D27;font-style:italic}img{max-width:100%}.m{white-space:nowrap}sup{font-size:.7em}.fr{display:inline-block;text-align:center;vertical-align:middle}.fr>span{display:block}.fr>span:first-child{border-bottom:1px solid}';
-  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + (window.OBL && OBL.pdf ? OBL.pdf.sections({ parts: ['points'] }) : '') + pdfHtml() + '<\/body><\/html>';
+  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + (window.OBL && OBL.pdf ? OBL.pdf.sections({ parts: ['points', 'pset'] }) : '') + pdfHtml() + '<\/body><\/html>';
   var win = window.open('', '_blank');
   if (!win) { $$('.print-note').forEach(function(n){ n.textContent = 'The PDF window was blocked. Allow pop-ups for this page and try again.'; n.classList.add('show'); }); return; }
   win.document.write(html); win.document.close();
@@ -2423,13 +2462,13 @@ document.addEventListener('tabchange', function(){
 setTimeout(function(){ window.__tabReady = true; psetScore(); }, 0);
 
 </script>
-<script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1205010","tagged":"2026-12-23","frameworks":[{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson Math Standards"},{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"tx","state":"TX","label":"TEKS"}],"item":[{"fw":"fl","code":"MA.6.NSO.4.2","role":"assess"},{"fw":"tx","code":"111.26(b)(3)(D)","role":"assess"}],"blocks":{"two-rules-for-the-sign":{"hash":"e96f54f1485c","tags":[{"fw":"fl","code":"MA.6.NSO.4.2","role":"teach"},{"fw":"tx","code":"111.26(b)(3)(D)","role":"teach"}]},"watch-the-lesson-video-multiplying-integ":{"hash":"499d83398e64","tags":[{"fw":"fl","code":"MA.6.NSO.4.2","role":"teach"},{"fw":"tx","code":"111.26(b)(3)(D)","role":"teach"}]},"determining-the-sign-of-the-answer":{"hash":"d95f8b2e23fd","tags":[{"fw":"fl","code":"MA.6.NSO.4.2","role":"teach"},{"fw":"tx","code":"111.26(b)(3)(D)","role":"teach"}]},"example-1-2":{"hash":"7756c62f7698","tags":[{"fw":"fl","code":"MA.6.NSO.4.2","role":"teach"},{"fw":"tx","code":"111.26(b)(3)(D)","role":"teach"}]},"example-2":{"hash":"7710660536bf","tags":[{"fw":"fl","code":"MA.6.NSO.4.2","role":"practice"},{"fw":"tx","code":"111.26(b)(3)(D)","role":"practice"}]},"example-3-2":{"hash":"e1f423ed8c24","tags":[{"fw":"fl","code":"MA.6.NSO.4.2","role":"practice"},{"fw":"tx","code":"111.26(b)(3)(D)","role":"practice"},{"fw":"al","code":"9","role":"practice"},{"fw":"mde","code":"6.NS.5","role":"practice"},{"fw":"mo","code":"6.NS.C.5","role":"practice"}]},"conclusion":{"hash":"fb6d9a20d0b7","tags":[{"fw":"fl","code":"MA.6.NSO.4.2","role":"teach"},{"fw":"tx","code":"111.26(b)(3)(D)","role":"teach"}]},"essential-questions":{"hash":"1c2bfa3b5498","tags":[{"fw":"fl","code":"MA.6.NSO.4.2","role":"assess"},{"fw":"tx","code":"111.26(b)(3)(D)","role":"assess"}]}}}</script>
 <script>/* answer boxes that are not lesson work (the Ask drawer) stay out of the progress count */document.querySelectorAll('textarea:not(.jbox)').forEach(function(t){ t.setAttribute('data-obl-skip', ''); });</script>
-<script type="application/json" id="obl-config">{"subject": "math", "lesson": "1205010-5-02a-multiplying-integers", "title": "Lesson 5.02a Multiplying Integers", "grading": {"points": 10}, "pad": {"paper": "lined", "save": false, "selector": "textarea.jbox", "required": true}}</script>
+<script type="application/json" id="obl-config">{"subject": "math", "lesson": "1205010-5-02a-multiplying-integers", "title": "Lesson 5.02a Multiplying Integers", "grading": {"completion": 2, "correct": 8, "attempts": 3}, "pad": {"paper": "lined", "save": false, "selector": "textarea.jbox", "required": true}}</script>
 <!-- OBL:start -->
 <link rel="stylesheet" href="obl/obl.css">
 <script src="obl/obl.js"></script>
 <script src="obl/obl-pad.js"></script>
 <!-- OBL:end -->
+<script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1205010","tagged":"2026-12-24","frameworks":[{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson Math Standards"},{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"tx","state":"TX","label":"TEKS"}],"item":[{"fw":"fl","code":"MA.6.NSO.4.2","role":"assess"},{"fw":"tx","code":"111.26(b)(3)(D)","role":"assess"}],"blocks":{"two-rules-for-the-sign":{"hash":"e96f54f1485c","tags":[{"fw":"fl","code":"MA.6.NSO.4.2","role":"teach"},{"fw":"tx","code":"111.26(b)(3)(D)","role":"teach"}]},"watch-the-lesson-video-multiplying-integ":{"hash":"499d83398e64","tags":[{"fw":"fl","code":"MA.6.NSO.4.2","role":"teach"},{"fw":"tx","code":"111.26(b)(3)(D)","role":"teach"}]},"determining-the-sign-of-the-answer":{"hash":"d95f8b2e23fd","tags":[{"fw":"fl","code":"MA.6.NSO.4.2","role":"teach"},{"fw":"tx","code":"111.26(b)(3)(D)","role":"teach"}]},"example-1-2":{"hash":"7756c62f7698","tags":[{"fw":"fl","code":"MA.6.NSO.4.2","role":"teach"},{"fw":"tx","code":"111.26(b)(3)(D)","role":"teach"}]},"example-2":{"hash":"7710660536bf","tags":[{"fw":"fl","code":"MA.6.NSO.4.2","role":"practice"},{"fw":"tx","code":"111.26(b)(3)(D)","role":"practice"}]},"example-3-2":{"hash":"e1f423ed8c24","tags":[{"fw":"fl","code":"MA.6.NSO.4.2","role":"practice"},{"fw":"tx","code":"111.26(b)(3)(D)","role":"practice"},{"fw":"al","code":"9","role":"practice"},{"fw":"mde","code":"6.NS.5","role":"practice"},{"fw":"mo","code":"6.NS.C.5","role":"practice"}]},"conclusion":{"hash":"fb6d9a20d0b7","tags":[{"fw":"fl","code":"MA.6.NSO.4.2","role":"teach"},{"fw":"tx","code":"111.26(b)(3)(D)","role":"teach"}]},"problem-set":{"hash":"58ee066afc25","tags":[{"fw":"fl","code":"MA.6.NSO.4.2","role":"assess"},{"fw":"tx","code":"111.26(b)(3)(D)","role":"assess"}]},"essential-questions":{"hash":"1c2bfa3b5498","tags":[{"fw":"fl","code":"MA.6.NSO.4.2","role":"assess"},{"fw":"tx","code":"111.26(b)(3)(D)","role":"assess"}]}}}</script>
 </body>
 </html>

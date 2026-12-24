@@ -753,6 +753,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
 .ex-try .fb.try{background:#fff}
 .ex-try .wsq .wsl{font:600 14px/1.4 var(--ui);color:var(--ink2);margin:0 0 6px}
 </style>
+<style>.px{display:none}.ps-card .obl-stem{margin:0 0 10px;font-weight:600}.ps-card .obl-opt .fr{font-size:.9em}.ps-how{margin:6px 0 0;color:var(--muted,#55606E);font-size:.95em}</style>
 
 </head>
 <body>
@@ -1326,6 +1327,48 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
       <label class="field" style="margin:0"><span class="label">Your name</span><br><input class="name" type="text" autocomplete="name" placeholder="First and last name"></label>
       <div class="score"><div><b data-score="done">0</b>solved</div><div><b data-score="first">0</b>first try</div></div>
     </div>
+    <div class="card ps-card">
+      <h3 class="eq-h">Problem Set</h3>
+      <p class="ps-how">Type each answer as a number only, with no units or labels. Write a fraction with a slash, like 3/4, and a mixed number with a space, like 1 1/2.</p>
+      <div data-obl-pset>
+        <div data-obl-q="p1" data-obl-hint="Sea level is zero. Decide whether the position is above or below it." data-obl-ans="-250|−250" data-obl-work="0">
+          <p class="obl-stem">1. A submarine is 250 feet below sea level. What integer represents the submarine's elevation in feet?</p>
+        </div>
+        <div data-obl-q="p2" data-obl-hint="Sea level is zero. Decide whether the position is above or below it." data-obl-ans="850|+850" data-obl-work="0">
+          <p class="obl-stem">2. A helicopter hovers 850 feet above sea level. What integer represents the helicopter's elevation in feet?</p>
+        </div>
+        <div data-obl-q="p3" data-obl-hint="Think about whether money is going into the account or coming out of it." data-obl-ans="-75|−75" data-obl-work="0">
+          <p class="obl-stem">3. You withdraw $75 from a bank account. What integer represents the change to the account in dollars?</p>
+        </div>
+        <div data-obl-q="p4" data-obl-hint="Think about the place where elevations change from negative to positive.">
+          <p class="obl-stem">4. Elevations are measured from sea level. What does the integer 0 represent?</p>
+          <button class="obl-opt">The bottom of the ocean</button>
+          <button class="obl-opt">The top of the tallest mountain</button>
+          <button class="obl-opt" data-ok="1">Sea level</button>
+          <button class="obl-opt">One foot above sea level</button>
+        </div>
+        <div data-obl-q="p5" data-obl-hint="A falling temperature is a decrease." data-obl-ans="-9|−9" data-obl-work="0">
+          <p class="obl-stem">5. The temperature falls 9 degrees overnight. What integer represents the change in temperature in degrees?</p>
+        </div>
+        <div data-obl-q="p6" data-obl-hint="For each situation, decide whether it represents a positive or a negative number.">
+          <p class="obl-stem">6. Which situation is represented by the integer −45?</p>
+          <button class="obl-opt">A deposit of $45 into a bank account</button>
+          <button class="obl-opt">A temperature that rises 45 degrees</button>
+          <button class="obl-opt">A hill that is 45 feet above sea level</button>
+          <button class="obl-opt" data-ok="1">A cave floor that is 45 feet below sea level</button>
+        </div>
+        <div data-obl-q="p7" data-obl-hint="Opposites are the same distance from zero but in opposite directions." data-obl-ans="-640|−640">
+          <p class="obl-stem">7. A hiker stands at an elevation of 640 feet above sea level. A diver is at the opposite elevation. What integer represents the diver's elevation in feet?</p>
+        </div>
+        <div data-obl-q="p8" data-obl-hint="Think about what happens to the account balance after a withdrawal.">
+          <p class="obl-stem">8. Which statement explains why a withdrawal of $40 is represented by −40?</p>
+          <button class="obl-opt">A withdrawal puts money into the account, so the balance goes up.</button>
+          <button class="obl-opt" data-ok="1">A withdrawal takes money out of the account, so the balance goes down.</button>
+          <button class="obl-opt">A withdrawal leaves the balance the same.</button>
+          <button class="obl-opt">The number 40 is less than 0.</button>
+        </div>
+      </div>
+    </div>
     <div class="card">
       <h3 class="eq-h">Essential Questions</h3>
       <div class="field"><p class="q">What are integers and how are they used in everyday life?</p>
@@ -1680,7 +1723,7 @@ function openPrint(){
     'table.ps{border-collapse:collapse;width:100%;font-size:13.5px}table.ps th{font:700 10.5px/1.3 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-align:left;color:#65707C;border-bottom:1px solid #C3CED9;padding:4px 8px 4px 0}' +
     'table.ps td{vertical-align:top;border-bottom:1px solid #E2EAF3;padding:6px 8px 6px 0}table.ps td:last-child{white-space:nowrap;font:12px Arial,sans-serif}' +
     '.q{font:700 13px/1.45 Arial,sans-serif;margin-top:10px}.a{white-space:pre-wrap;margin:3px 0 0}.missing{color:#C43D27;font-style:italic}img{max-width:100%}.m{white-space:nowrap}sup{font-size:.7em}.fr{display:inline-block;text-align:center;vertical-align:middle}.fr>span{display:block}.fr>span:first-child{border-bottom:1px solid}';
-  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + (window.OBL && OBL.pdf ? OBL.pdf.sections({ parts: ['points'] }) : '') + pdfHtml() + '<\/body><\/html>';
+  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + (window.OBL && OBL.pdf ? OBL.pdf.sections({ parts: ['points', 'pset'] }) : '') + pdfHtml() + '<\/body><\/html>';
   var win = window.open('', '_blank');
   if (!win) { $$('.print-note').forEach(function(n){ n.textContent = 'The PDF window was blocked. Allow pop-ups for this page and try again.'; n.classList.add('show'); }); return; }
   win.document.write(html); win.document.close();
@@ -2408,13 +2451,13 @@ document.addEventListener('tabchange', function(){
 setTimeout(function(){ window.__tabReady = true; psetScore(); }, 0);
 
 </script>
-<script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1205010","tagged":"2026-12-23","frameworks":[{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson Math Standards"},{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"tx","state":"TX","label":"TEKS"}],"item":[{"fw":"fl","code":"MA.6.NSO.1.2","role":"assess"},{"fw":"al","code":"9","role":"assess"},{"fw":"mde","code":"6.NS.5","role":"assess"},{"fw":"mo","code":"6.NS.C.5","role":"assess"},{"fw":"ar","code":"6.NCC.1","role":"assess"}],"blocks":{"what-does-opposite-mean":{"hash":"1171437f97ce","tags":[{"fw":"al","code":"10a","role":"teach"},{"fw":"mde","code":"6.NS.6","role":"teach"},{"fw":"mo","code":"6.NS.C.6c","role":"teach"},{"fw":"ar","code":"6.NCC.1","role":"teach"}]},"numbers-with-opposite-directions-and-rep":{"hash":"7b8320b376ac","tags":[{"fw":"al","code":"10a","role":"teach"},{"fw":"mde","code":"6.NS.6","role":"teach"},{"fw":"mo","code":"6.NS.C.6c","role":"teach"}]},"real-world-examples":{"hash":"0d23893406fa","tags":[{"fw":"fl","code":"MA.6.NSO.1.2","role":"teach"},{"fw":"al","code":"9","role":"teach"},{"fw":"mde","code":"6.NS.5","role":"teach"},{"fw":"mo","code":"6.NS.C.5","role":"teach"},{"fw":"ar","code":"6.NCC.1","role":"teach"}]},"watch-the-lesson-video-understanding-and":{"hash":"a3be965493e7","tags":[{"fw":"fl","code":"MA.6.NSO.1.2","role":"teach"},{"fw":"al","code":"9","role":"teach"},{"fw":"mde","code":"6.NS.5","role":"teach"},{"fw":"mo","code":"6.NS.C.5","role":"teach"},{"fw":"ar","code":"6.NCC.1","role":"teach"}]},"example-1":{"hash":"fbecbdf5f1c9","tags":[{"fw":"fl","code":"MA.6.NSO.1.2","role":"teach"},{"fw":"al","code":"9","role":"teach"},{"fw":"mde","code":"6.NS.5","role":"teach"},{"fw":"mo","code":"6.NS.C.5","role":"teach"},{"fw":"ar","code":"6.NCC.1","role":"teach"}]},"example-2":{"hash":"f6d2a5490154","tags":[{"fw":"fl","code":"MA.6.NSO.1.2","role":"practice"},{"fw":"al","code":"9","role":"practice"},{"fw":"mde","code":"6.NS.5","role":"practice"},{"fw":"mo","code":"6.NS.C.5","role":"practice"}]},"integers-in-bank-accounts":{"hash":"ce1628be1a9a","tags":[{"fw":"fl","code":"MA.6.NSO.1.2","role":"teach"},{"fw":"al","code":"9","role":"teach"},{"fw":"mde","code":"6.NS.5","role":"teach"},{"fw":"mo","code":"6.NS.C.5","role":"teach"}]},"example-3":{"hash":"e07bf2b30af6","tags":[{"fw":"fl","code":"MA.6.NSO.1.2","role":"practice"},{"fw":"al","code":"9","role":"practice"},{"fw":"mde","code":"6.NS.5","role":"practice"},{"fw":"mo","code":"6.NS.C.5","role":"practice"}]},"example-4":{"hash":"d0ba62267c7e","tags":[{"fw":"fl","code":"MA.6.NSO.1.2","role":"practice"},{"fw":"al","code":"9","role":"practice"},{"fw":"mde","code":"6.NS.5","role":"practice"},{"fw":"mo","code":"6.NS.C.5","role":"practice"}]},"integers-in-temperature":{"hash":"208d334a373c","tags":[{"fw":"fl","code":"MA.6.NSO.1.2","role":"teach"},{"fw":"al","code":"9","role":"teach"},{"fw":"mde","code":"6.NS.5","role":"teach"},{"fw":"mo","code":"6.NS.C.5","role":"teach"},{"fw":"ar","code":"6.NCC.1","role":"teach"}]},"essential-questions":{"hash":"3e23f2fe232b","tags":[{"fw":"fl","code":"MA.6.NSO.1.2","role":"assess"},{"fw":"al","code":"9","role":"assess"},{"fw":"mde","code":"6.NS.5","role":"assess"},{"fw":"mo","code":"6.NS.C.5","role":"assess"},{"fw":"ar","code":"6.NCC.1","role":"assess"}]}}}</script>
 <script>/* answer boxes that are not lesson work (the Ask drawer) stay out of the progress count */document.querySelectorAll('textarea:not(.jbox)').forEach(function(t){ t.setAttribute('data-obl-skip', ''); });</script>
-<script type="application/json" id="obl-config">{"subject": "math", "lesson": "1205010-5-01a-integers-in-the-real-world", "title": "Lesson 5.01a Integers in the Real World", "grading": {"points": 10}, "pad": {"paper": "lined", "save": false, "selector": "textarea.jbox", "required": true}}</script>
+<script type="application/json" id="obl-config">{"subject": "math", "lesson": "1205010-5-01a-integers-in-the-real-world", "title": "Lesson 5.01a Integers in the Real World", "grading": {"completion": 2, "correct": 8, "attempts": 3}, "pad": {"paper": "lined", "save": false, "selector": "textarea.jbox", "required": true}}</script>
 <!-- OBL:start -->
 <link rel="stylesheet" href="obl/obl.css">
 <script src="obl/obl.js"></script>
 <script src="obl/obl-pad.js"></script>
 <!-- OBL:end -->
+<script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1205010","tagged":"2026-12-24","frameworks":[{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson Math Standards"},{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"tx","state":"TX","label":"TEKS"}],"item":[{"fw":"fl","code":"MA.6.NSO.1.2","role":"assess"},{"fw":"al","code":"9","role":"assess"},{"fw":"mde","code":"6.NS.5","role":"assess"},{"fw":"mo","code":"6.NS.C.5","role":"assess"},{"fw":"ar","code":"6.NCC.1","role":"assess"}],"blocks":{"what-does-opposite-mean":{"hash":"1171437f97ce","tags":[{"fw":"al","code":"10a","role":"teach"},{"fw":"mde","code":"6.NS.6","role":"teach"},{"fw":"mo","code":"6.NS.C.6c","role":"teach"},{"fw":"ar","code":"6.NCC.1","role":"teach"}]},"numbers-with-opposite-directions-and-rep":{"hash":"7b8320b376ac","tags":[{"fw":"al","code":"10a","role":"teach"},{"fw":"mde","code":"6.NS.6","role":"teach"},{"fw":"mo","code":"6.NS.C.6c","role":"teach"}]},"real-world-examples":{"hash":"0d23893406fa","tags":[{"fw":"fl","code":"MA.6.NSO.1.2","role":"teach"},{"fw":"al","code":"9","role":"teach"},{"fw":"mde","code":"6.NS.5","role":"teach"},{"fw":"mo","code":"6.NS.C.5","role":"teach"},{"fw":"ar","code":"6.NCC.1","role":"teach"}]},"watch-the-lesson-video-understanding-and":{"hash":"a3be965493e7","tags":[{"fw":"fl","code":"MA.6.NSO.1.2","role":"teach"},{"fw":"al","code":"9","role":"teach"},{"fw":"mde","code":"6.NS.5","role":"teach"},{"fw":"mo","code":"6.NS.C.5","role":"teach"},{"fw":"ar","code":"6.NCC.1","role":"teach"}]},"example-1":{"hash":"fbecbdf5f1c9","tags":[{"fw":"fl","code":"MA.6.NSO.1.2","role":"teach"},{"fw":"al","code":"9","role":"teach"},{"fw":"mde","code":"6.NS.5","role":"teach"},{"fw":"mo","code":"6.NS.C.5","role":"teach"},{"fw":"ar","code":"6.NCC.1","role":"teach"}]},"example-2":{"hash":"f6d2a5490154","tags":[{"fw":"fl","code":"MA.6.NSO.1.2","role":"practice"},{"fw":"al","code":"9","role":"practice"},{"fw":"mde","code":"6.NS.5","role":"practice"},{"fw":"mo","code":"6.NS.C.5","role":"practice"}]},"integers-in-bank-accounts":{"hash":"ce1628be1a9a","tags":[{"fw":"fl","code":"MA.6.NSO.1.2","role":"teach"},{"fw":"al","code":"9","role":"teach"},{"fw":"mde","code":"6.NS.5","role":"teach"},{"fw":"mo","code":"6.NS.C.5","role":"teach"}]},"example-3":{"hash":"e07bf2b30af6","tags":[{"fw":"fl","code":"MA.6.NSO.1.2","role":"practice"},{"fw":"al","code":"9","role":"practice"},{"fw":"mde","code":"6.NS.5","role":"practice"},{"fw":"mo","code":"6.NS.C.5","role":"practice"}]},"example-4":{"hash":"d0ba62267c7e","tags":[{"fw":"fl","code":"MA.6.NSO.1.2","role":"practice"},{"fw":"al","code":"9","role":"practice"},{"fw":"mde","code":"6.NS.5","role":"practice"},{"fw":"mo","code":"6.NS.C.5","role":"practice"}]},"integers-in-temperature":{"hash":"208d334a373c","tags":[{"fw":"fl","code":"MA.6.NSO.1.2","role":"teach"},{"fw":"al","code":"9","role":"teach"},{"fw":"mde","code":"6.NS.5","role":"teach"},{"fw":"mo","code":"6.NS.C.5","role":"teach"},{"fw":"ar","code":"6.NCC.1","role":"teach"}]},"problem-set":{"hash":"6397334255cd","tags":[{"fw":"fl","code":"MA.6.NSO.1.2","role":"assess"},{"fw":"al","code":"9","role":"assess"},{"fw":"mde","code":"6.NS.5","role":"assess"},{"fw":"mo","code":"6.NS.C.5","role":"assess"},{"fw":"ar","code":"6.NCC.1","role":"assess"}]},"essential-questions":{"hash":"3e23f2fe232b","tags":[{"fw":"fl","code":"MA.6.NSO.1.2","role":"assess"},{"fw":"al","code":"9","role":"assess"},{"fw":"mde","code":"6.NS.5","role":"assess"},{"fw":"mo","code":"6.NS.C.5","role":"assess"},{"fw":"ar","code":"6.NCC.1","role":"assess"}]}}}</script>
 </body>
 </html>

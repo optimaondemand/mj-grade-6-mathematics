@@ -750,6 +750,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
 .ex-try .fb.try{background:#fff}
 .ex-try .wsq .wsl{font:600 14px/1.4 var(--ui);color:var(--ink2);margin:0 0 6px}
 </style>
+<style>.px{display:none}.ps-card .obl-stem{margin:0 0 10px;font-weight:600}.ps-card .obl-opt .fr{font-size:.9em}.ps-how{margin:6px 0 0;color:var(--muted,#55606E);font-size:.95em}</style>
 
 </head>
 <body>
@@ -1333,6 +1334,44 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
       <label class="field" style="margin:0"><span class="label">Your name</span><br><input class="name" type="text" autocomplete="name" placeholder="First and last name"></label>
       <div class="score"><div><b data-score="done">0</b>solved</div><div><b data-score="first">0</b>first try</div></div>
     </div>
+    <div class="card ps-card">
+      <h3 class="eq-h">Problem Set</h3>
+      <p class="ps-how">Type each answer as a number only, with no units or labels. Write a fraction with a slash, like 3/4, and a mixed number with a space, like 1 1/2.</p>
+      <div data-obl-pset>
+        <div data-obl-q="p1" data-obl-hint="List all the factors of each number, then look for the largest factor on both lists." data-obl-ans="8">
+          <p class="obl-stem">1. Find the greatest common factor (GCF) of 16 and 40.</p>
+        </div>
+        <div data-obl-q="p2" data-obl-hint="List the factor pairs of each number, then keep only the factors that are on both lists." data-obl-work="1">
+          <p class="obl-stem">2. Which list shows all the common factors of 24 and 36?</p>
+          <button class="obl-opt">1, 2, 3, 6</button>
+          <button class="obl-opt">2, 3, 4, 6, 12</button>
+          <button class="obl-opt" data-ok="1">1, 2, 3, 4, 6, 12</button>
+          <button class="obl-opt">1, 2, 3, 4, 6, 8, 12</button>
+        </div>
+        <div data-obl-q="p3" data-obl-hint="List all the factors of each number, then look for the largest factor on both lists." data-obl-ans="15">
+          <p class="obl-stem">3. Find the greatest common factor (GCF) of 30 and 45.</p>
+        </div>
+        <div data-obl-q="p4" data-obl-hint="Multiply the prime factors that both numbers share." data-obl-ans="18">
+          <p class="obl-stem">4. The prime factorization of 54 is 2 × 3 × 3 × 3. The prime factorization of 90 is 2 × 3 × 3 × 5. Use the prime factors to find the GCF of 54 and 90.</p>
+        </div>
+        <div data-obl-q="p5" data-obl-hint="A common factor is the GCF only when no larger factor is shared by both numbers.">
+          <p class="obl-stem">5. A student says the GCF of 24 and 60 is 6 because 6 divides both numbers without a remainder. Which statement explains the error?</p>
+          <button class="obl-opt">6 is not a factor of 60.</button>
+          <button class="obl-opt" data-ok="1">6 is a common factor, but a greater number is also a factor of both 24 and 60.</button>
+          <button class="obl-opt">The GCF must be a prime number.</button>
+          <button class="obl-opt">The GCF of two numbers is always the smaller of the two numbers.</button>
+        </div>
+        <div data-obl-q="p6" data-obl-hint="List the factors of all three numbers and find the largest factor that is on every list." data-obl-ans="6">
+          <p class="obl-stem">6. Find the greatest common factor (GCF) of 18, 30, and 42.</p>
+        </div>
+        <div data-obl-q="p7" data-obl-hint="The number of bouquets must divide both amounts without a remainder." data-obl-ans="12">
+          <p class="obl-stem">7. A florist has 48 roses and 60 lilies. The florist makes bouquets that are all exactly the same and uses every flower. What is the greatest number of bouquets the florist can make?</p>
+        </div>
+        <div data-obl-q="p8" data-obl-hint="Write the prime factorization of each length, then multiply the prime factors they share." data-obl-ans="14">
+          <p class="obl-stem">8. A carpenter has one board 56 inches long and another board 98 inches long. Both boards are cut into pieces of the same length, with no wood left over. What is the greatest possible length of each piece, in inches?</p>
+        </div>
+      </div>
+    </div>
     <div class="card">
       <h3 class="eq-h">Essential Questions</h3>
       <div class="field"><p class="q">What is a factor, and how do you determine the factors of a number?</p>
@@ -1687,7 +1726,7 @@ function openPrint(){
     'table.ps{border-collapse:collapse;width:100%;font-size:13.5px}table.ps th{font:700 10.5px/1.3 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-align:left;color:#65707C;border-bottom:1px solid #C3CED9;padding:4px 8px 4px 0}' +
     'table.ps td{vertical-align:top;border-bottom:1px solid #E2EAF3;padding:6px 8px 6px 0}table.ps td:last-child{white-space:nowrap;font:12px Arial,sans-serif}' +
     '.q{font:700 13px/1.45 Arial,sans-serif;margin-top:10px}.a{white-space:pre-wrap;margin:3px 0 0}.missing{color:#C43D27;font-style:italic}img{max-width:100%}.m{white-space:nowrap}sup{font-size:.7em}.fr{display:inline-block;text-align:center;vertical-align:middle}.fr>span{display:block}.fr>span:first-child{border-bottom:1px solid}';
-  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + (window.OBL && OBL.pdf ? OBL.pdf.sections({ parts: ['points'] }) : '') + pdfHtml() + '<\/body><\/html>';
+  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + (window.OBL && OBL.pdf ? OBL.pdf.sections({ parts: ['points', 'pset'] }) : '') + pdfHtml() + '<\/body><\/html>';
   var win = window.open('', '_blank');
   if (!win) { $$('.print-note').forEach(function(n){ n.textContent = 'The PDF window was blocked. Allow pop-ups for this page and try again.'; n.classList.add('show'); }); return; }
   win.document.write(html); win.document.close();
@@ -2415,13 +2454,13 @@ document.addEventListener('tabchange', function(){
 setTimeout(function(){ window.__tabReady = true; psetScore(); }, 0);
 
 </script>
-<script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1205010","tagged":"2026-12-23","frameworks":[{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson Math Standards"},{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"tx","state":"TX","label":"TEKS"}],"item":[{"fw":"fl","code":"MA.6.NSO.3.1","role":"assess"},{"fw":"al","code":"8","role":"assess"},{"fw":"ar","code":"6.NCC.11","role":"assess"},{"fw":"mde","code":"6.NS.4","role":"assess"},{"fw":"mo","code":"6.NS.B.4a","role":"assess"}],"blocks":{"common-factors":{"hash":"4c6e88de0043","tags":[{"fw":"fl","code":"MA.6.NSO.3.1","role":"teach"},{"fw":"al","code":"8","role":"teach"},{"fw":"ar","code":"6.NCC.11","role":"teach"},{"fw":"mde","code":"6.NS.4","role":"teach"},{"fw":"mo","code":"6.NS.B.4a","role":"teach"}]},"example-1":{"hash":"8c71e5da52a8","tags":[{"fw":"fl","code":"MA.6.NSO.3.1","role":"practice"},{"fw":"al","code":"8","role":"practice"},{"fw":"ar","code":"6.NCC.11","role":"practice"},{"fw":"mde","code":"6.NS.4","role":"practice"},{"fw":"mo","code":"6.NS.B.4a","role":"practice"}]},"gcf":{"hash":"3f17614defa2","tags":[{"fw":"fl","code":"MA.6.NSO.3.1","role":"practice"},{"fw":"al","code":"8","role":"practice"},{"fw":"mo","code":"6.NS.B.4a","role":"practice"}]},"finding-the-gcf-of-three-numbers":{"hash":"7ef0513b1339","tags":[{"fw":"al","code":"8","role":"teach"}]},"example-4":{"hash":"f762c97c0d63","tags":[{"fw":"al","code":"8","role":"practice"}]},"essential-questions":{"hash":"5ec9e7778c73","tags":[{"fw":"fl","code":"MA.6.NSO.3.1","role":"assess"},{"fw":"al","code":"8","role":"assess"},{"fw":"ar","code":"6.NCC.11","role":"assess"},{"fw":"mde","code":"6.NS.4","role":"assess"},{"fw":"mo","code":"6.NS.B.4a","role":"assess"}]}}}</script>
 <script>/* answer boxes that are not lesson work (the Ask drawer) stay out of the progress count */document.querySelectorAll('textarea:not(.jbox)').forEach(function(t){ t.setAttribute('data-obl-skip', ''); });</script>
-<script type="application/json" id="obl-config">{"subject": "math", "lesson": "1205010-3-02a-greatest-common-factors", "title": "Lesson 3.02a Greatest Common Factors", "grading": {"points": 10}, "pad": {"paper": "lined", "save": false, "selector": "textarea.jbox", "required": true}}</script>
+<script type="application/json" id="obl-config">{"subject": "math", "lesson": "1205010-3-02a-greatest-common-factors", "title": "Lesson 3.02a Greatest Common Factors", "grading": {"completion": 2, "correct": 8, "attempts": 3}, "pad": {"paper": "lined", "save": false, "selector": "textarea.jbox", "required": true}}</script>
 <!-- OBL:start -->
 <link rel="stylesheet" href="obl/obl.css">
 <script src="obl/obl.js"></script>
 <script src="obl/obl-pad.js"></script>
 <!-- OBL:end -->
+<script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1205010","tagged":"2026-12-24","frameworks":[{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson Math Standards"},{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"tx","state":"TX","label":"TEKS"}],"item":[{"fw":"fl","code":"MA.6.NSO.3.1","role":"assess"},{"fw":"al","code":"8","role":"assess"},{"fw":"ar","code":"6.NCC.11","role":"assess"},{"fw":"mde","code":"6.NS.4","role":"assess"},{"fw":"mo","code":"6.NS.B.4a","role":"assess"}],"blocks":{"common-factors":{"hash":"4c6e88de0043","tags":[{"fw":"fl","code":"MA.6.NSO.3.1","role":"teach"},{"fw":"al","code":"8","role":"teach"},{"fw":"ar","code":"6.NCC.11","role":"teach"},{"fw":"mde","code":"6.NS.4","role":"teach"},{"fw":"mo","code":"6.NS.B.4a","role":"teach"}]},"example-1":{"hash":"8c71e5da52a8","tags":[{"fw":"fl","code":"MA.6.NSO.3.1","role":"practice"},{"fw":"al","code":"8","role":"practice"},{"fw":"ar","code":"6.NCC.11","role":"practice"},{"fw":"mde","code":"6.NS.4","role":"practice"},{"fw":"mo","code":"6.NS.B.4a","role":"practice"}]},"gcf":{"hash":"3f17614defa2","tags":[{"fw":"fl","code":"MA.6.NSO.3.1","role":"practice"},{"fw":"al","code":"8","role":"practice"},{"fw":"mo","code":"6.NS.B.4a","role":"practice"}]},"finding-the-gcf-of-three-numbers":{"hash":"7ef0513b1339","tags":[{"fw":"al","code":"8","role":"teach"}]},"example-4":{"hash":"f762c97c0d63","tags":[{"fw":"al","code":"8","role":"practice"}]},"problem-set":{"hash":"9d41157b99bb","tags":[{"fw":"fl","code":"MA.6.NSO.3.1","role":"assess"},{"fw":"al","code":"8","role":"assess"},{"fw":"ar","code":"6.NCC.11","role":"assess"},{"fw":"mde","code":"6.NS.4","role":"assess"},{"fw":"mo","code":"6.NS.B.4a","role":"assess"}]},"essential-questions":{"hash":"5ec9e7778c73","tags":[{"fw":"fl","code":"MA.6.NSO.3.1","role":"assess"},{"fw":"al","code":"8","role":"assess"},{"fw":"ar","code":"6.NCC.11","role":"assess"},{"fw":"mde","code":"6.NS.4","role":"assess"},{"fw":"mo","code":"6.NS.B.4a","role":"assess"}]}}}</script>
 </body>
 </html>
