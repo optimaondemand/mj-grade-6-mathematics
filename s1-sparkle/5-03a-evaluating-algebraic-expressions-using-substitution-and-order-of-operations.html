@@ -846,15 +846,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   </div>
 </div></header>
 
-<div id="pageTop"></div>
-<nav class="tabs" aria-label="Lesson sections"><div class="wrap"><div class="tl" role="tablist">
-  <button class="tab hb-warm" data-tab="warm" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-warm"/></svg><span class="tx">Warm-Up</span></button>
-  <button class="tab hb-learn" data-tab="learn" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-learn"/></svg><span class="tx">Learn</span></button>
-  <button class="tab hb-ex" data-tab="ex" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-ex"/></svg><span class="tx">Examples</span></button>
-  <button class="tab hb-try" data-tab="try" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-try"/></svg><span class="tx">Try It</span></button>
-</div></div></nav>
-
-<main class="wrap">
+<div class="wrap ra-top">
 <div id="optima-read-aloud">
 <style>
     #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
@@ -1054,7 +1046,17 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
 })();
 </script>
 </div>
+</div>
 
+<div id="pageTop"></div>
+<nav class="tabs" aria-label="Lesson sections"><div class="wrap"><div class="tl" role="tablist">
+  <button class="tab hb-warm" data-tab="warm" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-warm"/></svg><span class="tx">Warm-Up</span></button>
+  <button class="tab hb-learn" data-tab="learn" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-learn"/></svg><span class="tx">Learn</span></button>
+  <button class="tab hb-ex" data-tab="ex" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-ex"/></svg><span class="tx">Examples</span></button>
+  <button class="tab hb-try" data-tab="try" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-try"/></svg><span class="tx">Try It</span></button>
+</div></div></nav>
+
+<main class="wrap">
 <!-- ═════════ WARM-UP (the Prior Knowledge Check, source wording) ═════════ -->
 <section class="panel hb-warm" id="tab-warm" role="tabpanel">
   <div class="habit hb-warm"><svg class="hi" aria-hidden="true"><use href="#hb-warm"/></svg><div><span class="hk">Warm-Up</span><h2>Order of Operations Review</h2></div></div>
@@ -1087,7 +1089,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   <div class="ex" id="l503a-w2">
     <div class="ex-h"><h4 class="label">Example 2</h4></div>
     <div class="ex-q"><p>Evaluate. <span class="m">16 &minus; 9 + 12 &middot; 5</span></p></div>
-    <div class="ex-try"><span class="label">Your turn</span>
+    <div class="ex-try" data-obl-part="Your turn: What is 16 − 9 + 12 · 5 ?" data-obl-key="l503a-w2-try" data-obl-done="click"><span class="label">Your turn</span>
 <div class="mq" data-qid="l503a-w2-try" data-form="eq" data-vars="" data-ans="67" data-ph="a number" data-miss='[["95", "Multiplication comes before addition and subtraction, even when it sits on the right."], ["-53", "Addition and subtraction are worked from left to right. Which one comes first on the left?"], ["76", "Check the place values when you add the last two numbers."]]' data-hint="Which operation does the order of operations tell you to do first? Then work left to right." data-fb="Right. The multiplication came first, then the subtraction and the addition from left to right."><p class="stem">What is <span class="m">16 &minus; 9 + 12 &middot; 5</span>?</p></div>
     </div>
     <ol class="steps">
@@ -1103,7 +1105,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   <div class="ex" id="l503a-w3">
     <div class="ex-h"><h4 class="label">Example 3</h4></div>
     <div class="ex-q"><p>Evaluate. <span class="m">90 &divide; 10 &middot; 28 &minus; 1</span></p></div>
-    <div class="ex-try"><span class="label">Your turn</span>
+    <div class="ex-try" data-obl-part="Your turn: What is 90 ÷ 10 · 28 − 1 ?" data-obl-key="l503a-w3-try" data-obl-done="click"><span class="label">Your turn</span>
 <div class="mq" data-qid="l503a-w3-try" data-form="eq" data-vars="" data-ans="251" data-ph="a number" data-miss='[["243", "Multiplication and division come before subtraction."], ["252", "One more step: look at the end of the expression."]]' data-hint="Multiplication and division work together from left to right. Which one comes first on the left?" data-fb="Right. The division came first on the left, then the multiplication, then the subtraction."><p class="stem">What is <span class="m">90 &divide; 10 &middot; 28 &minus; 1</span>?</p></div>
     </div>
     <ol class="steps">
@@ -1270,7 +1272,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   <div class="ex" id="l503a-x2">
     <div class="ex-h"><h4 class="label">Example 2</h4></div>
     <div class="ex-q"><p>Evaluate the given expression when <span class="m"><i>h</i> = 4</span>.</p><p><span class="m">17 &minus; 6<i>h</i> + 2(3 + <i>h</i>)</span></p></div>
-    <div class="ex-try"><span class="label">Your turn</span>
+    <div class="ex-try" data-obl-part="Your turn: What does 17 − 6 h + 2(3 + h ) equal when h = 4 ?" data-obl-key="l503a-x2-try" data-obl-done="click"><span class="label">Your turn</span>
 <div class="mq" data-qid="l503a-x2-try" data-form="eq" data-vars="" data-ans="7" data-ph="a number" data-miss='[["21", "17 minus 24 is below zero. Use your integer rules for the sign."], ["-21", "Addition and subtraction are worked from left to right. Which one comes first on the left?"], ["58", "Multiplication comes before subtraction. Find each product before you subtract."]]' data-hint="Substitute 4 for each h. Then parentheses, then each product, then left to right." data-fb="Right. Parentheses first, then both products, then the subtraction and addition from left to right."><p class="stem">What does <span class="m">17 &minus; 6<i>h</i> + 2(3 + <i>h</i>)</span> equal when <span class="m"><i>h</i> = 4</span>?</p></div>
     </div>
     <ol class="steps">
@@ -1317,7 +1319,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   <div class="ex" id="l503a-x3">
     <div class="ex-h"><h4 class="label">Example 3</h4></div>
     <div class="ex-q"><p>Evaluate the given expression when <span class="m"><i>x</i> = &minus;4 and <i>y</i> = 3</span>.</p><p><span class="m">10 + 3<i>x</i> &minus; <i>y</i><sup>2</sup></span></p></div>
-    <div class="ex-try"><span class="label">Your turn</span>
+    <div class="ex-try" data-obl-part="Your turn: What does 10 + 3 x − y 2 equal when x = −4 and y = 3 ?" data-obl-key="l503a-x3-try" data-obl-done="click"><span class="label">Your turn</span>
 <div class="mcq" data-qid="l503a-x3-try"><p class="stem">What does <span class="m">10 + 3<i>x</i> &minus; <i>y</i><sup>2</sup></span> equal when <span class="m"><i>x</i> = &minus;4 and <i>y</i> = 3</span>?</p><div class="opts row">
       <button class="opt" data-fb="Look at the product of 3 and &minus;4. What sign does a positive times a negative have?">13</button>
       <button class="opt" data-ok="1" data-fb="Right. The exponent came first, then the product, then the subtraction from left to right.">&minus;11</button>
@@ -1360,7 +1362,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   <div class="ex" id="l503a-x4">
     <div class="ex-h"><h4 class="label">Example 4</h4></div>
     <div class="ex-q"><p>Suppose you have a budget formula for a party, <span class="m">10<i>n</i> + 50</span>, where n is the number of guests and the expression will give you your total budget for n guests.</p><p>If you invite 5 guests, what will your total budget be for the party?</p></div>
-    <div class="ex-try"><span class="label">Your turn</span>
+    <div class="ex-try" data-obl-part="Your turn: What will your total budget be, in dollars, if you invite 5 guests?" data-obl-key="l503a-x4-try" data-obl-done="click"><span class="label">Your turn</span>
 <div class="mq" data-qid="l503a-x4-try" data-form="eq" data-vars="" data-ans="100" data-ph="a number" data-miss='[["550", "Multiply before you add. Only the 10 is multiplied by the number of guests."], ["65", "A number written next to a variable is multiplied by it, not added to it."]]' data-hint="Replace n with the number of guests. Which operation comes first?" data-fb="Right. The product came first, then the sum."><p class="stem">What will your total budget be, in dollars, if you invite 5 guests?</p></div>
     </div>
     <ol class="steps">
@@ -1766,7 +1768,7 @@ function pdfHtml(){
   var js = $$('textarea.jbox');
   if (js.length) {
     h += '<h2>Written answers</h2>';
-    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : '<div class="a missing">(no answer saved)</div>'); });
+    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : (window.OBL && OBL.pad && OBL.pad.has('w-' + OBL.boxKey(el))) ? '' : '<div class="a missing">(no answer saved)</div>') + (window.OBL && OBL.pad ? OBL.pad.html('w-' + OBL.boxKey(el)) : ''); });
   }
   var ck = $$('.pset .checks li');
   if (ck.length) { h += '<h2>Checklist</h2>'; ck.forEach(function(li){ h += '<div class="a">' + (li.classList.contains('on') ? '☑ ' : '☐ ') + esc(li.textContent.replace(/^✓/, '').trim()) + '</div>'; }); }
@@ -1781,8 +1783,8 @@ function openPrint(){
     '.sc{font:700 12.5px/1.4 Arial,sans-serif;margin:0 0 18px}h2{font:700 11px/1.3 Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#C43D27;margin:22px 0 6px;padding-top:10px;border-top:2px solid #0E1C42}' +
     'table.ps{border-collapse:collapse;width:100%;font-size:13.5px}table.ps th{font:700 10.5px/1.3 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-align:left;color:#65707C;border-bottom:1px solid #C3CED9;padding:4px 8px 4px 0}' +
     'table.ps td{vertical-align:top;border-bottom:1px solid #E2EAF3;padding:6px 8px 6px 0}table.ps td:last-child{white-space:nowrap;font:12px Arial,sans-serif}' +
-    '.q{font:700 13px/1.45 Arial,sans-serif;margin-top:10px}.a{white-space:pre-wrap;margin:3px 0 0}.missing{color:#C43D27;font-style:italic}.m{white-space:nowrap}sup{font-size:.7em}.fr{display:inline-block;text-align:center;vertical-align:middle}.fr>span{display:block}.fr>span:first-child{border-bottom:1px solid}';
-  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + pdfHtml() + '<\/body><\/html>';
+    '.q{font:700 13px/1.45 Arial,sans-serif;margin-top:10px}.a{white-space:pre-wrap;margin:3px 0 0}.missing{color:#C43D27;font-style:italic}img{max-width:100%}.m{white-space:nowrap}sup{font-size:.7em}.fr{display:inline-block;text-align:center;vertical-align:middle}.fr>span{display:block}.fr>span:first-child{border-bottom:1px solid}';
+  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + (window.OBL && OBL.pdf ? OBL.pdf.sections({ parts: ['points'] }) : '') + pdfHtml() + '<\/body><\/html>';
   var win = window.open('', '_blank');
   if (!win) { $$('.print-note').forEach(function(n){ n.textContent = 'The PDF window was blocked. Allow pop-ups for this page and try again.'; n.classList.add('show'); }); return; }
   win.document.write(html); win.document.close();
@@ -2499,7 +2501,7 @@ pdfHtml = function(){
   var js = $$('textarea.jbox');
   if (js.length) {
     h += '<h2>Written answers</h2>';
-    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : '<div class="a missing">(no answer saved)</div>'); });
+    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : (window.OBL && OBL.pad && OBL.pad.has('w-' + OBL.boxKey(el))) ? '' : '<div class="a missing">(no answer saved)</div>') + (window.OBL && OBL.pad ? OBL.pad.html('w-' + OBL.boxKey(el)) : ''); });
   }
   return h;
 };
@@ -2511,5 +2513,12 @@ setTimeout(function(){ window.__tabReady = true; psetScore(); }, 0);
 
 </script>
 <script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1205010","tagged":"2026-12-23","frameworks":[{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson Math Standards"},{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"tx","state":"TX","label":"TEKS"}],"item":[{"fw":"fl","code":"MA.6.AR.1.3","role":"assess"},{"fw":"al","code":"15d","role":"assess"},{"fw":"ar","code":"6.ALG.3","role":"assess"},{"fw":"mde","code":"6.EE.2","role":"assess"},{"fw":"mo","code":"6.EEI.A.2b","role":"assess"}],"blocks":{"examples-of-evaluating-with-order-of-ope":{"hash":"ea9c41826e3d","tags":[{"fw":"tx","code":"111.26(b)(7)(A)","role":"teach"},{"fw":"mo","code":"6.EEI.A.2c","role":"teach"}]},"example-2":{"hash":"e16696667533","tags":[{"fw":"tx","code":"111.26(b)(7)(A)","role":"practice"},{"fw":"mo","code":"6.EEI.A.2c","role":"practice"}]},"example-3":{"hash":"a478e8e8b8d7","tags":[{"fw":"tx","code":"111.26(b)(7)(A)","role":"practice"},{"fw":"mo","code":"6.EEI.A.2c","role":"practice"}]},"substitute-then-evaluate":{"hash":"eca35b48f714","tags":[{"fw":"fl","code":"MA.6.AR.1.3","role":"teach"},{"fw":"al","code":"15d","role":"teach"},{"fw":"ar","code":"6.ALG.3","role":"teach"},{"fw":"mde","code":"6.EE.2","role":"teach"},{"fw":"mo","code":"6.EEI.A.2b","role":"teach"}]},"watch-the-lesson-video-evaluating-algebr":{"hash":"fdbcefb2ad8a","tags":[{"fw":"fl","code":"MA.6.AR.1.3","role":"teach"},{"fw":"ar","code":"6.ALG.3","role":"teach"},{"fw":"mde","code":"6.EE.2","role":"teach"},{"fw":"mo","code":"6.EEI.A.2b","role":"teach"}]},"step-2-order-of-operations":{"hash":"87c9e5b89c50","tags":[{"fw":"fl","code":"MA.6.AR.1.3","role":"teach"},{"fw":"al","code":"15d","role":"teach"},{"fw":"ar","code":"6.ALG.3","role":"teach"},{"fw":"mde","code":"6.EE.2","role":"teach"}]},"vocab":{"hash":"93ade8ed5e80","tags":[{"fw":"al","code":"15c","role":"teach"},{"fw":"ar","code":"6.ALG.2","role":"teach"},{"fw":"mo","code":"6.EEI.A.2a","role":"teach"},{"fw":"mde","code":"6.EE.2","role":"teach"}]},"example-1":{"hash":"5b56c90e1a2d","tags":[{"fw":"fl","code":"MA.6.AR.1.3","role":"teach"},{"fw":"al","code":"15d","role":"teach"},{"fw":"ar","code":"6.ALG.3","role":"teach"},{"fw":"mde","code":"6.EE.2","role":"teach"},{"fw":"mo","code":"6.EEI.A.2b","role":"teach"},{"fw":"tx","code":"111.26(b)(7)(A)","role":"teach"}]},"example-2-2":{"hash":"d1ffdcd5bda7","tags":[{"fw":"fl","code":"MA.6.AR.1.3","role":"practice"},{"fw":"al","code":"15d","role":"practice"},{"fw":"ar","code":"6.ALG.3","role":"practice"},{"fw":"mde","code":"6.EE.2","role":"practice"},{"fw":"mo","code":"6.EEI.A.2b","role":"practice"},{"fw":"tx","code":"111.26(b)(7)(A)","role":"practice"},{"fw":"tx","code":"111.26(b)(3)(D)","role":"practice"}]},"example-3-2":{"hash":"325f609040f9","tags":[{"fw":"fl","code":"MA.6.AR.1.3","role":"practice"},{"fw":"al","code":"15d","role":"practice"},{"fw":"ar","code":"6.ALG.3","role":"practice"},{"fw":"mde","code":"6.EE.2","role":"practice"},{"fw":"mo","code":"6.EEI.A.2b","role":"practice"},{"fw":"tx","code":"111.26(b)(7)(A)","role":"practice"},{"fw":"tx","code":"111.26(b)(3)(D)","role":"practice"}]},"example-4":{"hash":"61ad8293af78","tags":[{"fw":"fl","code":"MA.6.AR.1.3","role":"practice"},{"fw":"ar","code":"6.ALG.3","role":"practice"},{"fw":"mde","code":"6.EE.2","role":"practice"},{"fw":"mo","code":"6.EEI.A.2b","role":"practice"}]},"conclusion-2":{"hash":"d1a4d0d4e83a","tags":[{"fw":"fl","code":"MA.6.AR.1.3","role":"teach"},{"fw":"al","code":"15d","role":"teach"},{"fw":"ar","code":"6.ALG.3","role":"teach"},{"fw":"mde","code":"6.EE.2","role":"teach"},{"fw":"mo","code":"6.EEI.A.2b","role":"teach"}]},"essential-questions":{"hash":"f79cf881dba7","tags":[{"fw":"fl","code":"MA.6.AR.1.3","role":"assess"},{"fw":"al","code":"15d","role":"assess"},{"fw":"ar","code":"6.ALG.3","role":"assess"},{"fw":"mde","code":"6.EE.2","role":"assess"},{"fw":"mo","code":"6.EEI.A.2b","role":"assess"},{"fw":"al","code":"15c","role":"assess"},{"fw":"ar","code":"6.ALG.2","role":"assess"},{"fw":"mo","code":"6.EEI.A.2a","role":"assess"}]}}}</script>
+<script>/* answer boxes that are not lesson work (the Ask drawer) stay out of the progress count */document.querySelectorAll('textarea:not(.jbox)').forEach(function(t){ t.setAttribute('data-obl-skip', ''); });</script>
+<script type="application/json" id="obl-config">{"subject": "math", "lesson": "1205010-5-03a-evaluating-algebraic-expressions-using-substitution-and-order-of-operations", "title": "Lesson 5.03a Evaluating Algebraic Expressions using Substitution and Order of Operations", "grading": {"points": 10}, "pad": {"paper": "lined", "save": false, "selector": "textarea.jbox", "required": true}}</script>
+<!-- OBL:start -->
+<link rel="stylesheet" href="obl/obl.css">
+<script src="obl/obl.js"></script>
+<script src="obl/obl-pad.js"></script>
+<!-- OBL:end -->
 </body>
 </html>

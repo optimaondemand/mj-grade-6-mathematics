@@ -863,15 +863,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   </div>
 </div></header>
 
-<div id="pageTop"></div>
-<nav class="tabs" aria-label="Lesson sections"><div class="wrap"><div class="tl" role="tablist">
-  <button class="tab hb-warm" data-tab="warm" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-warm"/></svg><span class="tx">Warm-Up</span></button>
-  <button class="tab hb-learn" data-tab="learn" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-learn"/></svg><span class="tx">Learn</span></button>
-  <button class="tab hb-ex" data-tab="ex" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-ex"/></svg><span class="tx">Examples</span></button>
-  <button class="tab hb-try" data-tab="try" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-try"/></svg><span class="tx">Try It</span></button>
-</div></div></nav>
-
-<main class="wrap">
+<div class="wrap ra-top">
 <div id="optima-read-aloud">
 <style>
     #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
@@ -1071,7 +1063,17 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
 })();
 </script>
 </div>
+</div>
 
+<div id="pageTop"></div>
+<nav class="tabs" aria-label="Lesson sections"><div class="wrap"><div class="tl" role="tablist">
+  <button class="tab hb-warm" data-tab="warm" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-warm"/></svg><span class="tx">Warm-Up</span></button>
+  <button class="tab hb-learn" data-tab="learn" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-learn"/></svg><span class="tx">Learn</span></button>
+  <button class="tab hb-ex" data-tab="ex" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-ex"/></svg><span class="tx">Examples</span></button>
+  <button class="tab hb-try" data-tab="try" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-try"/></svg><span class="tx">Try It</span></button>
+</div></div></nav>
+
+<main class="wrap">
 <!-- ═════════ WARM-UP (the Prior Knowledge Check, source wording) ═════════ -->
 <section class="panel hb-warm" id="tab-warm" role="tabpanel">
   <div class="habit hb-warm"><svg class="hi" aria-hidden="true"><use href="#hb-warm"/></svg><div><span class="hk">Warm-Up</span><h2>Multiplying Again and Again</h2></div></div>
@@ -1248,7 +1250,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   <div class="ex" id="l301a-x2">
     <div class="ex-h"><h4 class="label">Example 2</h4></div>
     <div class="ex-q"><p>Evaluate <span class="m">(&minus;2)<sup>3</sup></span></p></div>
-    <div class="ex-try"><span class="label">Your turn</span>
+    <div class="ex-try" data-obl-part="Your turn: What is (−2) 3 ?" data-obl-key="l301a-x2-try" data-obl-done="click"><span class="label">Your turn</span>
 <div class="mcq" data-qid="l301a-x2-try"><p class="stem">What is <span class="m">(&minus;2)<sup>3</sup></span>?</p><div class="opts row">
       <button class="opt" data-fb="That multiplies the base by the exponent. The exponent tells how many times the base is multiplied by itself.">&minus;6</button>
       <button class="opt" data-fb="The size is right, but check the sign. Multiply the negatives one step at a time.">8</button>
@@ -1269,7 +1271,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   <div class="ex" id="l301a-x3">
     <div class="ex-h"><h4 class="label">Example 3</h4></div>
     <div class="ex-q"><p>Evaluate <span class="m"><span class="xp-par">(</span><span class="fr"><span>2</span><span>5</span></span><span class="xp-par">)</span><sup>3</sup></span></p></div>
-    <div class="ex-try"><span class="label">Your turn</span>
+    <div class="ex-try" data-obl-part="Your turn: What is ( 2 5 ) 3 ?" data-obl-key="l301a-x3-try" data-obl-done="click"><span class="label">Your turn</span>
 <div class="mcq" data-qid="l301a-x3-try"><p class="stem">What is <span class="m"><span class="xp-par">(</span><span class="fr"><span>2</span><span>5</span></span><span class="xp-par">)</span><sup>3</sup></span>?</p><div class="opts row">
       <button class="opt" data-fb="That multiplies each part by the exponent. The exponent tells how many times each part is multiplied by itself."><span class="m"><span class="fr"><span>6</span><span>15</span></span></span></button>
       <button class="opt" data-ok="1" data-fb="Right. Both the numerator and the denominator are raised to the power."><span class="m"><span class="fr"><span>8</span><span>125</span></span></span></button>
@@ -1290,7 +1292,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   <div class="ex" id="l301a-x4">
     <div class="ex-h"><h4 class="label">Example 4</h4></div>
     <div class="ex-q"><p>Evaluate <span class="m">0.6<sup>2</sup></span></p></div>
-    <div class="ex-try"><span class="label">Your turn</span>
+    <div class="ex-try" data-obl-part="Your turn: What is 0.6 2 ?" data-obl-key="l301a-x4-try" data-obl-done="click"><span class="label">Your turn</span>
 <div class="mq" data-qid="l301a-x4-try" data-form="eq" data-vars="" data-ans="0.36" data-ph="a number" data-miss='[["1.2","That multiplies the base by the exponent. The exponent tells how many times the base is multiplied by itself."],["3.6","The digits are right. Count the decimal places in both numbers you multiplied."],["36","The digits are right. Count the decimal places in both numbers you multiplied."],["0.12","Check your multiplication of the digits, and what the exponent tells you to do."]]' data-hint="Write the decimal as many times as the exponent says, then multiply. How many decimal places does the product need?" data-fb="Right. There is one decimal place in each number, so the product has two."><p class="stem">What is <span class="m">0.6<sup>2</sup></span>?</p></div>
     </div>
     <ol class="steps">
@@ -1683,7 +1685,7 @@ function pdfHtml(){
   var js = $$('textarea.jbox');
   if (js.length) {
     h += '<h2>Written answers</h2>';
-    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : '<div class="a missing">(no answer saved)</div>'); });
+    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : (window.OBL && OBL.pad && OBL.pad.has('w-' + OBL.boxKey(el))) ? '' : '<div class="a missing">(no answer saved)</div>') + (window.OBL && OBL.pad ? OBL.pad.html('w-' + OBL.boxKey(el)) : ''); });
   }
   var ck = $$('.pset .checks li');
   if (ck.length) { h += '<h2>Checklist</h2>'; ck.forEach(function(li){ h += '<div class="a">' + (li.classList.contains('on') ? '☑ ' : '☐ ') + esc(li.textContent.replace(/^✓/, '').trim()) + '</div>'; }); }
@@ -1698,8 +1700,8 @@ function openPrint(){
     '.sc{font:700 12.5px/1.4 Arial,sans-serif;margin:0 0 18px}h2{font:700 11px/1.3 Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#C43D27;margin:22px 0 6px;padding-top:10px;border-top:2px solid #0E1C42}' +
     'table.ps{border-collapse:collapse;width:100%;font-size:13.5px}table.ps th{font:700 10.5px/1.3 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-align:left;color:#65707C;border-bottom:1px solid #C3CED9;padding:4px 8px 4px 0}' +
     'table.ps td{vertical-align:top;border-bottom:1px solid #E2EAF3;padding:6px 8px 6px 0}table.ps td:last-child{white-space:nowrap;font:12px Arial,sans-serif}' +
-    '.q{font:700 13px/1.45 Arial,sans-serif;margin-top:10px}.a{white-space:pre-wrap;margin:3px 0 0}.missing{color:#C43D27;font-style:italic}.m{white-space:nowrap}sup{font-size:.7em}.fr{display:inline-block;text-align:center;vertical-align:middle}.fr>span{display:block}.fr>span:first-child{border-bottom:1px solid}';
-  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + pdfHtml() + '<\/body><\/html>';
+    '.q{font:700 13px/1.45 Arial,sans-serif;margin-top:10px}.a{white-space:pre-wrap;margin:3px 0 0}.missing{color:#C43D27;font-style:italic}img{max-width:100%}.m{white-space:nowrap}sup{font-size:.7em}.fr{display:inline-block;text-align:center;vertical-align:middle}.fr>span{display:block}.fr>span:first-child{border-bottom:1px solid}';
+  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + (window.OBL && OBL.pdf ? OBL.pdf.sections({ parts: ['points'] }) : '') + pdfHtml() + '<\/body><\/html>';
   var win = window.open('', '_blank');
   if (!win) { $$('.print-note').forEach(function(n){ n.textContent = 'The PDF window was blocked. Allow pop-ups for this page and try again.'; n.classList.add('show'); }); return; }
   win.document.write(html); win.document.close();
@@ -2416,7 +2418,7 @@ pdfHtml = function(){
   var js = $$('textarea.jbox');
   if (js.length) {
     h += '<h2>Written answers</h2>';
-    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : '<div class="a missing">(no answer saved)</div>'); });
+    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : (window.OBL && OBL.pad && OBL.pad.has('w-' + OBL.boxKey(el))) ? '' : '<div class="a missing">(no answer saved)</div>') + (window.OBL && OBL.pad ? OBL.pad.html('w-' + OBL.boxKey(el)) : ''); });
   }
   return h;
 };
@@ -2428,5 +2430,12 @@ setTimeout(function(){ window.__tabReady = true; psetScore(); }, 0);
 
 </script>
 <script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1205010","tagged":"2026-12-23","frameworks":[{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson Math Standards"},{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"tx","state":"TX","label":"TEKS"}],"item":[{"fw":"fl","code":"MA.6.NSO.3.3","role":"assess"},{"fw":"al","code":"14","role":"assess"},{"fw":"mde","code":"6.EE.1","role":"assess"},{"fw":"mo","code":"6.EEI.A.2c","role":"assess"},{"fw":"tx","code":"111.26(b)(7)(A)","role":"assess"}],"blocks":{"example-2":{"hash":"aa67e60f5203","tags":[{"fw":"fl","code":"MA.6.NSO.2.1","role":"teach"},{"fw":"al","code":"6","role":"teach"},{"fw":"mde","code":"6.NS.3","role":"teach"},{"fw":"mo","code":"6.NS.B.3","role":"teach"},{"fw":"ar","code":"6.NCC.10","role":"teach"},{"fw":"tx","code":"111.26(b)(3)(E)","role":"teach"}]},"example-3":{"hash":"cc669c2d8ae1","tags":[{"fw":"fl","code":"MA.6.NSO.2.2","role":"teach"},{"fw":"ar","code":"6.NCC.10","role":"teach"},{"fw":"tx","code":"111.26(b)(3)(E)","role":"teach"}]},"what-an-exponent-means":{"hash":"91cb0cf560d1","tags":[{"fw":"fl","code":"MA.6.NSO.3.3","role":"teach"},{"fw":"al","code":"14","role":"teach"},{"fw":"mde","code":"6.EE.1","role":"teach"},{"fw":"tx","code":"111.26(b)(7)(A)","role":"teach"}]},"positive-and-negative-integers-as-bases":{"hash":"96529adbf054","tags":[{"fw":"fl","code":"MA.6.NSO.3.3","role":"teach"},{"fw":"al","code":"14","role":"teach"},{"fw":"mde","code":"6.EE.1","role":"teach"},{"fw":"mo","code":"6.EEI.A.2c","role":"teach"}]},"example-1-2":{"hash":"d7a572a2ea62","tags":[{"fw":"fl","code":"MA.6.NSO.3.3","role":"teach"},{"fw":"al","code":"14","role":"teach"},{"fw":"mde","code":"6.EE.1","role":"teach"}]},"example-2-2":{"hash":"b319688ee59c","tags":[{"fw":"fl","code":"MA.6.NSO.3.3","role":"practice"},{"fw":"al","code":"14","role":"practice"},{"fw":"mde","code":"6.EE.1","role":"practice"}]},"example-3-2":{"hash":"eecd40743c88","tags":[{"fw":"fl","code":"MA.6.NSO.3.3","role":"practice"},{"fw":"al","code":"14","role":"practice"},{"fw":"mde","code":"6.EE.1","role":"practice"},{"fw":"mo","code":"6.EEI.A.2c","role":"practice"}]},"example-4":{"hash":"4d8cca103193","tags":[{"fw":"fl","code":"MA.6.NSO.3.3","role":"practice"},{"fw":"al","code":"14","role":"practice"},{"fw":"mde","code":"6.EE.1","role":"practice"},{"fw":"mo","code":"6.EEI.A.2c","role":"practice"}]},"essential-questions":{"hash":"d09a041bdfea","tags":[{"fw":"fl","code":"MA.6.NSO.3.3","role":"assess"},{"fw":"al","code":"14","role":"assess"},{"fw":"mde","code":"6.EE.1","role":"assess"},{"fw":"mo","code":"6.EEI.A.2c","role":"assess"},{"fw":"tx","code":"111.26(b)(7)(A)","role":"assess"}]}}}</script>
+<script>/* answer boxes that are not lesson work (the Ask drawer) stay out of the progress count */document.querySelectorAll('textarea:not(.jbox)').forEach(function(t){ t.setAttribute('data-obl-skip', ''); });</script>
+<script type="application/json" id="obl-config">{"subject": "math", "lesson": "1205010-3-01a-evaluating-numerical-expressions-with-exponents", "title": "Lesson 3.01a Evaluating Numerical Expressions with Exponents", "grading": {"points": 10}, "pad": {"paper": "lined", "save": false, "selector": "textarea.jbox", "required": true}}</script>
+<!-- OBL:start -->
+<link rel="stylesheet" href="obl/obl.css">
+<script src="obl/obl.js"></script>
+<script src="obl/obl-pad.js"></script>
+<!-- OBL:end -->
 </body>
 </html>

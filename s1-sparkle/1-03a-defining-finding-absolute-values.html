@@ -877,15 +877,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   </div>
 </div></header>
 
-<div id="pageTop"></div>
-<nav class="tabs" aria-label="Lesson sections"><div class="wrap"><div class="tl" role="tablist">
-  <button class="tab hb-warm" data-tab="warm" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-warm"/></svg><span class="tx">Warm-Up</span></button>
-  <button class="tab hb-learn" data-tab="learn" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-learn"/></svg><span class="tx">Learn</span></button>
-  <button class="tab hb-ex" data-tab="ex" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-ex"/></svg><span class="tx">Examples</span></button>
-  <button class="tab hb-try" data-tab="try" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-try"/></svg><span class="tx">Try It</span></button>
-</div></div></nav>
-
-<main class="wrap">
+<div class="wrap ra-top">
 <div id="optima-read-aloud">
 <style>
     #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
@@ -1085,7 +1077,17 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
 })();
 </script>
 </div>
+</div>
 
+<div id="pageTop"></div>
+<nav class="tabs" aria-label="Lesson sections"><div class="wrap"><div class="tl" role="tablist">
+  <button class="tab hb-warm" data-tab="warm" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-warm"/></svg><span class="tx">Warm-Up</span></button>
+  <button class="tab hb-learn" data-tab="learn" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-learn"/></svg><span class="tx">Learn</span></button>
+  <button class="tab hb-ex" data-tab="ex" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-ex"/></svg><span class="tx">Examples</span></button>
+  <button class="tab hb-try" data-tab="try" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-try"/></svg><span class="tx">Try It</span></button>
+</div></div></nav>
+
+<main class="wrap">
 <!-- ═════════ WARM-UP (the Prior Knowledge Check, source wording) ═════════ -->
 <section class="panel hb-warm" id="tab-warm" role="tabpanel">
   <div class="habit hb-warm"><svg class="hi" aria-hidden="true"><use href="#hb-warm"/></svg><div><span class="hk">Warm-Up</span><h2>Distance From Zero</h2></div></div>
@@ -1306,7 +1308,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   <div class="ex" id="l103a-x2">
     <div class="ex-h"><h4 class="label">Example 2</h4></div>
     <div class="ex-q av-q"><p><span class="m">|8|</span></p></div>
-    <div class="ex-try"><span class="label">Your turn</span>
+    <div class="ex-try" data-obl-part="Your turn: What is |8| ?" data-obl-key="l103a-x2-try" data-obl-done="click"><span class="label">Your turn</span>
 <div class="mq" data-qid="l103a-x2-try" data-form="eq" data-vars="" data-ans="8" data-ph="a number" data-miss='[["-8","Absolute value is a distance from zero. Can a distance be negative?"],["0","Zero is where you start counting from. How many units away is this number?"]]' data-hint="Picture the number on a number line. How many units is it from zero?" data-fb="Right. A positive number is already its own distance from zero."><p class="stem">What is <span class="m">|8|</span>?</p></div>
     </div>
     <ol class="steps">
@@ -1317,7 +1319,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   <div class="ex" id="l103a-x3">
     <div class="ex-h"><h4 class="label">Example 3</h4></div>
     <div class="ex-q av-q"><p><span class="m">|&minus;0.45|</span></p></div>
-    <div class="ex-try"><span class="label">Your turn</span>
+    <div class="ex-try" data-obl-part="Your turn: What is |−0.45| ?" data-obl-key="l103a-x3-try" data-obl-done="click"><span class="label">Your turn</span>
 <div class="mq" data-qid="l103a-x3-try" data-form="eq" data-vars="" data-ans="0.45" data-ph="a number" data-miss='[["-0.45","Absolute value is a distance from zero, and distance can&#39;t be negative."],["45","Keep the decimal point where it is. Only the direction is left out."],["4.5","Keep the decimal point where it is. Only the direction is left out."]]' data-hint="Decimals work the same way as integers. How far is this number from zero?" data-fb="Right. The distance from zero is the non-negative of the number."><p class="stem">What is <span class="m">|&minus;0.45|</span>?</p></div>
     </div>
     <ol class="steps">
@@ -1328,7 +1330,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   <div class="ex" id="l103a-x4">
     <div class="ex-h"><h4 class="label">Example 4</h4></div>
     <div class="ex-q av-q"><p><span class="m">|2.34|</span></p></div>
-    <div class="ex-try"><span class="label">Your turn</span>
+    <div class="ex-try" data-obl-part="Your turn: What is |2.34| ?" data-obl-key="l103a-x4-try" data-obl-done="click"><span class="label">Your turn</span>
 <div class="mq" data-qid="l103a-x4-try" data-form="eq" data-vars="" data-ans="2.34" data-ph="a number" data-miss='[["-2.34","The bars do not flip the sign. They ask for a distance, and distance can&#39;t be negative."],["2","Count the whole units, then the decimal part too."]]' data-hint="How far is this number from zero on a number line?" data-fb="Right. The number is positive, so its distance from zero is its own value."><p class="stem">What is <span class="m">|2.34|</span>?</p></div>
     </div>
     <ol class="steps">
@@ -1339,7 +1341,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   <div class="ex" id="l103a-x5">
     <div class="ex-h"><h4 class="label">Example 5</h4></div>
     <div class="ex-q av-q"><p><span class="m"><span class="av-bar">|</span>&minus;<span class="fr"><span>7</span><span>4</span></span><span class="av-bar">|</span></span></p></div>
-    <div class="ex-try"><span class="label">Your turn</span>
+    <div class="ex-try" data-obl-part="Your turn: What is | − 7 4 | ?" data-obl-key="l103a-x5-try" data-obl-done="click"><span class="label">Your turn</span>
 <div class="mcq" data-qid="l103a-x5-try"><p class="stem">What is <span class="m"><span class="av-bar">|</span>&minus;<span class="fr"><span>7</span><span>4</span></span><span class="av-bar">|</span></span>?</p><div class="opts">
       <button class="opt" data-fb="Absolute value is a distance from zero. Can a distance be negative?"><span class="m">&minus;<span class="fr"><span>7</span><span>4</span></span></span></button>
       <button class="opt" data-fb="The numerator and denominator stay where they are. Only the direction is left out."><span class="m"><span class="fr"><span>4</span><span>7</span></span></span></button>
@@ -1354,7 +1356,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   <div class="ex" id="l103a-x6">
     <div class="ex-h"><h4 class="label">Example 6</h4></div>
     <div class="ex-q av-q"><p><span class="m"><span class="av-bar">|</span><span class="fr"><span>5</span><span>6</span></span><span class="av-bar">|</span></span></p></div>
-    <div class="ex-try"><span class="label">Your turn</span>
+    <div class="ex-try" data-obl-part="Your turn: What is | 5 6 | ?" data-obl-key="l103a-x6-try" data-obl-done="click"><span class="label">Your turn</span>
 <div class="mcq" data-qid="l103a-x6-try"><p class="stem">What is <span class="m"><span class="av-bar">|</span><span class="fr"><span>5</span><span>6</span></span><span class="av-bar">|</span></span>?</p><div class="opts">
       <button class="opt" data-ok="1" data-fb="Right. The fraction is already positive, so it is its own distance from zero."><span class="m"><span class="fr"><span>5</span><span>6</span></span></span></button>
       <button class="opt" data-fb="The bars do not flip the sign. They ask for a distance from zero, and distance can't be negative."><span class="m">&minus;<span class="fr"><span>5</span><span>6</span></span></span></button>
@@ -1756,7 +1758,7 @@ function pdfHtml(){
   var js = $$('textarea.jbox');
   if (js.length) {
     h += '<h2>Written answers</h2>';
-    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : '<div class="a missing">(no answer saved)</div>'); });
+    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : (window.OBL && OBL.pad && OBL.pad.has('w-' + OBL.boxKey(el))) ? '' : '<div class="a missing">(no answer saved)</div>') + (window.OBL && OBL.pad ? OBL.pad.html('w-' + OBL.boxKey(el)) : ''); });
   }
   var ck = $$('.pset .checks li');
   if (ck.length) { h += '<h2>Checklist</h2>'; ck.forEach(function(li){ h += '<div class="a">' + (li.classList.contains('on') ? '☑ ' : '☐ ') + esc(li.textContent.replace(/^✓/, '').trim()) + '</div>'; }); }
@@ -1771,8 +1773,8 @@ function openPrint(){
     '.sc{font:700 12.5px/1.4 Arial,sans-serif;margin:0 0 18px}h2{font:700 11px/1.3 Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#C43D27;margin:22px 0 6px;padding-top:10px;border-top:2px solid #0E1C42}' +
     'table.ps{border-collapse:collapse;width:100%;font-size:13.5px}table.ps th{font:700 10.5px/1.3 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-align:left;color:#65707C;border-bottom:1px solid #C3CED9;padding:4px 8px 4px 0}' +
     'table.ps td{vertical-align:top;border-bottom:1px solid #E2EAF3;padding:6px 8px 6px 0}table.ps td:last-child{white-space:nowrap;font:12px Arial,sans-serif}' +
-    '.q{font:700 13px/1.45 Arial,sans-serif;margin-top:10px}.a{white-space:pre-wrap;margin:3px 0 0}.missing{color:#C43D27;font-style:italic}.m{white-space:nowrap}sup{font-size:.7em}.fr{display:inline-block;text-align:center;vertical-align:middle}.fr>span{display:block}.fr>span:first-child{border-bottom:1px solid}';
-  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + pdfHtml() + '<\/body><\/html>';
+    '.q{font:700 13px/1.45 Arial,sans-serif;margin-top:10px}.a{white-space:pre-wrap;margin:3px 0 0}.missing{color:#C43D27;font-style:italic}img{max-width:100%}.m{white-space:nowrap}sup{font-size:.7em}.fr{display:inline-block;text-align:center;vertical-align:middle}.fr>span{display:block}.fr>span:first-child{border-bottom:1px solid}';
+  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + (window.OBL && OBL.pdf ? OBL.pdf.sections({ parts: ['points'] }) : '') + pdfHtml() + '<\/body><\/html>';
   var win = window.open('', '_blank');
   if (!win) { $$('.print-note').forEach(function(n){ n.textContent = 'The PDF window was blocked. Allow pop-ups for this page and try again.'; n.classList.add('show'); }); return; }
   win.document.write(html); win.document.close();
@@ -2489,7 +2491,7 @@ pdfHtml = function(){
   var js = $$('textarea.jbox');
   if (js.length) {
     h += '<h2>Written answers</h2>';
-    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : '<div class="a missing">(no answer saved)</div>'); });
+    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : (window.OBL && OBL.pad && OBL.pad.has('w-' + OBL.boxKey(el))) ? '' : '<div class="a missing">(no answer saved)</div>') + (window.OBL && OBL.pad ? OBL.pad.html('w-' + OBL.boxKey(el)) : ''); });
   }
   return h;
 };
@@ -2501,5 +2503,12 @@ setTimeout(function(){ window.__tabReady = true; psetScore(); }, 0);
 
 </script>
 <script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1205010","tagged":"2026-12-23","frameworks":[{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson Math Standards"},{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"tx","state":"TX","label":"TEKS"}],"item":[{"fw":"fl","code":"MA.6.NSO.1.3","role":"assess"},{"fw":"al","code":"12","role":"assess"},{"fw":"ar","code":"6.NCC.4","role":"assess"},{"fw":"mde","code":"6.NS.7","role":"assess"},{"fw":"mo","code":"6.NS.C.7","role":"assess"},{"fw":"tx","code":"111.26(b)(2)(B)","role":"assess"}],"blocks":{"what-is-absolute-value":{"hash":"4a8b69ffef73","tags":[{"fw":"fl","code":"MA.6.NSO.1.3","role":"teach"},{"fw":"al","code":"12","role":"teach"},{"fw":"mde","code":"6.NS.7","role":"teach"},{"fw":"mo","code":"6.NS.C.7","role":"teach"},{"fw":"tx","code":"111.26(b)(2)(B)","role":"teach"}]},"what-is-absolute-value-2":{"hash":"d76290a1fadf","tags":[{"fw":"fl","code":"MA.6.NSO.1.3","role":"teach"},{"fw":"al","code":"12","role":"teach"},{"fw":"mde","code":"6.NS.7","role":"teach"},{"fw":"mo","code":"6.NS.C.7","role":"teach"}]},"watch-the-lesson-video-absolute-value-as":{"hash":"42f550c524f7","tags":[{"fw":"fl","code":"MA.6.NSO.1.3","role":"teach"},{"fw":"al","code":"12","role":"teach"},{"fw":"ar","code":"6.NCC.4","role":"teach"},{"fw":"mde","code":"6.NS.7","role":"teach"}]},"absolute-value-of-fractions":{"hash":"0190e155345f","tags":[{"fw":"fl","code":"MA.6.NSO.1.3","role":"teach"},{"fw":"tx","code":"111.26(b)(2)(B)","role":"teach"}]},"example-1":{"hash":"a434053403df","tags":[{"fw":"fl","code":"MA.6.NSO.1.3","role":"practice"},{"fw":"tx","code":"111.26(b)(2)(B)","role":"practice"}]},"example-4":{"hash":"a5ce09f20023","tags":[{"fw":"fl","code":"MA.6.NSO.1.3","role":"practice"},{"fw":"tx","code":"111.26(b)(2)(B)","role":"practice"}]},"conclusion-2":{"hash":"9abe46e3d6db","tags":[{"fw":"mde","code":"6.NS.7","role":"teach"},{"fw":"ar","code":"6.NCC.4","role":"teach"}]},"essential-questions":{"hash":"27bdeb171892","tags":[{"fw":"fl","code":"MA.6.NSO.1.3","role":"assess"},{"fw":"al","code":"12","role":"assess"},{"fw":"ar","code":"6.NCC.4","role":"assess"},{"fw":"mde","code":"6.NS.7","role":"assess"},{"fw":"mo","code":"6.NS.C.7","role":"assess"},{"fw":"tx","code":"111.26(b)(2)(B)","role":"assess"}]}}}</script>
+<script>/* answer boxes that are not lesson work (the Ask drawer) stay out of the progress count */document.querySelectorAll('textarea:not(.jbox)').forEach(function(t){ t.setAttribute('data-obl-skip', ''); });</script>
+<script type="application/json" id="obl-config">{"subject": "math", "lesson": "1205010-1-03a-defining-finding-absolute-values", "title": "Lesson 1.03a Defining & Finding Absolute Values", "grading": {"points": 10}, "pad": {"paper": "lined", "save": false, "selector": "textarea.jbox", "required": true}}</script>
+<!-- OBL:start -->
+<link rel="stylesheet" href="obl/obl.css">
+<script src="obl/obl.js"></script>
+<script src="obl/obl-pad.js"></script>
+<!-- OBL:end -->
 </body>
 </html>

@@ -853,15 +853,7 @@ table.srctable.pp-t strong{color:var(--purple);font-weight:700}
   </div>
 </div></header>
 
-<div id="pageTop"></div>
-<nav class="tabs" aria-label="Lesson sections"><div class="wrap"><div class="tl" role="tablist">
-  <button class="tab hb-warm" data-tab="warm" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-warm"/></svg><span class="tx">Warm-Up</span></button>
-  <button class="tab hb-learn" data-tab="learn" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-learn"/></svg><span class="tx">Learn</span></button>
-  <button class="tab hb-ex" data-tab="ex" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-ex"/></svg><span class="tx">Examples</span></button>
-  <button class="tab hb-try" data-tab="try" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-try"/></svg><span class="tx">Try It</span></button>
-</div></div></nav>
-
-<main class="wrap">
+<div class="wrap ra-top">
 <div id="optima-read-aloud">
 <style>
     #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
@@ -1061,7 +1053,17 @@ table.srctable.pp-t strong{color:var(--purple);font-weight:700}
 })();
 </script>
 </div>
+</div>
 
+<div id="pageTop"></div>
+<nav class="tabs" aria-label="Lesson sections"><div class="wrap"><div class="tl" role="tablist">
+  <button class="tab hb-warm" data-tab="warm" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-warm"/></svg><span class="tx">Warm-Up</span></button>
+  <button class="tab hb-learn" data-tab="learn" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-learn"/></svg><span class="tx">Learn</span></button>
+  <button class="tab hb-ex" data-tab="ex" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-ex"/></svg><span class="tx">Examples</span></button>
+  <button class="tab hb-try" data-tab="try" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-try"/></svg><span class="tx">Try It</span></button>
+</div></div></nav>
+
+<main class="wrap">
 <!-- ═════════ WARM-UP (the Prior Knowledge Check, source wording) ═════════ -->
 <section class="panel hb-warm" id="tab-warm" role="tabpanel">
   <div class="habit hb-warm"><svg class="hi" aria-hidden="true"><use href="#hb-warm"/></svg><div><span class="hk">Warm-Up</span><h2>Comparing Two Parts</h2></div></div>
@@ -1099,7 +1101,7 @@ table.srctable.pp-t strong{color:var(--purple);font-weight:700}
   <div class="ex" id="l403a-x2">
     <div class="ex-h"><h4 class="label">Example 2</h4></div>
     <div class="ex-q"><p><b>Cooking:</b> A recipe requires 4 cups of flour and 2 cups of sugar. What is the ratio of flour to sugar for the recipe?</p></div>
-    <div class="ex-try"><span class="label">Your turn</span>
+    <div class="ex-try" data-obl-part="Your turn: What is the ratio of flour to sugar for the recipe?" data-obl-key="l403a-x2-try" data-obl-done="click"><span class="label">Your turn</span>
 <div class="mcq" data-qid="l403a-x2-try"><p class="stem">What is the ratio of flour to sugar for the recipe?</p><div class="opts row">
       <button class="opt" data-fb="The order of the numbers should match the order of the items we are comparing. Which item is named first?">2:4</button>
       <button class="opt" data-ok="1" data-fb="Right. Flour is named first, so the cups of flour come first, and the cups of sugar come second.">4:2</button>
@@ -1238,7 +1240,7 @@ table.srctable.pp-t strong{color:var(--purple);font-weight:700}
   <div class="ex" id="l403a-x5">
     <div class="ex-h"><h4 class="label">Example 3</h4></div>
     <div class="ex-q"><p>You have a garden in which you planted tomatoes, potatoes, and cucumbers already. Your garden has 9 tomato plants, 12 potato plants, and 6 cucumber plants. You want to keep this ratio with the other gardens you make.</p><p>Complete the ratio table to show different ratios of tomatoes, potatoes, and cucumbers you could use to build other gardens.</p><table class="srctable pp-t"><tbody><tr><td>Tomato</td><td>3</td><td>9</td><td></td><td>18</td></tr><tr><td>Potato</td><td></td><td>12</td><td></td><td></td></tr><tr><td>Cucumber</td><td></td><td>6</td><td>8</td><td>12</td></tr></tbody></table></div>
-    <div class="ex-try"><span class="label">Your turn</span>
+    <div class="ex-try" data-obl-part="Your turn: How many potato plants go in the first column, below the 3 tomato plants?" data-obl-key="l403a-x5-try" data-obl-done="click"><span class="label">Your turn</span>
 <div class="mcq" data-qid="l403a-x5-try"><p class="stem">How many potato plants go in the first column, below the 3 tomato plants?</p><div class="opts row">
       <button class="opt" data-ok="1" data-fb="Right. The tomato plants were divided by a factor, so the potato plants are divided by the same factor.">4</button>
       <button class="opt" data-fb="The tomato plants went from 9 to 3 by dividing, not by subtracting. Use the same factor on the potato plants.">6</button>
@@ -1634,7 +1636,7 @@ function pdfHtml(){
   var js = $$('textarea.jbox');
   if (js.length) {
     h += '<h2>Written answers</h2>';
-    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : '<div class="a missing">(no answer saved)</div>'); });
+    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : (window.OBL && OBL.pad && OBL.pad.has('w-' + OBL.boxKey(el))) ? '' : '<div class="a missing">(no answer saved)</div>') + (window.OBL && OBL.pad ? OBL.pad.html('w-' + OBL.boxKey(el)) : ''); });
   }
   var ck = $$('.pset .checks li');
   if (ck.length) { h += '<h2>Checklist</h2>'; ck.forEach(function(li){ h += '<div class="a">' + (li.classList.contains('on') ? '☑ ' : '☐ ') + esc(li.textContent.replace(/^✓/, '').trim()) + '</div>'; }); }
@@ -1649,8 +1651,8 @@ function openPrint(){
     '.sc{font:700 12.5px/1.4 Arial,sans-serif;margin:0 0 18px}h2{font:700 11px/1.3 Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#C43D27;margin:22px 0 6px;padding-top:10px;border-top:2px solid #0E1C42}' +
     'table.ps{border-collapse:collapse;width:100%;font-size:13.5px}table.ps th{font:700 10.5px/1.3 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-align:left;color:#65707C;border-bottom:1px solid #C3CED9;padding:4px 8px 4px 0}' +
     'table.ps td{vertical-align:top;border-bottom:1px solid #E2EAF3;padding:6px 8px 6px 0}table.ps td:last-child{white-space:nowrap;font:12px Arial,sans-serif}' +
-    '.q{font:700 13px/1.45 Arial,sans-serif;margin-top:10px}.a{white-space:pre-wrap;margin:3px 0 0}.missing{color:#C43D27;font-style:italic}.m{white-space:nowrap}sup{font-size:.7em}.fr{display:inline-block;text-align:center;vertical-align:middle}.fr>span{display:block}.fr>span:first-child{border-bottom:1px solid}';
-  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + pdfHtml() + '<\/body><\/html>';
+    '.q{font:700 13px/1.45 Arial,sans-serif;margin-top:10px}.a{white-space:pre-wrap;margin:3px 0 0}.missing{color:#C43D27;font-style:italic}img{max-width:100%}.m{white-space:nowrap}sup{font-size:.7em}.fr{display:inline-block;text-align:center;vertical-align:middle}.fr>span{display:block}.fr>span:first-child{border-bottom:1px solid}';
+  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + (window.OBL && OBL.pdf ? OBL.pdf.sections({ parts: ['points'] }) : '') + pdfHtml() + '<\/body><\/html>';
   var win = window.open('', '_blank');
   if (!win) { $$('.print-note').forEach(function(n){ n.textContent = 'The PDF window was blocked. Allow pop-ups for this page and try again.'; n.classList.add('show'); }); return; }
   win.document.write(html); win.document.close();
@@ -2367,7 +2369,7 @@ pdfHtml = function(){
   var js = $$('textarea.jbox');
   if (js.length) {
     h += '<h2>Written answers</h2>';
-    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : '<div class="a missing">(no answer saved)</div>'); });
+    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : (window.OBL && OBL.pad && OBL.pad.has('w-' + OBL.boxKey(el))) ? '' : '<div class="a missing">(no answer saved)</div>') + (window.OBL && OBL.pad ? OBL.pad.html('w-' + OBL.boxKey(el)) : ''); });
   }
   return h;
 };
@@ -2379,5 +2381,12 @@ setTimeout(function(){ window.__tabReady = true; psetScore(); }, 0);
 
 </script>
 <script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1205010","tagged":"2026-12-23","frameworks":[{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson Math Standards"},{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"tx","state":"TX","label":"TEKS"}],"item":[{"fw":"fl","code":"MA.6.AR.3.3","role":"assess"},{"fw":"ar","code":"6.PR.4","role":"assess"},{"fw":"mo","code":"6.RP.A.3a","role":"assess"},{"fw":"al","code":"3","role":"assess"},{"fw":"mde","code":"6.RP.3","role":"assess"},{"fw":"tx","code":"111.26(b)(5)(A)","role":"assess"}],"blocks":{"what-is-a-part-to-part-ratio":{"hash":"46c64818a5bb","tags":[{"fw":"fl","code":"MA.6.AR.3.1","role":"teach"},{"fw":"al","code":"1","role":"teach"},{"fw":"ar","code":"6.PR.1","role":"teach"},{"fw":"mde","code":"6.RP.1","role":"teach"},{"fw":"mo","code":"6.RP.A.1","role":"teach"}]},"writing-part-to-part-ratios":{"hash":"985644a19efd","tags":[{"fw":"fl","code":"MA.6.AR.3.1","role":"teach"},{"fw":"al","code":"1","role":"teach"},{"fw":"ar","code":"6.PR.1","role":"teach"},{"fw":"mo","code":"6.RP.A.1","role":"teach"}]},"interpreting-part-to-part-ratios":{"hash":"b58e6c306c6d","tags":[{"fw":"fl","code":"MA.6.AR.3.1","role":"teach"},{"fw":"al","code":"1","role":"teach"},{"fw":"ar","code":"6.PR.1","role":"teach"},{"fw":"mde","code":"6.RP.1","role":"teach"},{"fw":"mo","code":"6.RP.A.1","role":"teach"}]},"example-1":{"hash":"4f3dda04f78d","tags":[{"fw":"fl","code":"MA.6.AR.3.1","role":"teach"},{"fw":"al","code":"1","role":"teach"},{"fw":"ar","code":"6.PR.1","role":"teach"},{"fw":"mde","code":"6.RP.1","role":"teach"},{"fw":"mo","code":"6.RP.A.1","role":"teach"}]},"example-2":{"hash":"33ad7500f29e","tags":[{"fw":"fl","code":"MA.6.AR.3.1","role":"practice"},{"fw":"al","code":"1","role":"practice"},{"fw":"ar","code":"6.PR.1","role":"practice"},{"fw":"mde","code":"6.RP.1","role":"practice"},{"fw":"mo","code":"6.RP.A.1","role":"practice"}]},"what-is-a-part-to-part-ratio-2":{"hash":"6b5f343bd73a","tags":[{"fw":"fl","code":"MA.6.AR.3.1","role":"teach"},{"fw":"al","code":"1","role":"teach"},{"fw":"ar","code":"6.PR.1","role":"teach"},{"fw":"mde","code":"6.RP.1","role":"teach"},{"fw":"mo","code":"6.RP.A.1","role":"teach"}]},"example-1-2":{"hash":"0ecc2e673369","tags":[{"fw":"fl","code":"MA.6.AR.3.3","role":"teach"},{"fw":"al","code":"3","role":"teach"},{"fw":"ar","code":"6.PR.4","role":"teach"},{"fw":"mde","code":"6.RP.3","role":"teach"},{"fw":"mo","code":"6.RP.A.3a","role":"teach"},{"fw":"tx","code":"111.26(b)(5)(A)","role":"teach"}]},"example-2-2":{"hash":"4b761b5447d0","tags":[{"fw":"fl","code":"MA.6.AR.3.3","role":"teach"},{"fw":"al","code":"3","role":"teach"},{"fw":"ar","code":"6.PR.4","role":"teach"},{"fw":"mde","code":"6.RP.3","role":"teach"},{"fw":"mo","code":"6.RP.A.3a","role":"teach"},{"fw":"tx","code":"111.26(b)(5)(A)","role":"teach"}]},"example-3":{"hash":"51951a21f919","tags":[{"fw":"fl","code":"MA.6.AR.3.3","role":"practice"},{"fw":"al","code":"3","role":"practice"},{"fw":"ar","code":"6.PR.4","role":"practice"},{"fw":"mde","code":"6.RP.3","role":"practice"},{"fw":"mo","code":"6.RP.A.3a","role":"practice"},{"fw":"tx","code":"111.26(b)(5)(A)","role":"practice"}]},"essential-questions":{"hash":"5b342ced7ca8","tags":[{"fw":"fl","code":"MA.6.AR.3.3","role":"assess"},{"fw":"ar","code":"6.PR.4","role":"assess"},{"fw":"mo","code":"6.RP.A.3a","role":"assess"},{"fw":"al","code":"3","role":"assess"},{"fw":"mde","code":"6.RP.3","role":"assess"},{"fw":"tx","code":"111.26(b)(5)(A)","role":"assess"},{"fw":"fl","code":"MA.6.AR.3.1","role":"assess"},{"fw":"al","code":"1","role":"assess"},{"fw":"ar","code":"6.PR.1","role":"assess"},{"fw":"mde","code":"6.RP.1","role":"assess"},{"fw":"mo","code":"6.RP.A.1","role":"assess"}]}}}</script>
+<script>/* answer boxes that are not lesson work (the Ask drawer) stay out of the progress count */document.querySelectorAll('textarea:not(.jbox)').forEach(function(t){ t.setAttribute('data-obl-skip', ''); });</script>
+<script type="application/json" id="obl-config">{"subject": "math", "lesson": "1205010-4-03a-part-to-part-ratio-tables", "title": "Lesson 4.03a Part-to-Part Ratio Tables", "grading": {"points": 10}, "pad": {"paper": "lined", "save": false, "selector": "textarea.jbox", "required": true}}</script>
+<!-- OBL:start -->
+<link rel="stylesheet" href="obl/obl.css">
+<script src="obl/obl.js"></script>
+<script src="obl/obl-pad.js"></script>
+<!-- OBL:end -->
 </body>
 </html>

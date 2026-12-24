@@ -879,14 +879,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   </div>
 </div></header>
 
-<div id="pageTop"></div>
-<nav class="tabs" aria-label="Lesson sections"><div class="wrap"><div class="tl" role="tablist">
-  <button class="tab hb-learn" data-tab="learn" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-learn"/></svg><span class="tx">Learn</span></button>
-  <button class="tab hb-ex" data-tab="ex" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-ex"/></svg><span class="tx">Examples</span></button>
-  <button class="tab hb-try" data-tab="try" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-try"/></svg><span class="tx">Try It</span></button>
-</div></div></nav>
-
-<main class="wrap">
+<div class="wrap ra-top">
 <div id="optima-read-aloud">
 <style>
     #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
@@ -1086,7 +1079,16 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
 })();
 </script>
 </div>
+</div>
 
+<div id="pageTop"></div>
+<nav class="tabs" aria-label="Lesson sections"><div class="wrap"><div class="tl" role="tablist">
+  <button class="tab hb-learn" data-tab="learn" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-learn"/></svg><span class="tx">Learn</span></button>
+  <button class="tab hb-ex" data-tab="ex" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-ex"/></svg><span class="tx">Examples</span></button>
+  <button class="tab hb-try" data-tab="try" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-try"/></svg><span class="tx">Try It</span></button>
+</div></div></nav>
+
+<main class="wrap">
 <!-- ═════════ LEARN ═════════ -->
 <section class="panel hb-learn" id="tab-learn" role="tabpanel">
   <div class="habit hb-learn"><svg class="hi" aria-hidden="true"><use href="#hb-learn"/></svg><div><span class="hk">Learn</span><h2>Opposites and Zero</h2></div></div>
@@ -1284,7 +1286,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   <div class="ex" id="l101c-x2">
     <div class="ex-h"><h4 class="label">Real-World Example</h4></div>
     <div class="ex-q"><p><b>Finances:</b> Depositing $20 (adding 20) is better than owing $15 (subtracting 15).</p></div>
-    <div class="ex-try"><span class="label">Your turn</span>
+    <div class="ex-try" data-obl-part="Your turn: Which comparison shows depositing $20 and owing $15?" data-obl-key="l101c-x2-try" data-obl-done="click"><span class="label">Your turn</span>
 <div class="mcq" data-qid="l101c-x2-try"><p class="stem">Which comparison shows depositing $20 and owing $15?</p><div class="opts row">
       <button class="opt" data-fb="Owing money is to the left of zero. Which side of the number line holds the greater values?">&minus;15 &gt; 20</button>
       <button class="opt" data-fb="Owing $15 is subtracting 15. Which sign shows that?">20 &gt; 15</button>
@@ -1302,7 +1304,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   <div class="ex" id="l101c-x3">
     <div class="ex-h"><h4 class="label">Real-World Example</h4></div>
     <div class="ex-q"><p>Elevation: Imagine you're on a mountain expedition. At one point, you climb to an elevation of +500 meters above sea level. Later, you explore a deep cave that descends to -500 meters below sea level.</p></div>
-    <div class="ex-try"><span class="label">Your turn</span>
+    <div class="ex-try" data-obl-part="Your turn: Which comparison shows the climb and the cave?" data-obl-key="l101c-x3-try" data-obl-done="click"><span class="label">Your turn</span>
 <div class="mcq" data-qid="l101c-x3-try"><p class="stem">Which comparison shows the climb and the cave?</p><div class="opts row">
       <button class="opt" data-ok="1" data-fb="Right. Above sea level is the higher elevation, even though both are the same distance from sea level.">500 &gt; &minus;500</button>
       <button class="opt" data-fb="Opposites are the same distance from zero, but they are not the same value. Which elevation is higher?">500 = &minus;500</button>
@@ -1324,7 +1326,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   <div class="ex" id="l101c-x4">
     <div class="ex-h"><h4 class="label">Practice Problem 1: Representing Opposites</h4></div>
     <div class="ex-q"><p>Represent +5 and -5 on a number line.</p></div>
-    <div class="ex-try"><span class="label">Your turn</span>
+    <div class="ex-try" data-obl-part="Your turn: Where do +5 and −5 belong on a number line?" data-obl-key="l101c-x4-try" data-obl-done="click"><span class="label">Your turn</span>
 <div class="mcq" data-qid="l101c-x4-try"><p class="stem">Where do +5 and &minus;5 belong on a number line?</p><div class="opts">
       <button class="opt" data-fb="The two numbers have different signs, so they cannot share one side of zero.">Both are five units to the right of zero</button>
       <button class="opt" data-ok="1" data-fb="Right. Opposites are the same distance from zero, in opposite directions.">+5 is five units to the right of zero, and &minus;5 is five units to the left of zero</button>
@@ -1354,7 +1356,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   <div class="ex" id="l101c-x6">
     <div class="ex-h"><h4 class="label">Example 2</h4></div>
     <div class="ex-q"><p>Sophia is monitoring the water level in a reservoir. During a heavy rainstorm, the water level rises by 15 feet. The following week, during a drought, the water level drops by 15 feet.</p><p><b>Question:</b> What does zero represent in this context?</p></div>
-    <div class="ex-try"><span class="label">Your turn</span>
+    <div class="ex-try" data-obl-part="Your turn: Choices:" data-obl-key="l101c-x6-try" data-obl-done="click"><span class="label">Your turn</span>
 <div class="mcq" data-qid="l101c-x6-try"><p class="stem">Choices:</p><div class="opts">
       <button class="opt" data-fb="The rise is measured up from zero. Where was the water before it rose?">a) The highest water level recorded</button>
       <button class="opt" data-fb="The drop is measured down from zero. Where was the water before anything changed?">b) The lowest water level recorded</button>
@@ -1371,7 +1373,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   <div class="ex" id="l101c-x7">
     <div class="ex-h"><h4 class="label">Practice Problem 3: Comparing Quantities</h4></div>
     <div class="ex-q"><p>Compare +6 and -4 using a number line.</p></div>
-    <div class="ex-try"><span class="label">Your turn</span>
+    <div class="ex-try" data-obl-part="Your turn: Which statement compares +6 and −4 correctly?" data-obl-key="l101c-x7-try" data-obl-done="click"><span class="label">Your turn</span>
 <div class="mcq" data-qid="l101c-x7-try"><p class="stem">Which statement compares +6 and &minus;4 correctly?</p><div class="opts">
       <button class="opt" data-fb="Find &minus;4 on the number line. Which side of zero is it on, and what does that tell you?">&minus;4 is greater than +6</button>
       <button class="opt" data-ok="1" data-fb="Right. One number is to the right of zero and the other is to the left of zero.">+6 is greater than &minus;4</button>
@@ -1394,7 +1396,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   <div class="ex" id="l101c-x8">
     <div class="ex-h"><h4 class="label">Practice Problem 3: Comparing Quantities</h4></div>
     <div class="ex-q"><p>Compare spending $30 (subtracting 30) and depositing $15 (adding 15).</p></div>
-    <div class="ex-try"><span class="label">Your turn</span>
+    <div class="ex-try" data-obl-part="Your turn: Which comparison shows spending $30 and depositing $15?" data-obl-key="l101c-x8-try" data-obl-done="click"><span class="label">Your turn</span>
 <div class="mcq" data-qid="l101c-x8-try"><p class="stem">Which comparison shows spending $30 and depositing $15?</p><div class="opts row">
       <button class="opt" data-fb="Spending is subtracting. Which sign shows spending 30?">30 &gt; 15</button>
       <button class="opt" data-ok="1" data-fb="Right. The deposit is to the right of zero and the spending is to the left of zero.">15 &gt; &minus;30</button>
@@ -1813,7 +1815,7 @@ function pdfHtml(){
   var js = $$('textarea.jbox');
   if (js.length) {
     h += '<h2>Written answers</h2>';
-    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : '<div class="a missing">(no answer saved)</div>'); });
+    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : (window.OBL && OBL.pad && OBL.pad.has('w-' + OBL.boxKey(el))) ? '' : '<div class="a missing">(no answer saved)</div>') + (window.OBL && OBL.pad ? OBL.pad.html('w-' + OBL.boxKey(el)) : ''); });
   }
   var ck = $$('.pset .checks li');
   if (ck.length) { h += '<h2>Checklist</h2>'; ck.forEach(function(li){ h += '<div class="a">' + (li.classList.contains('on') ? '☑ ' : '☐ ') + esc(li.textContent.replace(/^✓/, '').trim()) + '</div>'; }); }
@@ -1828,8 +1830,8 @@ function openPrint(){
     '.sc{font:700 12.5px/1.4 Arial,sans-serif;margin:0 0 18px}h2{font:700 11px/1.3 Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#C43D27;margin:22px 0 6px;padding-top:10px;border-top:2px solid #0E1C42}' +
     'table.ps{border-collapse:collapse;width:100%;font-size:13.5px}table.ps th{font:700 10.5px/1.3 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-align:left;color:#65707C;border-bottom:1px solid #C3CED9;padding:4px 8px 4px 0}' +
     'table.ps td{vertical-align:top;border-bottom:1px solid #E2EAF3;padding:6px 8px 6px 0}table.ps td:last-child{white-space:nowrap;font:12px Arial,sans-serif}' +
-    '.q{font:700 13px/1.45 Arial,sans-serif;margin-top:10px}.a{white-space:pre-wrap;margin:3px 0 0}.missing{color:#C43D27;font-style:italic}.m{white-space:nowrap}sup{font-size:.7em}.fr{display:inline-block;text-align:center;vertical-align:middle}.fr>span{display:block}.fr>span:first-child{border-bottom:1px solid}';
-  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + pdfHtml() + '<\/body><\/html>';
+    '.q{font:700 13px/1.45 Arial,sans-serif;margin-top:10px}.a{white-space:pre-wrap;margin:3px 0 0}.missing{color:#C43D27;font-style:italic}img{max-width:100%}.m{white-space:nowrap}sup{font-size:.7em}.fr{display:inline-block;text-align:center;vertical-align:middle}.fr>span{display:block}.fr>span:first-child{border-bottom:1px solid}';
+  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + (window.OBL && OBL.pdf ? OBL.pdf.sections({ parts: ['points'] }) : '') + pdfHtml() + '<\/body><\/html>';
   var win = window.open('', '_blank');
   if (!win) { $$('.print-note').forEach(function(n){ n.textContent = 'The PDF window was blocked. Allow pop-ups for this page and try again.'; n.classList.add('show'); }); return; }
   win.document.write(html); win.document.close();
@@ -2546,7 +2548,7 @@ pdfHtml = function(){
   var js = $$('textarea.jbox');
   if (js.length) {
     h += '<h2>Written answers</h2>';
-    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : '<div class="a missing">(no answer saved)</div>'); });
+    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : (window.OBL && OBL.pad && OBL.pad.has('w-' + OBL.boxKey(el))) ? '' : '<div class="a missing">(no answer saved)</div>') + (window.OBL && OBL.pad ? OBL.pad.html('w-' + OBL.boxKey(el)) : ''); });
   }
   return h;
 };
@@ -2558,5 +2560,12 @@ setTimeout(function(){ window.__tabReady = true; psetScore(); }, 0);
 
 </script>
 <script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1205010","tagged":"2026-12-23","frameworks":[{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson Math Standards"},{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"tx","state":"TX","label":"TEKS"}],"item":[{"fw":"fl","code":"MA.6.NSO.1.2","role":"assess"},{"fw":"al","code":"13","role":"assess"},{"fw":"ar","code":"6.NCC.3","role":"assess"},{"fw":"mde","code":"6.NS.7","role":"assess"},{"fw":"mo","code":"6.NS.C.6b","role":"assess"},{"fw":"tx","code":"111.26(b)(2)(C)","role":"assess"},{"fw":"al","code":"10b","role":"assess"},{"fw":"ar","code":"6.NCC.1","role":"assess"},{"fw":"mde","code":"6.NS.5","role":"assess"}],"blocks":{"what-does-opposite-mean":{"hash":"f70ad3a71b9a","tags":[{"fw":"fl","code":"MA.6.NSO.1.2","role":"teach"},{"fw":"al","code":"9","role":"teach"},{"fw":"mde","code":"6.NS.5","role":"teach"},{"fw":"mo","code":"6.NS.C.5","role":"teach"}]},"representing-opposites-on-a-number-line":{"hash":"81e4ddfd142f","tags":[{"fw":"al","code":"10a","role":"teach"},{"fw":"mde","code":"6.NS.6","role":"teach"},{"fw":"mo","code":"6.NS.C.6c","role":"teach"}]},"real-world-significance-of-zero":{"hash":"96cbcc9f5b72","tags":[{"fw":"fl","code":"MA.6.NSO.1.2","role":"teach"},{"fw":"al","code":"10b","role":"teach"},{"fw":"ar","code":"6.NCC.1","role":"teach"},{"fw":"mde","code":"6.NS.5","role":"teach"}]},"comparing-opposite-quantities":{"hash":"b5285429a60b","tags":[{"fw":"fl","code":"MA.6.NSO.1.2","role":"teach"},{"fw":"al","code":"13","role":"teach"},{"fw":"ar","code":"6.NCC.3","role":"teach"},{"fw":"mde","code":"6.NS.7","role":"teach"},{"fw":"mo","code":"6.NS.C.6b","role":"teach"},{"fw":"tx","code":"111.26(b)(2)(C)","role":"teach"}]},"real-world-example":{"hash":"f16df8d8b1ea","tags":[{"fw":"fl","code":"MA.6.NSO.1.2","role":"practice"},{"fw":"al","code":"13","role":"practice"},{"fw":"ar","code":"6.NCC.3","role":"practice"},{"fw":"mde","code":"6.NS.7","role":"practice"},{"fw":"mo","code":"6.NS.C.6b","role":"practice"},{"fw":"tx","code":"111.26(b)(2)(C)","role":"practice"}]},"real-world-example-2":{"hash":"2e837e79459b","tags":[{"fw":"fl","code":"MA.6.NSO.1.2","role":"practice"},{"fw":"al","code":"13","role":"practice"},{"fw":"ar","code":"6.NCC.3","role":"practice"},{"fw":"mde","code":"6.NS.7","role":"practice"},{"fw":"mo","code":"6.NS.C.6b","role":"practice"},{"fw":"tx","code":"111.26(b)(2)(C)","role":"practice"},{"fw":"al","code":"10b","role":"teach"},{"fw":"ar","code":"6.NCC.1","role":"teach"},{"fw":"mde","code":"6.NS.5","role":"teach"}]},"practice-problems":{"hash":"7c88032cdbd5","tags":[{"fw":"al","code":"10","role":"practice"},{"fw":"ar","code":"6.NCC.2","role":"practice"},{"fw":"mde","code":"6.NS.6","role":"practice"},{"fw":"mo","code":"6.NS.C.6a","role":"practice"},{"fw":"tx","code":"111.26(b)(2)(C)","role":"practice"}]},"practice-problem-2-significance-of-zero":{"hash":"ffa9075f27aa","tags":[{"fw":"fl","code":"MA.6.NSO.1.2","role":"teach"},{"fw":"al","code":"10b","role":"teach"},{"fw":"ar","code":"6.NCC.1","role":"teach"},{"fw":"mde","code":"6.NS.5","role":"teach"}]},"example-2":{"hash":"bfe257828806","tags":[{"fw":"fl","code":"MA.6.NSO.1.2","role":"practice"},{"fw":"al","code":"10b","role":"practice"},{"fw":"ar","code":"6.NCC.1","role":"practice"},{"fw":"mde","code":"6.NS.5","role":"practice"}]},"practice-problem-3-comparing-quantities":{"hash":"498bf40cd325","tags":[{"fw":"fl","code":"MA.6.NSO.1.2","role":"practice"},{"fw":"al","code":"13","role":"practice"},{"fw":"ar","code":"6.NCC.3","role":"practice"},{"fw":"mde","code":"6.NS.7","role":"practice"},{"fw":"mo","code":"6.NS.C.6b","role":"practice"},{"fw":"tx","code":"111.26(b)(2)(C)","role":"practice"}]},"practice-problem-3-comparing-quantities-2":{"hash":"102c2d0f90d9","tags":[{"fw":"fl","code":"MA.6.NSO.1.2","role":"practice"},{"fw":"al","code":"13","role":"practice"},{"fw":"ar","code":"6.NCC.3","role":"practice"},{"fw":"mde","code":"6.NS.7","role":"practice"},{"fw":"mo","code":"6.NS.C.6b","role":"practice"}]},"essential-questions":{"hash":"56be3afb0f31","tags":[{"fw":"fl","code":"MA.6.NSO.1.2","role":"assess"},{"fw":"al","code":"13","role":"assess"},{"fw":"ar","code":"6.NCC.3","role":"assess"},{"fw":"mde","code":"6.NS.7","role":"assess"},{"fw":"mo","code":"6.NS.C.6b","role":"assess"},{"fw":"tx","code":"111.26(b)(2)(C)","role":"assess"},{"fw":"al","code":"10b","role":"assess"},{"fw":"ar","code":"6.NCC.1","role":"assess"},{"fw":"mde","code":"6.NS.5","role":"assess"}]}}}</script>
+<script>/* answer boxes that are not lesson work (the Ask drawer) stay out of the progress count */document.querySelectorAll('textarea:not(.jbox)').forEach(function(t){ t.setAttribute('data-obl-skip', ''); });</script>
+<script type="application/json" id="obl-config">{"subject": "math", "lesson": "1205010-1-01c-comparing-opposite-quantities-the-meaning-of-zero", "title": "Lesson 1.01c Comparing Opposite Quantities & The Meaning of Zero", "grading": {"points": 10}, "pad": {"paper": "lined", "save": false, "selector": "textarea.jbox", "required": true}}</script>
+<!-- OBL:start -->
+<link rel="stylesheet" href="obl/obl.css">
+<script src="obl/obl.js"></script>
+<script src="obl/obl-pad.js"></script>
+<!-- OBL:end -->
 </body>
 </html>

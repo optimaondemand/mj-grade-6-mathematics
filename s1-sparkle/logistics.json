@@ -1,0 +1,476 @@
+{
+ "schema": "optima-build-logistics/1",
+ "course": {
+  "code": "1205010",
+  "title": "M/J Grade 6 Mathematics",
+  "subject": "math"
+ },
+ "grading": {
+  "points": 10
+ },
+ "pad": {
+  "paper": "lined",
+  "save": false
+ },
+ "shared": "obl",
+ "lessons": [
+  {
+   "page": "1-01a-defining-identifying-rational-numbers.html",
+   "week": 1,
+   "lesson": 1,
+   "title": "Lesson 1.01a Defining & Identifying Rational Numbers",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "1-01b-concept-of-opposite-and-representing-opposite-quantities.html",
+   "week": 1,
+   "lesson": 2,
+   "title": "Lesson 1.01b Concept of Opposite and Representing Opposite Quantities",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "1-01c-comparing-opposite-quantities-the-meaning-of-zero.html",
+   "week": 1,
+   "lesson": 3,
+   "title": "Lesson 1.01c Comparing Opposite Quantities & The Meaning of Zero",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "1-02a-plotting-rational-numbers.html",
+   "week": 1,
+   "lesson": 4,
+   "title": "Lesson 1.02a Plotting Rational Numbers",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "1-02b-comparing-and-ordering-rational-numbers.html",
+   "week": 1,
+   "lesson": 5,
+   "title": "Lesson 1.02b Comparing and Ordering Rational Numbers",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "1-03a-defining-finding-absolute-values.html",
+   "week": 2,
+   "lesson": 1,
+   "title": "Lesson 1.03a Defining & Finding Absolute Values",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "1-03b-compare-absolute-value-numbers.html",
+   "week": 2,
+   "lesson": 2,
+   "title": "Lesson 1.03b Compare Absolute Value Numbers",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "1-03c-solve-problems-with-absolute-values.html",
+   "week": 2,
+   "lesson": 3,
+   "title": "Lesson 1.03c Solve Problems with Absolute Values",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "2-01a-multiplying-decimals.html",
+   "week": 3,
+   "lesson": 1,
+   "title": "Lesson 2.01a Multiplying Decimals",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "2-01b-dividing-decimals.html",
+   "week": 3,
+   "lesson": 2,
+   "title": "Lesson 2.01b Dividing Decimals",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "2-02a-multiplying-fractions.html",
+   "week": 3,
+   "lesson": 3,
+   "title": "Lesson 2.02a Multiplying Fractions",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "2-02b-dividing-fractions.html",
+   "week": 3,
+   "lesson": 4,
+   "title": "Lesson 2.02b Dividing Fractions",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "2-03a-solving-problems-using-the-four-operations-on-decimals.html",
+   "week": 4,
+   "lesson": 1,
+   "title": "Lesson 2.03a Solving Problems using the Four Operations on Decimals",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "2-03b-solving-problems-using-the-four-operations-on-fractions.html",
+   "week": 4,
+   "lesson": 2,
+   "title": "Lesson 2.03b Solving Problems using the Four Operations on Fractions",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "2-04a-relating-three-decimals.html",
+   "week": 4,
+   "lesson": 3,
+   "title": "Lesson 2.04a Relating Three Decimals",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "2-04b-relating-three-fractions.html",
+   "week": 4,
+   "lesson": 4,
+   "title": "Lesson 2.04b Relating Three Fractions",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "3-01a-evaluating-numerical-expressions-with-exponents.html",
+   "week": 5,
+   "lesson": 1,
+   "title": "Lesson 3.01a Evaluating Numerical Expressions with Exponents",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "3-01b-prime-factorization-of-a-composite-number.html",
+   "week": 5,
+   "lesson": 2,
+   "title": "Lesson 3.01b Prime Factorization of a Composite Number",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "3-02a-greatest-common-factors.html",
+   "week": 5,
+   "lesson": 3,
+   "title": "Lesson 3.02a Greatest Common Factors",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "3-02b-least-common-multiple.html",
+   "week": 6,
+   "lesson": 1,
+   "title": "Lesson 3.02b Least Common Multiple",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "3-03a-distributive-property.html",
+   "week": 6,
+   "lesson": 2,
+   "title": "Lesson 3.03a Distributive Property",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "3-03b-rewrite-the-sum-of-two-whole-numbers-with-a-common-factor.html",
+   "week": 6,
+   "lesson": 3,
+   "title": "Lesson 3.03b Rewrite the Sum of Two Whole Numbers with a Common Factor",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "4-01a-converting-between-fractions-and-decimals.html",
+   "week": 7,
+   "lesson": 1,
+   "title": "Lesson 4.01a Converting Between Fractions and Decimals",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "4-01b-converting-between-fractions-decimals-and-percents.html",
+   "week": 7,
+   "lesson": 2,
+   "title": "Lesson 4.01b Converting Between Fractions, Decimals, and Percents",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "4-02a-defining-writing-and-interpreting-ratios.html",
+   "week": 7,
+   "lesson": 3,
+   "title": "Lesson 4.02a Defining, Writing, and Interpreting Ratios",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "4-02b-defining-writing-and-interpreting-rates.html",
+   "week": 7,
+   "lesson": 4,
+   "title": "Lesson 4.02b Defining, Writing, and Interpreting Rates",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "4-02c-defining-writing-and-interpreting-unit-rates.html",
+   "week": 8,
+   "lesson": 1,
+   "title": "Lesson 4.02c Defining, Writing, and Interpreting Unit Rates",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "4-03a-part-to-part-ratio-tables.html",
+   "week": 8,
+   "lesson": 2,
+   "title": "Lesson 4.03a Part-to-Part Ratio Tables",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "4-03b-part-to-part-to-whole-ratio-tables.html",
+   "week": 8,
+   "lesson": 3,
+   "title": "Lesson 4.03b Part-to-Part-to-Whole Ratio Tables",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "4-04a-solving-problems-involving-percentages.html",
+   "week": 8,
+   "lesson": 4,
+   "title": "Lesson 4.04a Solving Problems Involving Percentages",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "4-05a-solving-problems-involving-comparisons-mixtures-and-time.html",
+   "week": 9,
+   "lesson": 1,
+   "title": "Lesson 4.05a Solving Problems Involving Comparisons, Mixtures, and Time",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "4-05b-customary-conversions.html",
+   "week": 9,
+   "lesson": 2,
+   "title": "Lesson 4.05b Customary Conversions",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "4-05c-metric-conversions.html",
+   "week": 9,
+   "lesson": 3,
+   "title": "Lesson 4.05c Metric Conversions",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "5-01a-integers-in-the-real-world.html",
+   "week": 10,
+   "lesson": 1,
+   "title": "Lesson 5.01a Integers in the Real World",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "5-01b-adding-integers.html",
+   "week": 10,
+   "lesson": 2,
+   "title": "Lesson 5.01b Adding Integers",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "5-01c-subtracting-integers.html",
+   "week": 10,
+   "lesson": 3,
+   "title": "Lesson 5.01c Subtracting Integers",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "5-02a-multiplying-integers.html",
+   "week": 10,
+   "lesson": 4,
+   "title": "Lesson 5.02a Multiplying Integers",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "5-02b-dividing-integers.html",
+   "week": 11,
+   "lesson": 1,
+   "title": "Lesson 5.02b Dividing Integers",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "5-03a-evaluating-algebraic-expressions-using-substitution-and-order-of-operations.html",
+   "week": 11,
+   "lesson": 2,
+   "title": "Lesson 5.03a Evaluating Algebraic Expressions using Substitution and Order of Operations",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  }
+ ],
+ "immersive": [
+  {
+   "week": 1,
+   "where": "1-01c-comparing-opposite-quantities-the-meaning-of-zero.html",
+   "what": "Build it in VR (optional VR build task from the original course)",
+   "source": "original coursework"
+  },
+  {
+   "week": 2,
+   "where": "1-03a-defining-finding-absolute-values.html",
+   "what": "Build it in VR (optional VR build task from the original course)",
+   "source": "original coursework"
+  },
+  {
+   "week": 3,
+   "where": "2-01a-multiplying-decimals.html",
+   "what": "Build it in VR (optional VR build task from the original course)",
+   "source": "original coursework"
+  },
+  {
+   "week": 4,
+   "where": "2-03a-solving-problems-using-the-four-operations-on-decimals.html",
+   "what": "Build it in VR (optional VR build task from the original course)",
+   "source": "original coursework"
+  },
+  {
+   "week": 5,
+   "where": "3-01a-evaluating-numerical-expressions-with-exponents.html",
+   "what": "Build it in VR (optional VR build task from the original course)",
+   "source": "original coursework"
+  },
+  {
+   "week": 6,
+   "where": "3-02b-least-common-multiple.html",
+   "what": "Build it in VR (optional VR build task from the original course)",
+   "source": "original coursework"
+  },
+  {
+   "week": 7,
+   "where": "4-01a-converting-between-fractions-and-decimals.html",
+   "what": "Build it in VR (optional VR build task from the original course)",
+   "source": "original coursework"
+  },
+  {
+   "week": 8,
+   "where": "4-02c-defining-writing-and-interpreting-unit-rates.html",
+   "what": "Build it in VR (optional VR build task from the original course)",
+   "source": "original coursework"
+  },
+  {
+   "week": 9,
+   "where": "4-05a-solving-problems-involving-comparisons-mixtures-and-time.html",
+   "what": "Build it in VR (optional VR build task from the original course)",
+   "source": "original coursework"
+  },
+  {
+   "week": 10,
+   "where": "5-01a-integers-in-the-real-world.html",
+   "what": "Build it in VR (optional VR build task from the original course)",
+   "source": "original coursework"
+  },
+  {
+   "week": 11,
+   "where": "5-02b-dividing-integers.html",
+   "what": "Build it in VR (optional VR build task from the original course)",
+   "source": "original coursework"
+  }
+ ]
+}

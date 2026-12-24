@@ -870,14 +870,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   </div>
 </div></header>
 
-<div id="pageTop"></div>
-<nav class="tabs" aria-label="Lesson sections"><div class="wrap"><div class="tl" role="tablist">
-  <button class="tab hb-learn" data-tab="learn" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-learn"/></svg><span class="tx">Learn</span></button>
-  <button class="tab hb-ex" data-tab="ex" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-ex"/></svg><span class="tx">Examples</span></button>
-  <button class="tab hb-try" data-tab="try" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-try"/></svg><span class="tx">Try It</span></button>
-</div></div></nav>
-
-<main class="wrap">
+<div class="wrap ra-top">
 <div id="optima-read-aloud">
 <style>
     #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
@@ -1077,7 +1070,16 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
 })();
 </script>
 </div>
+</div>
 
+<div id="pageTop"></div>
+<nav class="tabs" aria-label="Lesson sections"><div class="wrap"><div class="tl" role="tablist">
+  <button class="tab hb-learn" data-tab="learn" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-learn"/></svg><span class="tx">Learn</span></button>
+  <button class="tab hb-ex" data-tab="ex" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-ex"/></svg><span class="tx">Examples</span></button>
+  <button class="tab hb-try" data-tab="try" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-try"/></svg><span class="tx">Try It</span></button>
+</div></div></nav>
+
+<main class="wrap">
 <section class="panel hb-learn" id="tab-learn" role="tabpanel">
   <div class="habit hb-learn"><svg class="hi" aria-hidden="true"><use href="#hb-learn"/></svg><div><span class="hk">Learn</span><h2>Two Forms, One Number</h2></div></div>
 
@@ -1191,7 +1193,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   <div class="ex" id="l401a-x2">
     <div class="ex-h"><h4 class="label">Example 2</h4></div>
     <div class="ex-q"><p>Convert the fraction <span class="m"><span class="fr"><span>21</span><span>8</span></span></span>.</p></div>
-    <div class="ex-try"><span class="label">Your turn</span>
+    <div class="ex-try" data-obl-part="Your turn: What is 21 8 as a decimal?" data-obl-key="l401a-x2-try" data-obl-done="click"><span class="label">Your turn</span>
 <div class="mcq" data-qid="l401a-x2-try"><p class="stem">What is <span class="m"><span class="fr"><span>21</span><span>8</span></span></span> as a decimal?</p><div class="opts row">
       <button class="opt" data-fb="8 goes into 21 two times, but the remainder is not the decimal part. Add a decimal and a 0, and keep dividing.">2.58</button>
       <button class="opt" data-fb="This fraction is greater than one, so it needs a number 1 or more to the left of the decimal. Check which number you divided by.">0.381</button>
@@ -1218,7 +1220,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   <div class="ex" id="l401a-x3">
     <div class="ex-h"><h4 class="label">Example 3</h4></div>
     <div class="ex-q"><p>Convert the mixed number <span class="m">7<span class="fr"><span>9</span><span>20</span></span></span> to a decimal.</p></div>
-    <div class="ex-try"><span class="label">Your turn</span>
+    <div class="ex-try" data-obl-part="Your turn: What is 7 9 20 as a decimal?" data-obl-key="l401a-x3-try" data-obl-done="click"><span class="label">Your turn</span>
 <div class="mcq" data-qid="l401a-x3-try"><p class="stem">What is <span class="m">7<span class="fr"><span>9</span><span>20</span></span></span> as a decimal?</p><div class="opts row">
       <button class="opt" data-ok="1" data-fb="Right. The whole number 7 goes to the left of the decimal, and 9 divided by 20 gives the digits to the right.">7.45</button>
       <button class="opt" data-fb="The fractional part has to be divided. Use long division to divide 20 into 9.">7.9</button>
@@ -1250,7 +1252,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   <div class="ex" id="l401a-x4">
     <div class="ex-h"><h4 class="label">Example 4</h4></div>
     <div class="ex-q"><p>Convert the decimal 0.58 to a fraction.</p></div>
-    <div class="ex-try"><span class="label">Your turn</span>
+    <div class="ex-try" data-obl-part="Your turn: Which fraction is equal to 0.58?" data-obl-key="l401a-x4-try" data-obl-done="click"><span class="label">Your turn</span>
 <div class="mcq" data-qid="l401a-x4-try"><p class="stem">Which fraction is equal to 0.58?</p><div class="opts row">
       <button class="opt" data-fb="Count the places to the right of the decimal. The last number is not in the tenths place."><span class="m"><span class="fr"><span>58</span><span>10</span></span></span></button>
       <button class="opt" data-ok="1" data-fb="Right. The last number is in the hundredths place, so the number without the decimal goes over 100."><span class="m"><span class="fr"><span>58</span><span>100</span></span></span></button>
@@ -1268,7 +1270,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   <div class="ex" id="l401a-x5">
     <div class="ex-h"><h4 class="label">Example 5</h4></div>
     <div class="ex-q"><p>Convert the decimal 3.42 to a fraction.</p></div>
-    <div class="ex-try"><span class="label">Your turn</span>
+    <div class="ex-try" data-obl-part="Your turn: Which fraction is equal to 3.42?" data-obl-key="l401a-x5-try" data-obl-done="click"><span class="label">Your turn</span>
 <div class="mcq" data-qid="l401a-x5-try"><p class="stem">Which fraction is equal to 3.42?</p><div class="opts row">
       <button class="opt" data-fb="Look at the last place in the decimal part. It is not the tenths place."><span class="m"><span class="fr"><span>342</span><span>10</span></span></span></button>
       <button class="opt" data-fb="The denominator is 1 followed by as many zeros as there are decimal places. Count the places again."><span class="m"><span class="fr"><span>342</span><span>1000</span></span></span></button>
@@ -1285,7 +1287,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   <div class="ex" id="l401a-x6">
     <div class="ex-h"><h4 class="label">Example 6</h4></div>
     <div class="ex-q"><p>Convert the decimal 11.64 to a fraction.</p></div>
-    <div class="ex-try"><span class="label">Your turn</span>
+    <div class="ex-try" data-obl-part="Your turn: Which mixed number is equal to 11.64?" data-obl-key="l401a-x6-try" data-obl-done="click"><span class="label">Your turn</span>
 <div class="mcq" data-qid="l401a-x6-try"><p class="stem">Which mixed number is equal to 11.64?</p><div class="opts row">
       <button class="opt" data-fb="When you divide out a common factor, the numerator and the denominator must be divided by the same number."><span class="m">11<span class="fr"><span>16</span><span>50</span></span></span></button>
       <button class="opt" data-ok="1" data-fb="Right. The decimal part 64 goes over 100, and dividing both numbers by 4 reduces the fraction."><span class="m">11<span class="fr"><span>16</span><span>25</span></span></span></button>
@@ -1681,7 +1683,7 @@ function pdfHtml(){
   var js = $$('textarea.jbox');
   if (js.length) {
     h += '<h2>Written answers</h2>';
-    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : '<div class="a missing">(no answer saved)</div>'); });
+    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : (window.OBL && OBL.pad && OBL.pad.has('w-' + OBL.boxKey(el))) ? '' : '<div class="a missing">(no answer saved)</div>') + (window.OBL && OBL.pad ? OBL.pad.html('w-' + OBL.boxKey(el)) : ''); });
   }
   var ck = $$('.pset .checks li');
   if (ck.length) { h += '<h2>Checklist</h2>'; ck.forEach(function(li){ h += '<div class="a">' + (li.classList.contains('on') ? '☑ ' : '☐ ') + esc(li.textContent.replace(/^✓/, '').trim()) + '</div>'; }); }
@@ -1696,8 +1698,8 @@ function openPrint(){
     '.sc{font:700 12.5px/1.4 Arial,sans-serif;margin:0 0 18px}h2{font:700 11px/1.3 Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#C43D27;margin:22px 0 6px;padding-top:10px;border-top:2px solid #0E1C42}' +
     'table.ps{border-collapse:collapse;width:100%;font-size:13.5px}table.ps th{font:700 10.5px/1.3 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-align:left;color:#65707C;border-bottom:1px solid #C3CED9;padding:4px 8px 4px 0}' +
     'table.ps td{vertical-align:top;border-bottom:1px solid #E2EAF3;padding:6px 8px 6px 0}table.ps td:last-child{white-space:nowrap;font:12px Arial,sans-serif}' +
-    '.q{font:700 13px/1.45 Arial,sans-serif;margin-top:10px}.a{white-space:pre-wrap;margin:3px 0 0}.missing{color:#C43D27;font-style:italic}.m{white-space:nowrap}sup{font-size:.7em}.fr{display:inline-block;text-align:center;vertical-align:middle}.fr>span{display:block}.fr>span:first-child{border-bottom:1px solid}';
-  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + pdfHtml() + '<\/body><\/html>';
+    '.q{font:700 13px/1.45 Arial,sans-serif;margin-top:10px}.a{white-space:pre-wrap;margin:3px 0 0}.missing{color:#C43D27;font-style:italic}img{max-width:100%}.m{white-space:nowrap}sup{font-size:.7em}.fr{display:inline-block;text-align:center;vertical-align:middle}.fr>span{display:block}.fr>span:first-child{border-bottom:1px solid}';
+  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + (window.OBL && OBL.pdf ? OBL.pdf.sections({ parts: ['points'] }) : '') + pdfHtml() + '<\/body><\/html>';
   var win = window.open('', '_blank');
   if (!win) { $$('.print-note').forEach(function(n){ n.textContent = 'The PDF window was blocked. Allow pop-ups for this page and try again.'; n.classList.add('show'); }); return; }
   win.document.write(html); win.document.close();
@@ -2414,7 +2416,7 @@ pdfHtml = function(){
   var js = $$('textarea.jbox');
   if (js.length) {
     h += '<h2>Written answers</h2>';
-    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : '<div class="a missing">(no answer saved)</div>'); });
+    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : (window.OBL && OBL.pad && OBL.pad.has('w-' + OBL.boxKey(el))) ? '' : '<div class="a missing">(no answer saved)</div>') + (window.OBL && OBL.pad ? OBL.pad.html('w-' + OBL.boxKey(el)) : ''); });
   }
   return h;
 };
@@ -2426,5 +2428,12 @@ setTimeout(function(){ window.__tabReady = true; psetScore(); }, 0);
 
 </script>
 <script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1205010","tagged":"2026-12-23","frameworks":[{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson Math Standards"},{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"tx","state":"TX","label":"TEKS"}],"item":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"assess"},{"fw":"ar","code":"6.NCC.5","role":"assess"},{"fw":"mo","code":"6.NS.C.8","role":"assess"},{"fw":"tx","code":"111.26(b)(4)(G)","role":"assess"}],"blocks":{"converting-proper-and-improper-fractions":{"hash":"7a146936b755","tags":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"teach"},{"fw":"ar","code":"6.NCC.5","role":"teach"},{"fw":"mo","code":"6.NS.C.8","role":"teach"},{"fw":"tx","code":"111.26(b)(4)(G)","role":"teach"}]},"example-1":{"hash":"ddb8a96b2593","tags":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"teach"},{"fw":"ar","code":"6.NCC.5","role":"teach"},{"fw":"mo","code":"6.NS.C.8","role":"teach"},{"fw":"tx","code":"111.26(b)(4)(G)","role":"teach"}]},"example-2":{"hash":"33210dd19865","tags":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"practice"},{"fw":"ar","code":"6.NCC.5","role":"practice"},{"fw":"mo","code":"6.NS.C.8","role":"practice"},{"fw":"tx","code":"111.26(b)(4)(G)","role":"practice"}]},"converting-mixed-numbers-to-decimals":{"hash":"b332fdb0d30e","tags":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"teach"},{"fw":"ar","code":"6.NCC.5","role":"teach"},{"fw":"mo","code":"6.NS.C.8","role":"teach"},{"fw":"tx","code":"111.26(b)(4)(G)","role":"teach"}]},"example-3":{"hash":"14c5e969446f","tags":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"practice"},{"fw":"ar","code":"6.NCC.5","role":"practice"},{"fw":"mo","code":"6.NS.C.8","role":"practice"},{"fw":"tx","code":"111.26(b)(4)(G)","role":"practice"}]},"place-value-decimals":{"hash":"f5fec27252d4","tags":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"teach"},{"fw":"ar","code":"6.NCC.5","role":"teach"},{"fw":"mo","code":"6.NS.C.8","role":"teach"},{"fw":"tx","code":"111.26(b)(4)(G)","role":"teach"}]},"example-4":{"hash":"1b53ff15bf1b","tags":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"practice"},{"fw":"ar","code":"6.NCC.5","role":"practice"},{"fw":"mo","code":"6.NS.C.8","role":"practice"},{"fw":"tx","code":"111.26(b)(4)(G)","role":"practice"}]},"example-5":{"hash":"8458a70aa908","tags":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"practice"},{"fw":"ar","code":"6.NCC.5","role":"practice"},{"fw":"mo","code":"6.NS.C.8","role":"practice"},{"fw":"tx","code":"111.26(b)(4)(G)","role":"practice"}]},"example-6":{"hash":"fce5241fe3b6","tags":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"practice"},{"fw":"ar","code":"6.NCC.5","role":"practice"},{"fw":"mo","code":"6.NS.C.8","role":"practice"},{"fw":"tx","code":"111.26(b)(4)(G)","role":"practice"}]},"essential-questions":{"hash":"e1eea8bda240","tags":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"assess"},{"fw":"ar","code":"6.NCC.5","role":"assess"},{"fw":"mo","code":"6.NS.C.8","role":"assess"},{"fw":"tx","code":"111.26(b)(4)(G)","role":"assess"}]}}}</script>
+<script>/* answer boxes that are not lesson work (the Ask drawer) stay out of the progress count */document.querySelectorAll('textarea:not(.jbox)').forEach(function(t){ t.setAttribute('data-obl-skip', ''); });</script>
+<script type="application/json" id="obl-config">{"subject": "math", "lesson": "1205010-4-01a-converting-between-fractions-and-decimals", "title": "Lesson 4.01a Converting Between Fractions and Decimals", "grading": {"points": 10}, "pad": {"paper": "lined", "save": false, "selector": "textarea.jbox", "required": true}}</script>
+<!-- OBL:start -->
+<link rel="stylesheet" href="obl/obl.css">
+<script src="obl/obl.js"></script>
+<script src="obl/obl-pad.js"></script>
+<!-- OBL:end -->
 </body>
 </html>

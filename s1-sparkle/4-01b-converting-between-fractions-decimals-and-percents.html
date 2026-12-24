@@ -857,14 +857,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   </div>
 </div></header>
 
-<div id="pageTop"></div>
-<nav class="tabs" aria-label="Lesson sections"><div class="wrap"><div class="tl" role="tablist">
-  <button class="tab hb-learn" data-tab="learn" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-learn"/></svg><span class="tx">Learn</span></button>
-  <button class="tab hb-ex" data-tab="ex" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-ex"/></svg><span class="tx">Examples</span></button>
-  <button class="tab hb-try" data-tab="try" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-try"/></svg><span class="tx">Try It</span></button>
-</div></div></nav>
-
-<main class="wrap">
+<div class="wrap ra-top">
 <div id="optima-read-aloud">
 <style>
     #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
@@ -1064,7 +1057,16 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
 })();
 </script>
 </div>
+</div>
 
+<div id="pageTop"></div>
+<nav class="tabs" aria-label="Lesson sections"><div class="wrap"><div class="tl" role="tablist">
+  <button class="tab hb-learn" data-tab="learn" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-learn"/></svg><span class="tx">Learn</span></button>
+  <button class="tab hb-ex" data-tab="ex" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-ex"/></svg><span class="tx">Examples</span></button>
+  <button class="tab hb-try" data-tab="try" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-try"/></svg><span class="tx">Try It</span></button>
+</div></div></nav>
+
+<main class="wrap">
 <!-- ═════════ LEARN ═════════ -->
 <section class="panel hb-learn" id="tab-learn" role="tabpanel">
   <div class="habit hb-learn"><svg class="hi" aria-hidden="true"><use href="#hb-learn"/></svg><div><span class="hk">Learn</span><h2>Three Forms, One Number</h2></div></div>
@@ -1186,7 +1188,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   <div class="ex" id="l401b-x2">
     <div class="ex-h"><h4 class="label">Example 2</h4></div>
     <div class="ex-q"><p>Convert the fraction <span class="m"><span class="fr"><span>26</span><span>5</span></span></span> to a decimal and a percent.</p></div>
-    <div class="ex-try"><span class="label">Your turn</span>
+    <div class="ex-try" data-obl-part="Your turn: What is 26 5 as a decimal and as a percent?" data-obl-key="l401b-x2-try" data-obl-done="click"><span class="label">Your turn</span>
 <div class="mcq" data-qid="l401b-x2-try"><p class="stem">What is <span class="m"><span class="fr"><span>26</span><span>5</span></span></span> as a decimal and as a percent?</p><div class="opts">
       <button class="opt" data-fb="The decimal is right. Now multiply it by 100 again, or count the two places the decimal moves to the right.">5.2 and 52%</button>
       <button class="opt" data-ok="1" data-fb="Right. Dividing the numerator by the denominator gives the decimal, and moving the decimal 2 places to the right gives the percent.">5.2 and 520%</button>
@@ -1202,7 +1204,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   <div class="ex" id="l401b-x3">
     <div class="ex-h"><h4 class="label">Example 3</h4></div>
     <div class="ex-q"><p>Convert the percent <span class="m">257%</span> to a decimal and then a fraction.</p></div>
-    <div class="ex-try"><span class="label">Your turn</span>
+    <div class="ex-try" data-obl-part="Your turn: What is 257% as a decimal and as a fraction?" data-obl-key="l401b-x3-try" data-obl-done="click"><span class="label">Your turn</span>
 <div class="mcq" data-qid="l401b-x3-try"><p class="stem">What is <span class="m">257%</span> as a decimal and as a fraction?</p><div class="opts">
       <button class="opt" data-ok="1" data-fb="Right. Dividing by 100 moves the decimal 2 places to the left, and the last number sits in the hundredths place.">2.57 and <span class="m"><span class="fr"><span>257</span><span>100</span></span></span></button>
       <button class="opt" data-fb="Dividing by 100 moves the decimal 2 places to the left. Count the places again.">25.7 and <span class="m"><span class="fr"><span>257</span><span>10</span></span></span></button>
@@ -1603,7 +1605,7 @@ function pdfHtml(){
   var js = $$('textarea.jbox');
   if (js.length) {
     h += '<h2>Written answers</h2>';
-    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : '<div class="a missing">(no answer saved)</div>'); });
+    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : (window.OBL && OBL.pad && OBL.pad.has('w-' + OBL.boxKey(el))) ? '' : '<div class="a missing">(no answer saved)</div>') + (window.OBL && OBL.pad ? OBL.pad.html('w-' + OBL.boxKey(el)) : ''); });
   }
   var ck = $$('.pset .checks li');
   if (ck.length) { h += '<h2>Checklist</h2>'; ck.forEach(function(li){ h += '<div class="a">' + (li.classList.contains('on') ? '☑ ' : '☐ ') + esc(li.textContent.replace(/^✓/, '').trim()) + '</div>'; }); }
@@ -1618,8 +1620,8 @@ function openPrint(){
     '.sc{font:700 12.5px/1.4 Arial,sans-serif;margin:0 0 18px}h2{font:700 11px/1.3 Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#C43D27;margin:22px 0 6px;padding-top:10px;border-top:2px solid #0E1C42}' +
     'table.ps{border-collapse:collapse;width:100%;font-size:13.5px}table.ps th{font:700 10.5px/1.3 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-align:left;color:#65707C;border-bottom:1px solid #C3CED9;padding:4px 8px 4px 0}' +
     'table.ps td{vertical-align:top;border-bottom:1px solid #E2EAF3;padding:6px 8px 6px 0}table.ps td:last-child{white-space:nowrap;font:12px Arial,sans-serif}' +
-    '.q{font:700 13px/1.45 Arial,sans-serif;margin-top:10px}.a{white-space:pre-wrap;margin:3px 0 0}.missing{color:#C43D27;font-style:italic}.m{white-space:nowrap}sup{font-size:.7em}.fr{display:inline-block;text-align:center;vertical-align:middle}.fr>span{display:block}.fr>span:first-child{border-bottom:1px solid}';
-  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + pdfHtml() + '<\/body><\/html>';
+    '.q{font:700 13px/1.45 Arial,sans-serif;margin-top:10px}.a{white-space:pre-wrap;margin:3px 0 0}.missing{color:#C43D27;font-style:italic}img{max-width:100%}.m{white-space:nowrap}sup{font-size:.7em}.fr{display:inline-block;text-align:center;vertical-align:middle}.fr>span{display:block}.fr>span:first-child{border-bottom:1px solid}';
+  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + (window.OBL && OBL.pdf ? OBL.pdf.sections({ parts: ['points'] }) : '') + pdfHtml() + '<\/body><\/html>';
   var win = window.open('', '_blank');
   if (!win) { $$('.print-note').forEach(function(n){ n.textContent = 'The PDF window was blocked. Allow pop-ups for this page and try again.'; n.classList.add('show'); }); return; }
   win.document.write(html); win.document.close();
@@ -2336,7 +2338,7 @@ pdfHtml = function(){
   var js = $$('textarea.jbox');
   if (js.length) {
     h += '<h2>Written answers</h2>';
-    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : '<div class="a missing">(no answer saved)</div>'); });
+    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : (window.OBL && OBL.pad && OBL.pad.has('w-' + OBL.boxKey(el))) ? '' : '<div class="a missing">(no answer saved)</div>') + (window.OBL && OBL.pad ? OBL.pad.html('w-' + OBL.boxKey(el)) : ''); });
   }
   return h;
 };
@@ -2348,5 +2350,12 @@ setTimeout(function(){ window.__tabReady = true; psetScore(); }, 0);
 
 </script>
 <script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1205010","tagged":"2026-12-23","frameworks":[{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson Math Standards"},{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"tx","state":"TX","label":"TEKS"}],"item":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"assess"},{"fw":"ar","code":"6.NCC.5","role":"assess"},{"fw":"mo","code":"6.NS.C.8","role":"assess"},{"fw":"tx","code":"111.26(b)(4)(G)","role":"assess"}],"blocks":{"relationship-between-fractions-decimals-":{"hash":"4ee1ca26e1bc","tags":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"teach"},{"fw":"ar","code":"6.NCC.5","role":"teach"},{"fw":"mo","code":"6.NS.C.8","role":"teach"},{"fw":"tx","code":"111.26(b)(4)(G)","role":"teach"}]},"converting-between-forms":{"hash":"046470e310fe","tags":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"teach"},{"fw":"ar","code":"6.NCC.5","role":"teach"},{"fw":"mo","code":"6.NS.C.8","role":"teach"},{"fw":"tx","code":"111.26(b)(4)(G)","role":"teach"}]},"example-1":{"hash":"4029e05b3763","tags":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"practice"},{"fw":"ar","code":"6.NCC.5","role":"practice"},{"fw":"mo","code":"6.NS.C.8","role":"practice"},{"fw":"tx","code":"111.26(b)(4)(G)","role":"practice"}]},"example-3":{"hash":"4e8082249184","tags":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"practice"},{"fw":"ar","code":"6.NCC.5","role":"practice"},{"fw":"mo","code":"6.NS.C.8","role":"practice"},{"fw":"tx","code":"111.26(b)(4)(G)","role":"practice"}]},"essential-questions":{"hash":"702186a1ceff","tags":[{"fw":"fl","code":"MA.6.NSO.3.5","role":"assess"},{"fw":"ar","code":"6.NCC.5","role":"assess"},{"fw":"mo","code":"6.NS.C.8","role":"assess"},{"fw":"tx","code":"111.26(b)(4)(G)","role":"assess"}]}}}</script>
+<script>/* answer boxes that are not lesson work (the Ask drawer) stay out of the progress count */document.querySelectorAll('textarea:not(.jbox)').forEach(function(t){ t.setAttribute('data-obl-skip', ''); });</script>
+<script type="application/json" id="obl-config">{"subject": "math", "lesson": "1205010-4-01b-converting-between-fractions-decimals-and-percents", "title": "Lesson 4.01b Converting Between Fractions, Decimals, and Percents", "grading": {"points": 10}, "pad": {"paper": "lined", "save": false, "selector": "textarea.jbox", "required": true}}</script>
+<!-- OBL:start -->
+<link rel="stylesheet" href="obl/obl.css">
+<script src="obl/obl.js"></script>
+<script src="obl/obl-pad.js"></script>
+<!-- OBL:end -->
 </body>
 </html>

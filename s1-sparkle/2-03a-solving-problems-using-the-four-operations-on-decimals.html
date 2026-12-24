@@ -863,15 +863,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   </div>
 </div></header>
 
-<div id="pageTop"></div>
-<nav class="tabs" aria-label="Lesson sections"><div class="wrap"><div class="tl" role="tablist">
-  <button class="tab hb-warm" data-tab="warm" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-warm"/></svg><span class="tx">Warm-Up</span></button>
-  <button class="tab hb-learn" data-tab="learn" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-learn"/></svg><span class="tx">Learn</span></button>
-  <button class="tab hb-ex" data-tab="ex" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-ex"/></svg><span class="tx">Examples</span></button>
-  <button class="tab hb-try" data-tab="try" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-try"/></svg><span class="tx">Try It</span></button>
-</div></div></nav>
-
-<main class="wrap">
+<div class="wrap ra-top">
 <div id="optima-read-aloud">
 <style>
     #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
@@ -1071,7 +1063,17 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
 })();
 </script>
 </div>
+</div>
 
+<div id="pageTop"></div>
+<nav class="tabs" aria-label="Lesson sections"><div class="wrap"><div class="tl" role="tablist">
+  <button class="tab hb-warm" data-tab="warm" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-warm"/></svg><span class="tx">Warm-Up</span></button>
+  <button class="tab hb-learn" data-tab="learn" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-learn"/></svg><span class="tx">Learn</span></button>
+  <button class="tab hb-ex" data-tab="ex" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-ex"/></svg><span class="tx">Examples</span></button>
+  <button class="tab hb-try" data-tab="try" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-try"/></svg><span class="tx">Try It</span></button>
+</div></div></nav>
+
+<main class="wrap">
 <!-- ═════════ WARM-UP (the Prior Knowledge Check, source wording) ═════════ -->
 <section class="panel hb-warm" id="tab-warm" role="tabpanel">
   <div class="habit hb-warm"><svg class="hi" aria-hidden="true"><use href="#hb-warm"/></svg><div><span class="hk">Warm-Up</span><h2>Rules for Decimal Operations</h2></div></div>
@@ -1098,7 +1100,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   <div class="ex" id="l203a-w2">
     <div class="ex-h"><h4 class="label">Example 2</h4></div>
     <div class="ex-q"><p>Find the difference. <span class="m">17.07 &minus; 5.304</span></p></div>
-    <div class="ex-try"><span class="label">Your turn</span>
+    <div class="ex-try" data-obl-part="Your turn: Find the difference. 17.07 − 5.304" data-obl-key="l203a-w2-try" data-obl-done="click"><span class="label">Your turn</span>
 <div class="mq" data-qid="l203a-w2-try" data-form="eq" data-vars="" data-ans="11.766" data-ph="a number" data-miss='[["12.374","When the top digit is smaller than the bottom digit, regroup from the next place. Do not subtract the top digit from the bottom one."],["11.77","Fill in a 0 so both numbers reach the thousandths place, and keep that place in your answer."],["22.374","This asks for a difference. Which operation finds a difference?"]]' data-hint="Line up the decimal points and fill in a 0 as a placeholder so both numbers are the same length." data-fb="Right. With the decimal points lined up and a 0 filled in, you regroup and subtract place by place."><p class="stem">Find the difference. <span class="m">17.07 &minus; 5.304</span></p></div>
     </div>
     <ol class="steps">
@@ -1259,7 +1261,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   <div class="ex" id="l203a-x2">
     <div class="ex-h"><h4 class="label">Example 1, continued</h4></div>
     <div class="ex-q"><p>Now, let's add another part to the question. Let's say that Jamie has two $20 bills to use to spend on the books. How much money will Jamie get back in change when she buys the books?</p></div>
-    <div class="ex-try"><span class="label">Your turn</span>
+    <div class="ex-try" data-obl-part="Your turn: How much money, in dollars, will Jamie get back in change when she buys the books?" data-obl-key="l203a-x2-try" data-obl-done="click"><span class="label">Your turn</span>
 <div class="mq" data-qid="l203a-x2-try" data-form="eq" data-vars="" data-ans="15.90" data-ph="a number" data-miss='[["24.10","That is how much she spends. The question asks how much she has left over."],["64.10","Change is the difference between how much she has and how much she spends. Which operation finds a difference?"],["16.90","Line up the decimal points and check your regrouping in the ones place."],["4.10","Look again at how many $20 bills she has."]]' data-hint="How much money does she have in all? How much does she spend? The change is the difference." data-fb="Right. The change is the difference between how much she has and how much she is spending."><p class="stem">How much money, in dollars, will Jamie get back in change when she buys the books?</p></div>
     </div>
     <ol class="steps">
@@ -1662,7 +1664,7 @@ function pdfHtml(){
   var js = $$('textarea.jbox');
   if (js.length) {
     h += '<h2>Written answers</h2>';
-    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : '<div class="a missing">(no answer saved)</div>'); });
+    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : (window.OBL && OBL.pad && OBL.pad.has('w-' + OBL.boxKey(el))) ? '' : '<div class="a missing">(no answer saved)</div>') + (window.OBL && OBL.pad ? OBL.pad.html('w-' + OBL.boxKey(el)) : ''); });
   }
   var ck = $$('.pset .checks li');
   if (ck.length) { h += '<h2>Checklist</h2>'; ck.forEach(function(li){ h += '<div class="a">' + (li.classList.contains('on') ? '☑ ' : '☐ ') + esc(li.textContent.replace(/^✓/, '').trim()) + '</div>'; }); }
@@ -1677,8 +1679,8 @@ function openPrint(){
     '.sc{font:700 12.5px/1.4 Arial,sans-serif;margin:0 0 18px}h2{font:700 11px/1.3 Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#C43D27;margin:22px 0 6px;padding-top:10px;border-top:2px solid #0E1C42}' +
     'table.ps{border-collapse:collapse;width:100%;font-size:13.5px}table.ps th{font:700 10.5px/1.3 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-align:left;color:#65707C;border-bottom:1px solid #C3CED9;padding:4px 8px 4px 0}' +
     'table.ps td{vertical-align:top;border-bottom:1px solid #E2EAF3;padding:6px 8px 6px 0}table.ps td:last-child{white-space:nowrap;font:12px Arial,sans-serif}' +
-    '.q{font:700 13px/1.45 Arial,sans-serif;margin-top:10px}.a{white-space:pre-wrap;margin:3px 0 0}.missing{color:#C43D27;font-style:italic}.m{white-space:nowrap}sup{font-size:.7em}.fr{display:inline-block;text-align:center;vertical-align:middle}.fr>span{display:block}.fr>span:first-child{border-bottom:1px solid}';
-  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + pdfHtml() + '<\/body><\/html>';
+    '.q{font:700 13px/1.45 Arial,sans-serif;margin-top:10px}.a{white-space:pre-wrap;margin:3px 0 0}.missing{color:#C43D27;font-style:italic}img{max-width:100%}.m{white-space:nowrap}sup{font-size:.7em}.fr{display:inline-block;text-align:center;vertical-align:middle}.fr>span{display:block}.fr>span:first-child{border-bottom:1px solid}';
+  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + (window.OBL && OBL.pdf ? OBL.pdf.sections({ parts: ['points'] }) : '') + pdfHtml() + '<\/body><\/html>';
   var win = window.open('', '_blank');
   if (!win) { $$('.print-note').forEach(function(n){ n.textContent = 'The PDF window was blocked. Allow pop-ups for this page and try again.'; n.classList.add('show'); }); return; }
   win.document.write(html); win.document.close();
@@ -2395,7 +2397,7 @@ pdfHtml = function(){
   var js = $$('textarea.jbox');
   if (js.length) {
     h += '<h2>Written answers</h2>';
-    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : '<div class="a missing">(no answer saved)</div>'); });
+    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : (window.OBL && OBL.pad && OBL.pad.has('w-' + OBL.boxKey(el))) ? '' : '<div class="a missing">(no answer saved)</div>') + (window.OBL && OBL.pad ? OBL.pad.html('w-' + OBL.boxKey(el)) : ''); });
   }
   return h;
 };
@@ -2407,5 +2409,12 @@ setTimeout(function(){ window.__tabReady = true; psetScore(); }, 0);
 
 </script>
 <script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1205010","tagged":"2026-12-23","frameworks":[{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson Math Standards"},{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"tx","state":"TX","label":"TEKS"}],"item":[{"fw":"fl","code":"MA.6.NSO.2.3","role":"assess"},{"fw":"tx","code":"111.26(b)(1)(A)","role":"assess"},{"fw":"al","code":"6","role":"assess"},{"fw":"ar","code":"6.NCC.9","role":"assess"},{"fw":"mde","code":"6.NS.3","role":"assess"},{"fw":"mo","code":"6.NS.B.3","role":"assess"},{"fw":"ar","code":"6.NCC.10","role":"assess"}],"blocks":{"adding-and-subtracting-decimals":{"hash":"46f51f75ad7e","tags":[{"fw":"al","code":"6","role":"teach"},{"fw":"ar","code":"6.NCC.9","role":"teach"},{"fw":"mde","code":"6.NS.3","role":"teach"},{"fw":"mo","code":"6.NS.B.3","role":"teach"}]},"example-1":{"hash":"a873c0cdf0ea","tags":[{"fw":"al","code":"6","role":"practice"},{"fw":"ar","code":"6.NCC.9","role":"practice"},{"fw":"mde","code":"6.NS.3","role":"practice"},{"fw":"mo","code":"6.NS.B.3","role":"practice"},{"fw":"fl","code":"MA.6.NSO.2.1","role":"teach"},{"fw":"ar","code":"6.NCC.10","role":"teach"},{"fw":"tx","code":"111.26(b)(3)(E)","role":"teach"}]},"dividing-decimals":{"hash":"e1e94f050f38","tags":[{"fw":"fl","code":"MA.6.NSO.2.1","role":"teach"},{"fw":"ar","code":"6.NCC.10","role":"teach"},{"fw":"tx","code":"111.26(b)(3)(E)","role":"teach"},{"fw":"al","code":"6","role":"teach"},{"fw":"mde","code":"6.NS.3","role":"teach"},{"fw":"mo","code":"6.NS.B.3","role":"teach"}]},"the-four-operations-with-decimals":{"hash":"cfc8a93d5348","tags":[{"fw":"al","code":"6","role":"teach"},{"fw":"ar","code":"6.NCC.9","role":"teach"},{"fw":"mde","code":"6.NS.3","role":"teach"},{"fw":"mo","code":"6.NS.B.3","role":"teach"},{"fw":"fl","code":"MA.6.NSO.2.1","role":"teach"},{"fw":"ar","code":"6.NCC.10","role":"teach"},{"fw":"tx","code":"111.26(b)(3)(E)","role":"teach"}]},"solving-real-world-problems":{"hash":"4d8cb33624a8","tags":[{"fw":"tx","code":"111.26(b)(1)(B)","role":"teach"}]},"example-1-2":{"hash":"be72d252ca99","tags":[{"fw":"fl","code":"MA.6.NSO.2.3","role":"teach"},{"fw":"tx","code":"111.26(b)(1)(A)","role":"teach"},{"fw":"ar","code":"6.NCC.10","role":"teach"},{"fw":"ar","code":"6.NCC.9","role":"teach"}]},"example-1-continued":{"hash":"e887c001aba9","tags":[{"fw":"fl","code":"MA.6.NSO.2.3","role":"practice"},{"fw":"tx","code":"111.26(b)(1)(A)","role":"practice"},{"fw":"al","code":"6","role":"practice"},{"fw":"ar","code":"6.NCC.9","role":"practice"},{"fw":"mde","code":"6.NS.3","role":"practice"},{"fw":"mo","code":"6.NS.B.3","role":"practice"}]},"read-plan-check":{"hash":"153f40011d50","tags":[{"fw":"tx","code":"111.26(b)(1)(B)","role":"teach"}]},"essential-questions":{"hash":"ee2dbeaf2395","tags":[{"fw":"fl","code":"MA.6.NSO.2.3","role":"assess"},{"fw":"tx","code":"111.26(b)(1)(A)","role":"assess"},{"fw":"al","code":"6","role":"assess"},{"fw":"ar","code":"6.NCC.9","role":"assess"},{"fw":"mde","code":"6.NS.3","role":"assess"},{"fw":"mo","code":"6.NS.B.3","role":"assess"},{"fw":"fl","code":"MA.K12.MTR.6.1","role":"assess"},{"fw":"tx","code":"111.26(b)(1)(B)","role":"assess"}]}}}</script>
+<script>/* answer boxes that are not lesson work (the Ask drawer) stay out of the progress count */document.querySelectorAll('textarea:not(.jbox)').forEach(function(t){ t.setAttribute('data-obl-skip', ''); });</script>
+<script type="application/json" id="obl-config">{"subject": "math", "lesson": "1205010-2-03a-solving-problems-using-the-four-operations-on-decimals", "title": "Lesson 2.03a Solving Problems using the Four Operations on Decimals", "grading": {"points": 10}, "pad": {"paper": "lined", "save": false, "selector": "textarea.jbox", "required": true}}</script>
+<!-- OBL:start -->
+<link rel="stylesheet" href="obl/obl.css">
+<script src="obl/obl.js"></script>
+<script src="obl/obl-pad.js"></script>
+<!-- OBL:end -->
 </body>
 </html>

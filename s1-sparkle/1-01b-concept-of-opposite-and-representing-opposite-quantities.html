@@ -867,14 +867,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   </div>
 </div></header>
 
-<div id="pageTop"></div>
-<nav class="tabs" aria-label="Lesson sections"><div class="wrap"><div class="tl" role="tablist">
-  <button class="tab hb-learn" data-tab="learn" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-learn"/></svg><span class="tx">Learn</span></button>
-  <button class="tab hb-ex" data-tab="ex" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-ex"/></svg><span class="tx">Examples</span></button>
-  <button class="tab hb-try" data-tab="try" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-try"/></svg><span class="tx">Try It</span></button>
-</div></div></nav>
-
-<main class="wrap">
+<div class="wrap ra-top">
 <div id="optima-read-aloud">
 <style>
     #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
@@ -1074,7 +1067,16 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
 })();
 </script>
 </div>
+</div>
 
+<div id="pageTop"></div>
+<nav class="tabs" aria-label="Lesson sections"><div class="wrap"><div class="tl" role="tablist">
+  <button class="tab hb-learn" data-tab="learn" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-learn"/></svg><span class="tx">Learn</span></button>
+  <button class="tab hb-ex" data-tab="ex" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-ex"/></svg><span class="tx">Examples</span></button>
+  <button class="tab hb-try" data-tab="try" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-try"/></svg><span class="tx">Try It</span></button>
+</div></div></nav>
+
+<main class="wrap">
 <!-- ═════════ LEARN ═════════ -->
 <section class="panel hb-learn" id="tab-learn" role="tabpanel">
   <div class="habit hb-learn"><svg class="hi" aria-hidden="true"><use href="#hb-learn"/></svg><div><span class="hk">Learn</span><h2>Same Distance, Other Direction</h2></div></div>
@@ -1250,7 +1252,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   <div class="ex" id="l101b-x2">
     <div class="ex-h"><h4 class="label">Example 2</h4></div>
     <div class="ex-q"><p><b>Elevation:</b> If you were 100 feet below sea level, what would the opposite be? Show on a number line.</p></div>
-    <div class="ex-try"><span class="label">Your turn</span>
+    <div class="ex-try" data-obl-part="Your turn: What is the opposite of 100 feet below sea level?" data-obl-key="l101b-x2-try" data-obl-done="click"><span class="label">Your turn</span>
 <div class="mcq" data-qid="l101b-x2-try"><p class="stem">What is the opposite of 100 feet below sea level?</p><div class="opts">
       <button class="opt" data-fb="That is the amount you started with. The opposite is the same distance from zero, in the other direction.">&minus;100, or 100 feet below sea level</button>
       <button class="opt" data-fb="Zero is the center point. The opposite is just as far from zero as the starting amount, on the other side.">0, or right at sea level</button>
@@ -1266,7 +1268,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   <div class="ex" id="l101b-x3">
     <div class="ex-h"><h4 class="label">Example 3</h4></div>
     <div class="ex-q"><p><b>Bank Account:</b> If you deposited $30 into your bank account, what would the opposite be?</p></div>
-    <div class="ex-try"><span class="label">Your turn</span>
+    <div class="ex-try" data-obl-part="Your turn: What is the opposite of depositing $30?" data-obl-key="l101b-x3-try" data-obl-done="click"><span class="label">Your turn</span>
 <div class="mcq" data-qid="l101b-x3-try"><p class="stem">What is the opposite of depositing $30?</p><div class="opts">
       <button class="opt" data-ok="1" data-fb="Right. A deposit adds to the balance, so its opposite subtracts the same amount.">&minus;30, or withdrawing or spending $30</button>
       <button class="opt" data-fb="That repeats the same action. The opposite action has the reverse effect on the balance.">+30, or depositing $30 again</button>
@@ -1287,7 +1289,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   <div class="ex" id="l101b-x4">
     <div class="ex-h"><h4 class="label">Example A</h4></div>
     <div class="ex-q"><p><b>Adding 6 vs. Subtracting 10</b></p></div>
-    <div class="ex-try"><span class="label">Your turn</span>
+    <div class="ex-try" data-obl-part="Your turn: Which numbers show adding 6 and subtracting 10?" data-obl-key="l101b-x4-try" data-obl-done="click"><span class="label">Your turn</span>
 <div class="mcq" data-qid="l101b-x4-try"><p class="stem">Which numbers show adding 6 and subtracting 10?</p><div class="opts">
       <button class="opt" data-fb="Check each sign. Adding moves you to the right, and subtracting moves you to the left.">&minus;6 and +10</button>
       <button class="opt" data-ok="1" data-fb="Right. Adding moves to the right, so it is positive. Subtracting moves to the left, so it is negative.">+6 and &minus;10</button>
@@ -1303,7 +1305,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   <div class="ex" id="l101b-x5">
     <div class="ex-h"><h4 class="label">Example B</h4></div>
     <div class="ex-q"><p><b>Spending $50 vs. Depositing $42</b></p></div>
-    <div class="ex-try"><span class="label">Your turn</span>
+    <div class="ex-try" data-obl-part="Your turn: If you start with $0, where does spending $50 move your balance?" data-obl-key="l101b-x5-try" data-obl-done="click"><span class="label">Your turn</span>
 <div class="mcq" data-qid="l101b-x5-try"><p class="stem">If you start with $0, where does spending $50 move your balance?</p><div class="opts">
       <button class="opt" data-fb="Spending takes money out. Think about which direction subtracting moves you on the number line.">+$50</button>
       <button class="opt" data-fb="That amount belongs to the other action. Look for the amount that was spent.">&minus;$42</button>
@@ -1320,7 +1322,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   <div class="ex" id="l101b-x6">
     <div class="ex-h"><h4 class="label">Example C</h4></div>
     <div class="ex-q"><p><b>Temperature</b></p></div>
-    <div class="ex-try"><span class="label">Your turn</span>
+    <div class="ex-try" data-obl-part="Your turn: The current temperature is 20 degrees. It rises by 10 degrees, then drops by 15 degrees. Where are you on the number line?" data-obl-key="l101b-x6-try" data-obl-done="click"><span class="label">Your turn</span>
 <div class="mcq" data-qid="l101b-x6-try"><p class="stem">The current temperature is 20 degrees. It rises by 10 degrees, then drops by 15 degrees. Where are you on the number line?</p><div class="opts">
       <button class="opt" data-fb="Both changes were added here. A drop moves the other way on the number line.">45</button>
       <button class="opt" data-ok="1" data-fb="Right. The rise moves to the right, and then the drop moves back to the left.">15</button>
@@ -1723,7 +1725,7 @@ function pdfHtml(){
   var js = $$('textarea.jbox');
   if (js.length) {
     h += '<h2>Written answers</h2>';
-    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : '<div class="a missing">(no answer saved)</div>'); });
+    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : (window.OBL && OBL.pad && OBL.pad.has('w-' + OBL.boxKey(el))) ? '' : '<div class="a missing">(no answer saved)</div>') + (window.OBL && OBL.pad ? OBL.pad.html('w-' + OBL.boxKey(el)) : ''); });
   }
   var ck = $$('.pset .checks li');
   if (ck.length) { h += '<h2>Checklist</h2>'; ck.forEach(function(li){ h += '<div class="a">' + (li.classList.contains('on') ? '☑ ' : '☐ ') + esc(li.textContent.replace(/^✓/, '').trim()) + '</div>'; }); }
@@ -1738,8 +1740,8 @@ function openPrint(){
     '.sc{font:700 12.5px/1.4 Arial,sans-serif;margin:0 0 18px}h2{font:700 11px/1.3 Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#C43D27;margin:22px 0 6px;padding-top:10px;border-top:2px solid #0E1C42}' +
     'table.ps{border-collapse:collapse;width:100%;font-size:13.5px}table.ps th{font:700 10.5px/1.3 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-align:left;color:#65707C;border-bottom:1px solid #C3CED9;padding:4px 8px 4px 0}' +
     'table.ps td{vertical-align:top;border-bottom:1px solid #E2EAF3;padding:6px 8px 6px 0}table.ps td:last-child{white-space:nowrap;font:12px Arial,sans-serif}' +
-    '.q{font:700 13px/1.45 Arial,sans-serif;margin-top:10px}.a{white-space:pre-wrap;margin:3px 0 0}.missing{color:#C43D27;font-style:italic}.m{white-space:nowrap}sup{font-size:.7em}.fr{display:inline-block;text-align:center;vertical-align:middle}.fr>span{display:block}.fr>span:first-child{border-bottom:1px solid}';
-  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + pdfHtml() + '<\/body><\/html>';
+    '.q{font:700 13px/1.45 Arial,sans-serif;margin-top:10px}.a{white-space:pre-wrap;margin:3px 0 0}.missing{color:#C43D27;font-style:italic}img{max-width:100%}.m{white-space:nowrap}sup{font-size:.7em}.fr{display:inline-block;text-align:center;vertical-align:middle}.fr>span{display:block}.fr>span:first-child{border-bottom:1px solid}';
+  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + (window.OBL && OBL.pdf ? OBL.pdf.sections({ parts: ['points'] }) : '') + pdfHtml() + '<\/body><\/html>';
   var win = window.open('', '_blank');
   if (!win) { $$('.print-note').forEach(function(n){ n.textContent = 'The PDF window was blocked. Allow pop-ups for this page and try again.'; n.classList.add('show'); }); return; }
   win.document.write(html); win.document.close();
@@ -2456,7 +2458,7 @@ pdfHtml = function(){
   var js = $$('textarea.jbox');
   if (js.length) {
     h += '<h2>Written answers</h2>';
-    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : '<div class="a missing">(no answer saved)</div>'); });
+    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : (window.OBL && OBL.pad && OBL.pad.has('w-' + OBL.boxKey(el))) ? '' : '<div class="a missing">(no answer saved)</div>') + (window.OBL && OBL.pad ? OBL.pad.html('w-' + OBL.boxKey(el)) : ''); });
   }
   return h;
 };
@@ -2468,5 +2470,12 @@ setTimeout(function(){ window.__tabReady = true; psetScore(); }, 0);
 
 </script>
 <script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1205010","tagged":"2026-12-23","frameworks":[{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson Math Standards"},{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"tx","state":"TX","label":"TEKS"}],"item":[{"fw":"fl","code":"MA.6.NSO.1.2","role":"assess"},{"fw":"mde","code":"6.NS.5","role":"assess"},{"fw":"mo","code":"6.NS.C.5","role":"assess"},{"fw":"al","code":"9","role":"assess"},{"fw":"ar","code":"6.NCC.1","role":"assess"},{"fw":"al","code":"10a","role":"assess"},{"fw":"mde","code":"6.NS.6","role":"assess"},{"fw":"mo","code":"6.NS.C.6c","role":"assess"},{"fw":"tx","code":"111.26(b)(2)(B)","role":"practice"}],"blocks":{"watch-the-lesson-video-opposite-quantiti":{"hash":"958d17ee833f","tags":[{"fw":"al","code":"10a","role":"teach"},{"fw":"mde","code":"6.NS.6","role":"teach"},{"fw":"mo","code":"6.NS.C.6c","role":"teach"},{"fw":"tx","code":"111.26(b)(2)(B)","role":"teach"}]},"numbers-with-opposite-directions-and-rep":{"hash":"7b8320b376ac","tags":[{"fw":"al","code":"10a","role":"teach"},{"fw":"mde","code":"6.NS.6","role":"teach"},{"fw":"mo","code":"6.NS.C.6c","role":"teach"},{"fw":"tx","code":"111.26(b)(2)(B)","role":"teach"}]},"real-world-examples":{"hash":"02ade5856d6e","tags":[{"fw":"fl","code":"MA.6.NSO.1.2","role":"teach"},{"fw":"al","code":"9","role":"teach"},{"fw":"mde","code":"6.NS.5","role":"teach"},{"fw":"mo","code":"6.NS.C.5","role":"teach"},{"fw":"ar","code":"6.NCC.1","role":"teach"}]},"identifying-opposite-quantities":{"hash":"74ab4f5cf0e2","tags":[{"fw":"fl","code":"MA.6.NSO.1.2","role":"teach"},{"fw":"al","code":"9","role":"teach"},{"fw":"mde","code":"6.NS.5","role":"teach"},{"fw":"mo","code":"6.NS.C.5","role":"teach"}]},"example-3":{"hash":"8d0fbc9d6ff0","tags":[{"fw":"fl","code":"MA.6.NSO.1.2","role":"practice"},{"fw":"al","code":"9","role":"practice"},{"fw":"mde","code":"6.NS.5","role":"practice"},{"fw":"mo","code":"6.NS.C.5","role":"practice"},{"fw":"tx","code":"111.26(b)(2)(B)","role":"practice"}]},"example-a":{"hash":"aa6a137798e0","tags":[{"fw":"fl","code":"MA.6.NSO.1.2","role":"practice"},{"fw":"al","code":"9","role":"practice"},{"fw":"mde","code":"6.NS.5","role":"practice"},{"fw":"mo","code":"6.NS.C.5","role":"practice"}]},"essential-questions":{"hash":"558306bec109","tags":[{"fw":"fl","code":"MA.6.NSO.1.2","role":"assess"},{"fw":"mde","code":"6.NS.5","role":"assess"},{"fw":"mo","code":"6.NS.C.5","role":"assess"},{"fw":"al","code":"9","role":"assess"},{"fw":"ar","code":"6.NCC.1","role":"assess"},{"fw":"al","code":"10a","role":"assess"},{"fw":"mde","code":"6.NS.6","role":"assess"},{"fw":"mo","code":"6.NS.C.6c","role":"assess"}]}}}</script>
+<script>/* answer boxes that are not lesson work (the Ask drawer) stay out of the progress count */document.querySelectorAll('textarea:not(.jbox)').forEach(function(t){ t.setAttribute('data-obl-skip', ''); });</script>
+<script type="application/json" id="obl-config">{"subject": "math", "lesson": "1205010-1-01b-concept-of-opposite-and-representing-opposite-quantities", "title": "Lesson 1.01b Concept of Opposite and Representing Opposite Quantities", "grading": {"points": 10}, "pad": {"paper": "lined", "save": false, "selector": "textarea.jbox", "required": true}}</script>
+<!-- OBL:start -->
+<link rel="stylesheet" href="obl/obl.css">
+<script src="obl/obl.js"></script>
+<script src="obl/obl-pad.js"></script>
+<!-- OBL:end -->
 </body>
 </html>

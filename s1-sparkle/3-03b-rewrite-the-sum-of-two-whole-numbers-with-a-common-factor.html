@@ -864,15 +864,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   </div>
 </div></header>
 
-<div id="pageTop"></div>
-<nav class="tabs" aria-label="Lesson sections"><div class="wrap"><div class="tl" role="tablist">
-  <button class="tab hb-warm" data-tab="warm" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-warm"/></svg><span class="tx">Warm-Up</span></button>
-  <button class="tab hb-learn" data-tab="learn" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-learn"/></svg><span class="tx">Learn</span></button>
-  <button class="tab hb-ex" data-tab="ex" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-ex"/></svg><span class="tx">Examples</span></button>
-  <button class="tab hb-try" data-tab="try" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-try"/></svg><span class="tx">Try It</span></button>
-</div></div></nav>
-
-<main class="wrap">
+<div class="wrap ra-top">
 <div id="optima-read-aloud">
 <style>
     #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
@@ -1072,7 +1064,17 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
 })();
 </script>
 </div>
+</div>
 
+<div id="pageTop"></div>
+<nav class="tabs" aria-label="Lesson sections"><div class="wrap"><div class="tl" role="tablist">
+  <button class="tab hb-warm" data-tab="warm" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-warm"/></svg><span class="tx">Warm-Up</span></button>
+  <button class="tab hb-learn" data-tab="learn" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-learn"/></svg><span class="tx">Learn</span></button>
+  <button class="tab hb-ex" data-tab="ex" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-ex"/></svg><span class="tx">Examples</span></button>
+  <button class="tab hb-try" data-tab="try" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-try"/></svg><span class="tx">Try It</span></button>
+</div></div></nav>
+
+<main class="wrap">
 <!-- ═════════ WARM-UP (the Prior Knowledge Check, source wording) ═════════ -->
 <section class="panel hb-warm" id="tab-warm" role="tabpanel">
   <div class="habit hb-warm"><svg class="hi" aria-hidden="true"><use href="#hb-warm"/></svg><div><span class="hk">Warm-Up</span><h2>Greatest Common Factor</h2></div></div>
@@ -1114,7 +1116,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   <div class="ex" id="l303b-w2">
     <div class="ex-h"><h4 class="label">Example 2</h4></div>
     <div class="ex-q"><p>Find the greatest common factor (GCF) of the numbers 20 and 28 using prime factors.</p></div>
-    <div class="ex-try"><span class="label">Your turn</span>
+    <div class="ex-try" data-obl-part="Your turn: What is the greatest common factor (GCF) of 20 and 28?" data-obl-key="l303b-w2-try" data-obl-done="click"><span class="label">Your turn</span>
 <div class="mcq" data-qid="l303b-w2-try"><p class="stem">What is the greatest common factor (GCF) of 20 and 28?</p><div class="opts row">
       <button class="opt" data-fb="That number is a common factor, but check the prime factors again. Do the two numbers share more than one of them?">2</button>
       <button class="opt" data-ok="1" data-fb="Right. Both prime factorizations share the same two prime factors, and their product is the GCF.">4</button>
@@ -1255,7 +1257,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   <div class="ex" id="l303b-x2">
     <div class="ex-h"><h4 class="label">Example 2</h4></div>
     <div class="ex-q"><p>Let's rewrite the expression <span class="m">20 + 28</span> using the distributive property.</p></div>
-    <div class="ex-try"><span class="label">Your turn</span>
+    <div class="ex-try" data-obl-part="Your turn: Which expression rewrites 20 + 28 using the common factor 4?" data-obl-key="l303b-x2-try" data-obl-done="click"><span class="label">Your turn</span>
 <div class="mcq" data-qid="l303b-x2-try"><p class="stem">Which expression rewrites <span class="m">20 + 28</span> using the common factor 4?</p><div class="opts row">
       <button class="opt" data-fb="Only one term was divided by the common factor. Divide each term in the sum.">4(5 + 28)</button>
       <button class="opt" data-fb="To factor out, we use division, not subtraction. Divide each term by the common factor.">4(16 + 24)</button>
@@ -1660,7 +1662,7 @@ function pdfHtml(){
   var js = $$('textarea.jbox');
   if (js.length) {
     h += '<h2>Written answers</h2>';
-    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : '<div class="a missing">(no answer saved)</div>'); });
+    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : (window.OBL && OBL.pad && OBL.pad.has('w-' + OBL.boxKey(el))) ? '' : '<div class="a missing">(no answer saved)</div>') + (window.OBL && OBL.pad ? OBL.pad.html('w-' + OBL.boxKey(el)) : ''); });
   }
   var ck = $$('.pset .checks li');
   if (ck.length) { h += '<h2>Checklist</h2>'; ck.forEach(function(li){ h += '<div class="a">' + (li.classList.contains('on') ? '☑ ' : '☐ ') + esc(li.textContent.replace(/^✓/, '').trim()) + '</div>'; }); }
@@ -1675,8 +1677,8 @@ function openPrint(){
     '.sc{font:700 12.5px/1.4 Arial,sans-serif;margin:0 0 18px}h2{font:700 11px/1.3 Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#C43D27;margin:22px 0 6px;padding-top:10px;border-top:2px solid #0E1C42}' +
     'table.ps{border-collapse:collapse;width:100%;font-size:13.5px}table.ps th{font:700 10.5px/1.3 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-align:left;color:#65707C;border-bottom:1px solid #C3CED9;padding:4px 8px 4px 0}' +
     'table.ps td{vertical-align:top;border-bottom:1px solid #E2EAF3;padding:6px 8px 6px 0}table.ps td:last-child{white-space:nowrap;font:12px Arial,sans-serif}' +
-    '.q{font:700 13px/1.45 Arial,sans-serif;margin-top:10px}.a{white-space:pre-wrap;margin:3px 0 0}.missing{color:#C43D27;font-style:italic}.m{white-space:nowrap}sup{font-size:.7em}.fr{display:inline-block;text-align:center;vertical-align:middle}.fr>span{display:block}.fr>span:first-child{border-bottom:1px solid}';
-  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + pdfHtml() + '<\/body><\/html>';
+    '.q{font:700 13px/1.45 Arial,sans-serif;margin-top:10px}.a{white-space:pre-wrap;margin:3px 0 0}.missing{color:#C43D27;font-style:italic}img{max-width:100%}.m{white-space:nowrap}sup{font-size:.7em}.fr{display:inline-block;text-align:center;vertical-align:middle}.fr>span{display:block}.fr>span:first-child{border-bottom:1px solid}';
+  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + (window.OBL && OBL.pdf ? OBL.pdf.sections({ parts: ['points'] }) : '') + pdfHtml() + '<\/body><\/html>';
   var win = window.open('', '_blank');
   if (!win) { $$('.print-note').forEach(function(n){ n.textContent = 'The PDF window was blocked. Allow pop-ups for this page and try again.'; n.classList.add('show'); }); return; }
   win.document.write(html); win.document.close();
@@ -2393,7 +2395,7 @@ pdfHtml = function(){
   var js = $$('textarea.jbox');
   if (js.length) {
     h += '<h2>Written answers</h2>';
-    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : '<div class="a missing">(no answer saved)</div>'); });
+    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : (window.OBL && OBL.pad && OBL.pad.has('w-' + OBL.boxKey(el))) ? '' : '<div class="a missing">(no answer saved)</div>') + (window.OBL && OBL.pad ? OBL.pad.html('w-' + OBL.boxKey(el)) : ''); });
   }
   return h;
 };
@@ -2405,5 +2407,12 @@ setTimeout(function(){ window.__tabReady = true; psetScore(); }, 0);
 
 </script>
 <script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1205010","tagged":"2026-12-23","frameworks":[{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson Math Standards"},{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"tx","state":"TX","label":"TEKS"}],"item":[{"fw":"fl","code":"MA.6.NSO.3.2","role":"assess"},{"fw":"al","code":"7","role":"assess"},{"fw":"ar","code":"6.NCC.13","role":"assess"},{"fw":"mde","code":"6.NS.4","role":"assess"},{"fw":"mo","code":"6.NS.B.4b","role":"assess"},{"fw":"tx","code":"111.26(b)(7)(D)","role":"assess"}],"blocks":{"common-factors":{"hash":"4c6e88de0043","tags":[{"fw":"fl","code":"MA.6.NSO.3.1","role":"teach"},{"fw":"al","code":"8","role":"teach"},{"fw":"ar","code":"6.NCC.11","role":"teach"},{"fw":"mde","code":"6.NS.4","role":"teach"},{"fw":"mo","code":"6.NS.B.4a","role":"teach"}]},"example-1":{"hash":"d85a06cf2eff","tags":[{"fw":"fl","code":"MA.6.NSO.3.1","role":"teach"},{"fw":"al","code":"8","role":"teach"},{"fw":"ar","code":"6.NCC.11","role":"teach"},{"fw":"mde","code":"6.NS.4","role":"teach"},{"fw":"mo","code":"6.NS.B.4a","role":"teach"}]},"gcf":{"hash":"196bb855ff13","tags":[{"fw":"fl","code":"MA.6.NSO.3.1","role":"practice"},{"fw":"al","code":"8","role":"practice"},{"fw":"ar","code":"6.NCC.11","role":"practice"},{"fw":"mde","code":"6.NS.4","role":"practice"},{"fw":"mo","code":"6.NS.B.4a","role":"practice"}]},"look-for-a-common-factor":{"hash":"8d16ddbf068e","tags":[{"fw":"fl","code":"MA.6.NSO.3.2","role":"teach"},{"fw":"al","code":"7","role":"teach"},{"fw":"ar","code":"6.NCC.13","role":"teach"},{"fw":"mde","code":"6.NS.4","role":"teach"},{"fw":"mo","code":"6.NS.B.4b","role":"teach"},{"fw":"tx","code":"111.26(b)(7)(D)","role":"teach"}]},"understanding-the-distributive-property":{"hash":"f3cb1ed873f1","tags":[{"fw":"fl","code":"MA.6.NSO.3.2","role":"teach"},{"fw":"al","code":"7","role":"teach"},{"fw":"ar","code":"6.NCC.13","role":"teach"},{"fw":"mde","code":"6.NS.4","role":"teach"},{"fw":"mo","code":"6.NS.B.4b","role":"teach"},{"fw":"tx","code":"111.26(b)(7)(D)","role":"teach"}]},"steps-to-rewrite-sums-with-common-factor":{"hash":"d46abcae4a77","tags":[{"fw":"fl","code":"MA.6.NSO.3.2","role":"teach"},{"fw":"al","code":"7","role":"teach"},{"fw":"ar","code":"6.NCC.13","role":"teach"},{"fw":"mde","code":"6.NS.4","role":"teach"},{"fw":"mo","code":"6.NS.B.4b","role":"teach"},{"fw":"tx","code":"111.26(b)(7)(D)","role":"teach"}]},"example-1-2":{"hash":"b515b07d44c7","tags":[{"fw":"fl","code":"MA.6.NSO.3.2","role":"teach"},{"fw":"al","code":"7","role":"teach"},{"fw":"ar","code":"6.NCC.13","role":"teach"},{"fw":"mde","code":"6.NS.4","role":"teach"},{"fw":"mo","code":"6.NS.B.4b","role":"teach"},{"fw":"tx","code":"111.26(b)(7)(D)","role":"teach"}]},"example-2":{"hash":"ca42a28dc000","tags":[{"fw":"fl","code":"MA.6.NSO.3.2","role":"practice"},{"fw":"al","code":"7","role":"practice"},{"fw":"ar","code":"6.NCC.13","role":"practice"},{"fw":"mde","code":"6.NS.4","role":"practice"},{"fw":"mo","code":"6.NS.B.4b","role":"practice"},{"fw":"tx","code":"111.26(b)(7)(D)","role":"practice"}]},"essential-questions":{"hash":"5790e3ea6c90","tags":[{"fw":"fl","code":"MA.6.NSO.3.2","role":"assess"},{"fw":"al","code":"7","role":"assess"},{"fw":"ar","code":"6.NCC.13","role":"assess"},{"fw":"mde","code":"6.NS.4","role":"assess"},{"fw":"mo","code":"6.NS.B.4b","role":"assess"},{"fw":"tx","code":"111.26(b)(7)(D)","role":"assess"}]}}}</script>
+<script>/* answer boxes that are not lesson work (the Ask drawer) stay out of the progress count */document.querySelectorAll('textarea:not(.jbox)').forEach(function(t){ t.setAttribute('data-obl-skip', ''); });</script>
+<script type="application/json" id="obl-config">{"subject": "math", "lesson": "1205010-3-03b-rewrite-the-sum-of-two-whole-numbers-with-a-common-factor", "title": "Lesson 3.03b Rewrite the Sum of Two Whole Numbers with a Common Factor", "grading": {"points": 10}, "pad": {"paper": "lined", "save": false, "selector": "textarea.jbox", "required": true}}</script>
+<!-- OBL:start -->
+<link rel="stylesheet" href="obl/obl.css">
+<script src="obl/obl.js"></script>
+<script src="obl/obl-pad.js"></script>
+<!-- OBL:end -->
 </body>
 </html>

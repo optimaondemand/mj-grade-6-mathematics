@@ -857,15 +857,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   </div>
 </div></header>
 
-<div id="pageTop"></div>
-<nav class="tabs" aria-label="Lesson sections"><div class="wrap"><div class="tl" role="tablist">
-  <button class="tab hb-warm" data-tab="warm" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-warm"/></svg><span class="tx">Warm-Up</span></button>
-  <button class="tab hb-learn" data-tab="learn" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-learn"/></svg><span class="tx">Learn</span></button>
-  <button class="tab hb-ex" data-tab="ex" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-ex"/></svg><span class="tx">Examples</span></button>
-  <button class="tab hb-try" data-tab="try" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-try"/></svg><span class="tx">Try It</span></button>
-</div></div></nav>
-
-<main class="wrap">
+<div class="wrap ra-top">
 <div id="optima-read-aloud">
 <style>
     #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
@@ -1065,7 +1057,17 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
 })();
 </script>
 </div>
+</div>
 
+<div id="pageTop"></div>
+<nav class="tabs" aria-label="Lesson sections"><div class="wrap"><div class="tl" role="tablist">
+  <button class="tab hb-warm" data-tab="warm" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-warm"/></svg><span class="tx">Warm-Up</span></button>
+  <button class="tab hb-learn" data-tab="learn" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-learn"/></svg><span class="tx">Learn</span></button>
+  <button class="tab hb-ex" data-tab="ex" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-ex"/></svg><span class="tx">Examples</span></button>
+  <button class="tab hb-try" data-tab="try" role="tab"><svg class="ti" aria-hidden="true"><use href="#hb-try"/></svg><span class="tx">Try It</span></button>
+</div></div></nav>
+
+<main class="wrap">
 <!-- ═════════ WARM-UP (the Prior Knowledge Check, source wording) ═════════ -->
 <section class="panel hb-warm" id="tab-warm" role="tabpanel">
   <div class="habit hb-warm"><svg class="hi" aria-hidden="true"><use href="#hb-warm"/></svg><div><span class="hk">Warm-Up</span><h2>Rates and Unit Rates</h2></div></div>
@@ -1115,7 +1117,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   <div class="ex" id="l405b-w2">
     <div class="ex-h"><h4 class="label">Example 1</h4></div>
     <div class="ex-q"><p>If 8 apples cost $4, what is the unit rate of cost per apple?</p></div>
-    <div class="ex-try"><span class="label">Your turn</span>
+    <div class="ex-try" data-obl-part="Your turn: What is the unit rate of cost per apple?" data-obl-key="l405b-w2-try" data-obl-done="click"><span class="label">Your turn</span>
 <div class="mcq" data-qid="l405b-w2-try"><p class="stem">What is the unit rate of cost per apple?</p><div class="opts row">
       <button class="opt" data-fb="That divides the apples by the dollars. Cost per apple means the dollars are divided by the apples.">$2.00 per apple</button>
       <button class="opt" data-ok="1" data-fb="Right. The cost was divided by the number of apples to find the cost for one apple.">$0.50 per apple</button>
@@ -1140,7 +1142,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   <div class="ex" id="l405b-w3">
     <div class="ex-h"><h4 class="label">Example 2</h4></div>
     <div class="ex-q"><p>If a car uses 15 gallons of fuel to travel 300 miles, what is the unit rate of miles per gallon?</p></div>
-    <div class="ex-try"><span class="label">Your turn</span>
+    <div class="ex-try" data-obl-part="Your turn: What is the unit rate of miles per gallon?" data-obl-key="l405b-w3-try" data-obl-done="click"><span class="label">Your turn</span>
 <div class="mcq" data-qid="l405b-w3-try"><p class="stem">What is the unit rate of miles per gallon?</p><div class="opts row">
       <button class="opt" data-fb="That is the number of gallons the car used. A unit rate compares the miles to one gallon.">15 miles per gallon</button>
       <button class="opt" data-fb="A unit rate comes from dividing, not subtracting. Which quantity is divided by which?">285 miles per gallon</button>
@@ -1293,7 +1295,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   <div class="ex" id="l405b-x2">
     <div class="ex-h"><h4 class="label">Example 2</h4></div>
     <div class="ex-q"><p>How many pounds are in 112 ounces?</p></div>
-    <div class="ex-try"><span class="label">Your turn</span>
+    <div class="ex-try" data-obl-part="Your turn: How many pounds are in 112 ounces?" data-obl-key="l405b-x2-try" data-obl-done="click"><span class="label">Your turn</span>
 <div class="mq" data-qid="l405b-x2-try" data-form="eq" data-vars="" data-ans="7" data-ph="a number, no unit" data-miss='[["1792","That multiplies by the conversion factor. Are you moving to a smaller unit or to a larger unit?"],["96","A conversion uses multiplying or dividing by the conversion factor, not subtracting."],["128","A conversion uses multiplying or dividing by the conversion factor, not adding."]]' data-hint="Which is the larger unit, a pound or an ounce? How many ounces are in 1 pound?" data-fb="Right. Moving from a smaller unit to a larger one, the given amount is divided by the conversion factor."><p class="stem">How many pounds are in 112 ounces?</p></div>
     </div>
     <ol class="steps">
@@ -1311,7 +1313,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   <div class="ex" id="l405b-x3">
     <div class="ex-h"><h4 class="label">Example 3</h4></div>
     <div class="ex-q"><p>You are using a recipe that calls for 8 cups of milk. You do not want to buy a whole gallon or quart of milk so that none is wasted. Milk is also sold in small pints. How many pints of milk will you need to make 8 cups of milk?</p></div>
-    <div class="ex-try"><span class="label">Your turn</span>
+    <div class="ex-try" data-obl-part="Your turn: How many pints of milk will you need to make 8 cups of milk?" data-obl-key="l405b-x3-try" data-obl-done="click"><span class="label">Your turn</span>
 <div class="mcq" data-qid="l405b-x3-try"><p class="stem">How many pints of milk will you need to make 8 cups of milk?</p><div class="opts row">
       <button class="opt" data-fb="That multiplies by the conversion factor. A pint is larger than a cup, so should there be more pints than cups, or fewer?">16 pints</button>
       <button class="opt" data-ok="1" data-fb="Right. Cups are the smaller unit, so the number of cups is divided by the conversion factor.">4 pints</button>
@@ -1329,7 +1331,7 @@ h3.eq-h{font:600 11.5px/1.2 var(--ui);letter-spacing:.14em;text-transform:upperc
   <div class="ex" id="l405b-x4">
     <div class="ex-h"><h4 class="label">Example 4</h4></div>
     <div class="ex-q"><p>You have 7 feet of fabric and are going to cut it into smaller pieces using inches for a smaller sewing project. How many inches of fabric do you have?</p></div>
-    <div class="ex-try"><span class="label">Your turn</span>
+    <div class="ex-try" data-obl-part="Your turn: How many inches of fabric do you have?" data-obl-key="l405b-x4-try" data-obl-done="click"><span class="label">Your turn</span>
 <div class="mcq" data-qid="l405b-x4-try"><p class="stem">How many inches of fabric do you have?</p><div class="opts row">
       <button class="opt" data-ok="1" data-fb="Right. Feet are the larger unit, so the number of feet is multiplied by the conversion factor.">84 inches</button>
       <button class="opt" data-fb="A conversion uses multiplying or dividing by the conversion factor, not adding it.">19 inches</button>
@@ -1736,7 +1738,7 @@ function pdfHtml(){
   var js = $$('textarea.jbox');
   if (js.length) {
     h += '<h2>Written answers</h2>';
-    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : '<div class="a missing">(no answer saved)</div>'); });
+    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : (window.OBL && OBL.pad && OBL.pad.has('w-' + OBL.boxKey(el))) ? '' : '<div class="a missing">(no answer saved)</div>') + (window.OBL && OBL.pad ? OBL.pad.html('w-' + OBL.boxKey(el)) : ''); });
   }
   var ck = $$('.pset .checks li');
   if (ck.length) { h += '<h2>Checklist</h2>'; ck.forEach(function(li){ h += '<div class="a">' + (li.classList.contains('on') ? '☑ ' : '☐ ') + esc(li.textContent.replace(/^✓/, '').trim()) + '</div>'; }); }
@@ -1751,8 +1753,8 @@ function openPrint(){
     '.sc{font:700 12.5px/1.4 Arial,sans-serif;margin:0 0 18px}h2{font:700 11px/1.3 Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#C43D27;margin:22px 0 6px;padding-top:10px;border-top:2px solid #0E1C42}' +
     'table.ps{border-collapse:collapse;width:100%;font-size:13.5px}table.ps th{font:700 10.5px/1.3 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-align:left;color:#65707C;border-bottom:1px solid #C3CED9;padding:4px 8px 4px 0}' +
     'table.ps td{vertical-align:top;border-bottom:1px solid #E2EAF3;padding:6px 8px 6px 0}table.ps td:last-child{white-space:nowrap;font:12px Arial,sans-serif}' +
-    '.q{font:700 13px/1.45 Arial,sans-serif;margin-top:10px}.a{white-space:pre-wrap;margin:3px 0 0}.missing{color:#C43D27;font-style:italic}.m{white-space:nowrap}sup{font-size:.7em}.fr{display:inline-block;text-align:center;vertical-align:middle}.fr>span{display:block}.fr>span:first-child{border-bottom:1px solid}';
-  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + pdfHtml() + '<\/body><\/html>';
+    '.q{font:700 13px/1.45 Arial,sans-serif;margin-top:10px}.a{white-space:pre-wrap;margin:3px 0 0}.missing{color:#C43D27;font-style:italic}img{max-width:100%}.m{white-space:nowrap}sup{font-size:.7em}.fr{display:inline-block;text-align:center;vertical-align:middle}.fr>span{display:block}.fr>span:first-child{border-bottom:1px solid}';
+  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(file) + '<\/title>\x3cstyle>' + css + '<\/style><\/head><body><h1>' + esc(CFG.title) + '<\/h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + esc(CFG.footer || '') + '<\/div><div class="sc">Solved: ' + esc(done) + ' · First try: ' + esc(first) + '<\/div>' + (window.OBL && OBL.pdf ? OBL.pdf.sections({ parts: ['points'] }) : '') + pdfHtml() + '<\/body><\/html>';
   var win = window.open('', '_blank');
   if (!win) { $$('.print-note').forEach(function(n){ n.textContent = 'The PDF window was blocked. Allow pop-ups for this page and try again.'; n.classList.add('show'); }); return; }
   win.document.write(html); win.document.close();
@@ -2469,7 +2471,7 @@ pdfHtml = function(){
   var js = $$('textarea.jbox');
   if (js.length) {
     h += '<h2>Written answers</h2>';
-    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : '<div class="a missing">(no answer saved)</div>'); });
+    js.forEach(function(el){ var v = (STORE.get('j-' + el.id) || '').trim(); h += '<div class="q">' + esc(el.dataset.label || el.id) + '</div>' + (v ? '<div class="a">' + esc(v) + '</div>' : (window.OBL && OBL.pad && OBL.pad.has('w-' + OBL.boxKey(el))) ? '' : '<div class="a missing">(no answer saved)</div>') + (window.OBL && OBL.pad ? OBL.pad.html('w-' + OBL.boxKey(el)) : ''); });
   }
   return h;
 };
@@ -2481,5 +2483,12 @@ setTimeout(function(){ window.__tabReady = true; psetScore(); }, 0);
 
 </script>
 <script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1205010","tagged":"2026-12-23","frameworks":[{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson Math Standards"},{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"tx","state":"TX","label":"TEKS"}],"item":[{"fw":"fl","code":"MA.6.AR.3.5","role":"assess"},{"fw":"al","code":"3","role":"assess"},{"fw":"ar","code":"6.GM.7","role":"assess"},{"fw":"mde","code":"6.RP.3","role":"assess"},{"fw":"mo","code":"6.RP.A.3d","role":"assess"},{"fw":"tx","code":"111.26(b)(4)(H)","role":"assess"}],"blocks":{"what-is-a-rate":{"hash":"2413ba5e0022","tags":[{"fw":"fl","code":"MA.6.AR.3.2","role":"teach"},{"fw":"al","code":"2","role":"teach"},{"fw":"ar","code":"6.PR.3","role":"teach"},{"fw":"mde","code":"6.RP.2","role":"teach"},{"fw":"mo","code":"6.RP.A.2","role":"teach"}]},"writing-rates":{"hash":"ea8c2903c221","tags":[{"fw":"fl","code":"MA.6.AR.3.2","role":"teach"},{"fw":"tx","code":"111.26(b)(4)(D)","role":"teach"}]},"interpreting-rates":{"hash":"352a41704893","tags":[{"fw":"fl","code":"MA.6.AR.3.2","role":"teach"},{"fw":"mde","code":"6.RP.2","role":"teach"},{"fw":"tx","code":"111.26(b)(4)(D)","role":"teach"}]},"example-1":{"hash":"d74634d366ed","tags":[{"fw":"fl","code":"MA.6.AR.3.2","role":"teach"},{"fw":"tx","code":"111.26(b)(4)(D)","role":"teach"}]},"what-is-a-unit-rate":{"hash":"452c71a3ef23","tags":[{"fw":"fl","code":"MA.6.AR.3.2","role":"teach"},{"fw":"al","code":"2","role":"teach"},{"fw":"ar","code":"6.PR.3","role":"teach"},{"fw":"mde","code":"6.RP.2","role":"teach"},{"fw":"mo","code":"6.RP.A.2","role":"teach"}]},"writing-unit-rates":{"hash":"76271abae9c2","tags":[{"fw":"fl","code":"MA.6.AR.3.2","role":"teach"},{"fw":"al","code":"2","role":"teach"},{"fw":"ar","code":"6.PR.2","role":"teach"},{"fw":"mo","code":"6.RP.A.2","role":"teach"}]},"example-1-2":{"hash":"1d1ba80bb74d","tags":[{"fw":"fl","code":"MA.6.AR.3.2","role":"practice"},{"fw":"al","code":"2","role":"practice"},{"fw":"ar","code":"6.PR.2","role":"practice"},{"fw":"mde","code":"6.RP.3","role":"practice"},{"fw":"mo","code":"6.RP.A.3b","role":"practice"}]},"interpreting-unit-rates":{"hash":"b458a859ae89","tags":[{"fw":"fl","code":"MA.6.AR.3.2","role":"teach"},{"fw":"al","code":"2","role":"teach"},{"fw":"mde","code":"6.RP.2","role":"teach"},{"fw":"mo","code":"6.RP.A.2","role":"teach"}]},"example-2":{"hash":"75d9bf178e47","tags":[{"fw":"fl","code":"MA.6.AR.3.2","role":"practice"},{"fw":"al","code":"2","role":"practice"},{"fw":"ar","code":"6.PR.2","role":"practice"},{"fw":"mde","code":"6.RP.3","role":"practice"},{"fw":"mo","code":"6.RP.A.3b","role":"practice"}]},"example-1-3":{"hash":"48e84c227a03","tags":[{"fw":"fl","code":"MA.6.AR.3.5","role":"teach"},{"fw":"al","code":"3","role":"teach"},{"fw":"ar","code":"6.GM.7","role":"teach"},{"fw":"mde","code":"6.RP.3","role":"teach"},{"fw":"mo","code":"6.RP.A.3d","role":"teach"},{"fw":"tx","code":"111.26(b)(4)(H)","role":"teach"}]},"example-2-2":{"hash":"5193e86c116c","tags":[{"fw":"fl","code":"MA.6.AR.3.5","role":"practice"},{"fw":"al","code":"3","role":"practice"},{"fw":"ar","code":"6.GM.7","role":"practice"},{"fw":"mde","code":"6.RP.3","role":"practice"},{"fw":"mo","code":"6.RP.A.3d","role":"practice"},{"fw":"tx","code":"111.26(b)(4)(H)","role":"practice"}]},"example-3":{"hash":"2980e6aa87b1","tags":[{"fw":"fl","code":"MA.6.AR.3.5","role":"practice"},{"fw":"al","code":"3","role":"practice"},{"fw":"ar","code":"6.GM.7","role":"practice"},{"fw":"mde","code":"6.RP.3","role":"practice"},{"fw":"mo","code":"6.RP.A.3d","role":"practice"},{"fw":"tx","code":"111.26(b)(4)(H)","role":"practice"}]},"example-4":{"hash":"3353e13b7a56","tags":[{"fw":"fl","code":"MA.6.AR.3.5","role":"practice"},{"fw":"al","code":"3","role":"practice"},{"fw":"ar","code":"6.GM.7","role":"practice"},{"fw":"mde","code":"6.RP.3","role":"practice"},{"fw":"mo","code":"6.RP.A.3d","role":"practice"},{"fw":"tx","code":"111.26(b)(4)(H)","role":"practice"}]},"essential-questions":{"hash":"87d702c73704","tags":[{"fw":"fl","code":"MA.6.AR.3.5","role":"assess"},{"fw":"al","code":"3","role":"assess"},{"fw":"ar","code":"6.GM.7","role":"assess"},{"fw":"mde","code":"6.RP.3","role":"assess"},{"fw":"mo","code":"6.RP.A.3d","role":"assess"},{"fw":"tx","code":"111.26(b)(4)(H)","role":"assess"}]}}}</script>
+<script>/* answer boxes that are not lesson work (the Ask drawer) stay out of the progress count */document.querySelectorAll('textarea:not(.jbox)').forEach(function(t){ t.setAttribute('data-obl-skip', ''); });</script>
+<script type="application/json" id="obl-config">{"subject": "math", "lesson": "1205010-4-05b-customary-conversions", "title": "Lesson 4.05b Customary Conversions", "grading": {"points": 10}, "pad": {"paper": "lined", "save": false, "selector": "textarea.jbox", "required": true}}</script>
+<!-- OBL:start -->
+<link rel="stylesheet" href="obl/obl.css">
+<script src="obl/obl.js"></script>
+<script src="obl/obl-pad.js"></script>
+<!-- OBL:end -->
 </body>
 </html>
